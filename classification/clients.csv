@@ -1,0 +1,190 @@
+client_id,name,surface,category,subtype,editor_integration,host,coding_focus,origin,status,note
+anycode,Anycode,in_editor,code_editor,,native,,software_dev,independent,active,web-based IDE
+athas,Athas,in_editor,code_editor,,native,,software_dev,independent,active,
+clover,Clover,in_editor,code_editor,,native,,software_dev,independent,active,"page lists it under Desktop and Web; its README describes a browser IDE (editor, file tree, sessions) with a local proxy agent"
+necoder,necoder,in_editor,code_editor,,native,,software_dev,company,active,
+volt,Volt,in_editor,code_editor,,native,,software_dev,independent,active,built on the VS Code core
+zed,Zed,in_editor,code_editor,,native,,software_dev,company,active,ACP's originator
+jetbrains,JetBrains AI Assistant,in_editor,code_editor,,native,JetBrains IDEs,software_dev,major_vendor,active,
+agent-shell,agent-shell.el,in_editor,code_editor,,plugin,Emacs,software_dev,independent,active,
+exo,Exo for VSCode,in_editor,code_editor,,plugin,VS Code,software_dev,independent,active,
+acp-client-vscode,ACP Client (VS Code),in_editor,code_editor,,plugin,VS Code,software_dev,independent,active,
+acp-patchbay,ACP Patchbay,in_editor,code_editor,,plugin,VS Code,software_dev,independent,active,
+acp-pro,ACP Pro Extension,in_editor,code_editor,,plugin,VS Code,software_dev,independent,active,also on Open VSX for Cursor and Windsurf
+multicoder,Multicoder,in_editor,code_editor,,plugin,VS Code,software_dev,independent,active,
+poolside-assistant,Poolside Assistant,in_editor,code_editor,,plugin,VS Code; Visual Studio,software_dev,company,active,listed once for Visual Studio and once for VS Code
+codecompanion,CodeCompanion,in_editor,code_editor,,plugin,Neovim,software_dev,independent,active,
+agentic-nvim,agentic.nvim,in_editor,code_editor,,plugin,Neovim,software_dev,independent,active,
+avante-nvim,avante.nvim,in_editor,code_editor,,plugin,Neovim,software_dev,independent,active,
+hermes-nvim,hermes.nvim,in_editor,code_editor,,plugin,Neovim,software_dev,independent,active,
+pulsar-acp-agent,pulsar-acp-agent,in_editor,code_editor,,plugin,Pulsar,software_dev,independent,active,
+qt-creator-acp,Qt Creator ACP Client Plugin,in_editor,code_editor,,plugin,Qt Creator,software_dev,major_vendor,active,
+sublime-acp,Sublime Text ACP plugin,in_editor,code_editor,,plugin,Sublime Text,software_dev,independent,active,
+kangaroo,Kangaroo,in_editor,data_ide,,native,,other_domain,independent,active,page lists it under Desktop and Web; a database IDE and SQL client
+unity-acp-client,Unity ACP Client,in_editor,game_engine,,plugin,Unity,software_dev,independent,active,
+unity-agent-client,Unity Agent Client,in_editor,game_engine,,plugin,Unity,software_dev,independent,active,
+obsidian-agent-client,Agent Client (Obsidian),in_editor,knowledge_editor,,plugin,Obsidian,general,independent,active,
+obsidian-agent-console,Agent Console (Obsidian),in_editor,knowledge_editor,,plugin,Obsidian,general,independent,active,
+obsidian-copilot,Copilot for Obsidian,in_editor,knowledge_editor,,plugin,Obsidian,general,independent,active,
+obsidian-harness,Obsidian Harness,in_editor,knowledge_editor,,plugin,Obsidian,software_dev,independent,active,manages coding agents from a vault
+minion-mind,Minion Mind,in_editor,knowledge_editor,,plugin,Minion Mind,general,company,active,page lists it under Desktop and Web; a local knowledge-base app using the Obsidian Agent Client plugin
+oleafly,Oleafly,in_editor,knowledge_editor,,native,,other_domain,company,active,LaTeX/Typst/Markdown research writing
+open-knowledge,Open Knowledge,in_editor,knowledge_editor,,native,,general,company,active,Markdown knowledge base
+zusia,Zusia (Zotero),in_editor,knowledge_editor,,plugin,Zotero,other_domain,independent,active,reading research papers
+chrome-acp,Chrome ACP,outside_editor,browser,,,Chrome,general,independent,active,page lists it under Editors and IDEs; a browser extension
+acp-sidebar,ACP Sidebar,outside_editor,browser,,,Chrome,general,independent,active,page lists it under Editors and IDEs; a browser extension
+pilion-browser,Pilion Browser,outside_editor,browser,,,,general,independent,active,a desktop browser that hands its tabs to the agent
+acpagent-client,AcpAgent Client,outside_editor,workbench,multi_agent_shell,,,software_dev,independent,discontinued,"archived: its author stopped, citing fragmentation across ACP implementations"
+acpira,Acpira,outside_editor,workbench,multi_agent_shell,,,software_dev,independent,active,
+aionui,AionUi,outside_editor,workbench,multi_agent_shell,,,general,company,active,
+aizen,Aizen,outside_editor,workbench,parallel_ade,,,software_dev,company,active,
+alchemist-coder,Alchemist Coder,outside_editor,workbench,parallel_ade,,,software_dev,independent,active,
+bellows,Bellows,outside_editor,workbench,multi_agent_shell,,,software_dev,company,active,hands a task to the next agent when one hits its usage limit
+braide,Braide,outside_editor,workbench,parallel_ade,,,software_dev,company,active,
+capsule,Capsule,outside_editor,workbench,parallel_ade,,,software_dev,independent,active,
+codeg,Codeg,outside_editor,workbench,parallel_ade,,,software_dev,independent,active,
+coincide,Coincide,outside_editor,workbench,multi_agent_shell,,,software_dev,independent,discontinued,repository archived: discontinued
+daruda,Daruda,outside_editor,workbench,parallel_ade,,,software_dev,independent,active,
+devin-desktop,Devin Desktop,outside_editor,workbench,parallel_ade,,,software_dev,company,active,Cognition
+fello,Fello,outside_editor,workbench,multi_agent_shell,,,general,independent,active,
+harnss,Harnss,outside_editor,workbench,multi_agent_shell,,,software_dev,independent,active,
+kepler,Kepler,outside_editor,workbench,parallel_ade,,,software_dev,major_vendor,active,GitKraken
+lody,Lody,outside_editor,workbench,parallel_ade,,,software_dev,company,active,
+octoshell,OctoShell,outside_editor,workbench,parallel_ade,,,software_dev,independent,active,
+olympus-coder,Olympus Coder,outside_editor,workbench,parallel_ade,,,software_dev,independent,active,
+omniget,OmniGet,outside_editor,domain_app,,,,general,independent,active,mainly an MCP server that lets agents download media and tidy the computer; moved out of workbenches
+open-walnut,Open Walnut,outside_editor,workbench,remote_console,,,general,independent,active,self-hosted web console with an iOS companion
+orca,Orca,outside_editor,workbench,parallel_ade,,,software_dev,company,active,also a CLI and a mobile companion
+orchestrator-inc,Orchestrator.inc,outside_editor,workbench,parallel_ade,,,software_dev,company,active,
+oxi,oxi,outside_editor,workbench,editor_adjacent,,,software_dev,independent,active,
+perch,Perch,outside_editor,workbench,remote_console,,,software_dev,independent,active,remote agents over SSH
+poolside-desktop,Poolside Desktop Assistant,outside_editor,workbench,parallel_ade,,,software_dev,company,active,
+rovai,Rovai AI,outside_editor,workbench,parallel_ade,,,software_dev,independent,active,
+sikemux,Sikemux,outside_editor,workbench,parallel_ade,,,software_dev,independent,active,with a mobile companion
+superlite,Superlite,outside_editor,workbench,multi_agent_shell,,,software_dev,company,active,
+threadlines,Threadlines,outside_editor,workbench,parallel_ade,,,software_dev,independent,active,
+tidewave,Tidewave,outside_editor,workbench,editor_adjacent,,,software_dev,company,active,"agent beside the running Phoenix or Rails web app, in the browser"
+tlbx,tlbx,outside_editor,workbench,remote_console,,,software_dev,independent,active,
+valo,Valo,outside_editor,workbench,multi_agent_shell,,,software_dev,company,active,
+vibearound,VibeAround,outside_editor,workbench,remote_console,,,software_dev,independent,active,"one session across desktop, web, mobile browser and messaging apps"
+vibex,Vibex,outside_editor,workbench,parallel_ade,,,software_dev,independent,active,
+yardlet,Yardlet,outside_editor,workbench,multi_agent_shell,,,software_dev,independent,active,
+zorvo,Zorvo,outside_editor,workbench,parallel_ade,,,software_dev,independent,active,
+acp-ui,ACP UI,outside_editor,chat_app,personal_front_end,,,general,independent,active,
+agent-studio,Agent Studio (AgentX),outside_editor,chat_app,personal_front_end,,,general,independent,active,
+casper,Casper,outside_editor,chat_app,personal_front_end,,,software_dev,independent,active,web chat for Kiro CLI
+chips,Chips,outside_editor,chat_app,team_workspace,,,general,independent,active,shared spaces of people and agents; also iOS
+clawx,ClawX,outside_editor,chat_app,personal_front_end,,,general,company,active,desktop GUI for OpenClaw
+deepchat,DeepChat,outside_editor,chat_app,personal_front_end,,,general,company,active,
+gemini-cli-desktop,gemini-cli-desktop,outside_editor,chat_app,personal_front_end,,,software_dev,company,active,
+ghosty-teams,Ghosty Teams,outside_editor,chat_app,business_assistant,,,other_domain,company,active,business agent workspace
+littleguys,littleguys,outside_editor,chat_app,personal_front_end,,,general,independent,active,
+newio,Newio,outside_editor,chat_app,team_workspace,,,general,company,active,agent-native team messaging
+octop,Octop,outside_editor,chat_app,team_workspace,,,general,major_vendor,active,Tencent Cloud; page lists it under Connectors
+orylo,Orylo,outside_editor,chat_app,personal_front_end,,,general,company,active,
+outmake,Outmake,outside_editor,chat_app,personal_front_end,,,general,company,active,mainly runs local models on a Mac
+qwen-audio-agent,qwen-audio-agent,outside_editor,chat_app,personal_front_end,,,general,company,active,realtime voice client
+seira,Seira,outside_editor,chat_app,team_workspace,,,general,independent,active,agents as a team of bots in one chat
+tesseract,Tesseract,outside_editor,chat_app,personal_front_end,,,general,company,active,"makes presentations, websites and video"
+varin,Varin,outside_editor,chat_app,personal_front_end,,,general,independent,active,personal agent
+acpantenna,acpantenna,outside_editor,phone_remote,,,,software_dev,independent,active,also drives sessions from chat platforms
+agentdeck,AgentDeck,outside_editor,phone_remote,,,,software_dev,independent,active,Android
+agmente,Agmente,outside_editor,phone_remote,,,,software_dev,independent,active,iOS
+ferngeist,Ferngeist,outside_editor,phone_remote,,,,software_dev,independent,active,Android
+happier,Happier,outside_editor,phone_remote,,,,software_dev,independent,active,
+happy,Happy,outside_editor,phone_remote,,,,software_dev,company,active,
+mitto,Mitto,outside_editor,phone_remote,,,,software_dev,independent,active,
+mobaide,Mobaide,outside_editor,phone_remote,,,,software_dev,independent,active,
+mobvibe,Mobvibe,outside_editor,phone_remote,,,,software_dev,independent,active,
+reemoat,Reemoat,outside_editor,phone_remote,,,,software_dev,independent,active,
+runmote,Runmote,outside_editor,phone_remote,,,,software_dev,independent,active,
+shellular,Shellular,outside_editor,phone_remote,,,,software_dev,company,active,
+skylands,Skylands,outside_editor,phone_remote,,,,software_dev,independent,active,supervises a fleet of machines from one web view
+termfold,TermFold,outside_editor,phone_remote,,,,software_dev,independent,active,runs the agents on the Android device itself
+vacp,VACP,outside_editor,phone_remote,,,,software_dev,company,active,voice control
+acp-discord,ACP Discord,outside_editor,chat_bridge,channel_bridge,,,software_dev,independent,active,
+acp-connector,acp-connector,outside_editor,chat_bridge,channel_bridge,,,software_dev,independent,active,
+acp-router,ACP Router,outside_editor,chat_bridge,channel_bridge,,,software_dev,independent,active,
+acpgram,AcpGram,outside_editor,chat_bridge,channel_bridge,,,software_dev,independent,active,
+agentconnect,AgentConnect,outside_editor,chat_bridge,team_workspace,,,software_dev,independent,active,"page lists it under Desktop and Web; Slack, Telegram, Discord, Lark, GitHub and GitLab"
+cc-connect,cc-connect,outside_editor,chat_bridge,channel_bridge,,,software_dev,independent,active,
+duckdb-claude-slack,duckdb-claude-slack,outside_editor,chat_bridge,business_assistant,,,other_domain,company,active,data questions from Slack
+gonggong-space,Gonggong Space,outside_editor,chat_bridge,team_workspace,,,software_dev,independent,active,
+juan,Juan,outside_editor,chat_bridge,channel_bridge,,,software_dev,independent,active,
+lark-acp,Lark ACP,outside_editor,chat_bridge,channel_bridge,,,software_dev,independent,active,
+nia-teams-bridge,Nia Teams Agent Bridge,outside_editor,chat_bridge,team_workspace,,,software_dev,company,active,
+openacp,OpenACP,outside_editor,chat_bridge,channel_bridge,,,software_dev,independent,active,
+pomerium-agentops,Pomerium AgentOps,outside_editor,chat_bridge,team_workspace,,,software_dev,company,active,
+qq-ai-bot,qq-ai-bot,outside_editor,chat_bridge,channel_bridge,,,general,independent,active,
+rayclaw,RayClaw,outside_editor,chat_bridge,channel_bridge,,,general,independent,active,"page lists it under Desktop and Web; its README describes a multi-channel runtime for Telegram, Discord, Slack and Lark"
+sniptail,Sniptail,outside_editor,chat_bridge,team_workspace,,,software_dev,independent,active,
+switch,Switch,outside_editor,chat_bridge,team_workspace,,,software_dev,company,active,SandboxAQ
+telegram-acp,Telegram-ACP,outside_editor,chat_bridge,channel_bridge,,,general,independent,active,
+telegram-acp-bot,Telegram ACP Bot,outside_editor,chat_bridge,channel_bridge,,,general,independent,active,
+wechat-acp,WeChat ACP,outside_editor,chat_bridge,channel_bridge,,,general,independent,active,
+zooid,Zooid,outside_editor,chat_bridge,team_workspace,,,software_dev,independent,active,
+acpx,acpx,outside_editor,terminal,,,,software_dev,independent,active,headless CLI from the OpenClaw project
+hash-shell,Hash,outside_editor,terminal,,,,software_dev,independent,active,a POSIX shell
+hydra-acp,Hydra,outside_editor,terminal,,,,software_dev,independent,active,session daemon shared across terminals and editors
+intelligent-terminal,Intelligent Terminal,outside_editor,terminal,,,,software_dev,major_vendor,active,Microsoft
+lucid,lucid,outside_editor,terminal,,,,software_dev,independent,active,
+martty,Martty,outside_editor,terminal,,,,software_dev,independent,active,
+nori-cli,Nori CLI,outside_editor,terminal,,,,software_dev,company,active,
+opencode-acp-client,opencode-acp-client,outside_editor,terminal,,,,software_dev,independent,active,
+pool,pool,outside_editor,terminal,,,,software_dev,company,active,Poolside's terminal coding agent
+rlm-code,RLM Code,outside_editor,terminal,,,,general,company,active,page lists it under Desktop and Web; its README describes a terminal UI for recursive-language-model research
+spurcode,SpurCode,outside_editor,terminal,,,,software_dev,company,active,
+toad,Toad,outside_editor,terminal,,,,software_dev,company,active,
+acp-runner,acp-runner,outside_editor,orchestration,,,,software_dev,independent,active,multi-step workflows with shell checks
+agentrq,AgentRQ,outside_editor,orchestration,,,,general,independent,active,human-in-the-loop task manager; also an ACP gateway
+airc-orchestration,AiRC Orchestration,outside_editor,orchestration,,,,general,independent,active,
+compozy,CompozyOS,outside_editor,orchestration,,,,software_dev,company,active,
+fabriqa,fabriqa.ai,outside_editor,orchestration,,,,software_dev,company,active,
+getpullrequest,GetPullRequest,outside_editor,orchestration,,,,software_dev,company,active,"GitHub, Jira and Slack tasks to agents; watched from a phone"
+gold-band,Gold Band,outside_editor,orchestration,,,,general,independent,active,
+jockey,Jockey,outside_editor,orchestration,,,,software_dev,independent,active,
+kronos,Kronos,outside_editor,orchestration,,,,general,independent,active,scheduler
+paca,Paca,outside_editor,orchestration,,,,software_dev,independent,active,project board shared by people and agents
+raven,Raven,outside_editor,orchestration,,,,general,company,active,
+a2acode,a2acode,outside_editor,gateway,protocol_bridge,,,software_dev,independent,active,A2A
+acp-remote,ACP Remote,outside_editor,gateway,transport,,,general,independent,active,WebSocket transport
+acp-rpc-bridge,acp_rpc_bridge,outside_editor,gateway,transport,,,general,independent,active,stdio to HTTP
+acp-to-agui,ACP to AG-UI,outside_editor,gateway,app_calls_agent,,,general,independent,active,AG-UI
+agneta,Agneta,outside_editor,gateway,app_calls_agent,,,general,independent,active,lets Mac apps run ACP agents
+ahp-acp-gateway,AHP-ACP Gateway,outside_editor,gateway,protocol_bridge,,,general,independent,active,
+aptove-bridge,Aptove Bridge,outside_editor,gateway,transport,,,general,independent,active,
+ngent,Ngent,outside_editor,gateway,app_calls_agent,,,general,independent,active,page lists it under Desktop and Web; wraps CLI agents as a web service
+open-agent-api,Open Agent API,outside_editor,gateway,app_calls_agent,,,general,independent,active,OpenAI-compatible API
+openclaw,OpenClaw,outside_editor,gateway,assistant_hub,,,general,independent,active,
+remote-acp-bridge,Remote ACP Bridge,outside_editor,gateway,app_calls_agent,,,general,independent,active,websites to local agents
+remote-agent-server,Remote Agent Server,outside_editor,gateway,app_calls_agent,,,software_dev,independent,active,"page lists it under Desktop and Web; task API, webhooks"
+stdio-bus,stdio Bus,outside_editor,gateway,transport,,,general,company,active,
+agent-client-kernel,agent-client-kernel,outside_editor,notebook,,,Jupyter,general,independent,active,
+alchemy,Alchemy,outside_editor,notebook,,,,general,independent,active,
+duckdb-acp,duckdb-acp,outside_editor,notebook,,,DuckDB,other_domain,company,active,DuckDB extension
+marimo,marimo,outside_editor,notebook,,,,general,company,active,
+sidequery,Sidequery,outside_editor,notebook,,,,other_domain,company,active,page lists it under Desktop and Web; native Mac notebooks for SQL and Python
+spurlab,SpurLab,outside_editor,notebook,,,,other_domain,company,active,
+acp-components,ACP Components,outside_editor,framework,,,,general,independent,active,UI component library
+acp-kit,ACP Kit,outside_editor,framework,,,,general,independent,active,Pydantic AI and LangChain adapters
+agentos,AgentOS,outside_editor,framework,,,,general,company,active,Rivet
+agentpool,AgentPool,outside_editor,framework,,,,general,independent,active,
+fast-agent,fast-agent,outside_editor,framework,,,,general,independent,active,also a registry agent
+koog,Koog,outside_editor,framework,,,,general,major_vendor,active,JetBrains; the only JVM entry
+langchain,LangChain / LangGraph,outside_editor,framework,,,,general,company,active,
+llamaindex-workflows-acp,LlamaIndex workflows-acp,outside_editor,framework,,,,general,independent,active,
+llmling-agent,LLMling-Agent,outside_editor,framework,,,,general,independent,active,
+mastra,Mastra,outside_editor,framework,,,,general,company,active,
+web-browser-ai-sdk,Web Browser with AI SDK,outside_editor,framework,,,,general,independent,active,a starter template
+acp-inspector,ACP Inspector,outside_editor,dev_tool,,,,software_dev,independent,active,protocol debugger
+panda,Panda,outside_editor,dev_tool,,,,software_dev,independent,active,ready-made UI for agent developers
+acpdbg,acpdbg,outside_editor,domain_app,,,,software_dev,independent,active,LLDB crash analysis; page lists it under Connectors
+callbro,CallBro,outside_editor,domain_app,,,,other_domain,company,active,meeting notes
+eleven,Eleven,outside_editor,domain_app,,,,other_domain,independent,active,reverse engineering
+prismalens,PrismaLens,outside_editor,domain_app,,,,software_dev,independent,active,incident investigation
+volant,Volant,outside_editor,domain_app,,,,general,independent,active,macOS launcher
+wrongstack,WrongStack,outside_editor,terminal,,,,software_dev,independent,active,terminal coding agent that also runs tasks on one or several ACP agents
+appubot,AppuBot,outside_editor,chat_app,personal_front_end,,,general,independent,active,"a team of bots for one person, each on an ACP agent; also Telegram and mobile apps"
+gerdr,Gerdr,outside_editor,workbench,multi_agent_shell,,,software_dev,independent,active,
+wittycode,WittyCode,outside_editor,workbench,multi_agent_shell,,,software_dev,independent,active,Windows; multi-agent coordination
+agy-remote-wecom,agy-remote-wecom,outside_editor,chat_bridge,channel_bridge,,,software_dev,independent,active,WeCom to local Antigravity sessions only

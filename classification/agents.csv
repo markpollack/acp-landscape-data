@@ -1,0 +1,47 @@
+agent_id,kind,maker,maker_type,previous_ids,note
+agoragentic-acp,non_coding,Agoragentic,startup,,marketplace of paid AI services
+amp-acp,coding_agent,Amp,independent,,community wrapper of Amp
+antigravity-acp,coding_agent,Google,major_vendor,,
+auggie,coding_agent,Augment Code,startup,,
+autohand,coding_agent,Autohand AI,startup,,
+bob,coding_agent,IBM,major_vendor,,
+claude-acp,coding_agent,Anthropic,ai_lab,claude-code;claude;claude-code-acp,maintained with Zed and JetBrains
+cline,coding_agent,Cline,startup,,
+codebuddy-code,coding_agent,Tencent,major_vendor,,
+codex-acp,coding_agent,OpenAI,ai_lab,,maintained with Zed and JetBrains
+cortex-code,domain_agent,Snowflake,major_vendor,,data work
+corust-agent,domain_agent,Corust AI,startup,,Rust
+crow-cli,coding_agent,Thomas Wood,independent,,
+cursor,coding_agent,Cursor,startup,,
+deepagents,framework,LangChain,startup,,
+devin,coding_agent,Cognition,startup,,
+dimcode,coding_agent,ArcShips,startup,,removed 2026-04-04 and later re-added
+dirac,coding_agent,Dirac Delta Labs,startup,,
+factory-droid,coding_agent,Factory AI,startup,,
+fast-agent,framework,fast-agent,independent,,
+gemini,coding_agent,Google,major_vendor,,
+github-copilot,coding_agent,GitHub,major_vendor,,
+github-copilot-cli,coding_agent,GitHub,major_vendor,,
+glm-acp-agent,coding_agent,Stefan de Vogelaere,independent,,community agent for Zhipu GLM models
+goose,coding_agent,Block,major_vendor,,
+grok-build,coding_agent,xAI,ai_lab,,
+harn,framework,Burin Labs,startup,,runs .harn agent pipelines
+junie,coding_agent,JetBrains,major_vendor,,
+kilo,coding_agent,Kilo Code,startup,kilo-code,
+kimchi,coding_agent,Kimchi,startup,,
+kimi,coding_agent,Moonshot AI,ai_lab,,archived; replaced by Kimi Code
+kimi-code,coding_agent,Moonshot AI,ai_lab,,
+kiro,coding_agent,Amazon,major_vendor,,
+minimax-code,coding_agent,MiniMax,ai_lab,,
+minion-code,coding_agent,femto,independent,,
+mistral-vibe,coding_agent,Mistral AI,ai_lab,,
+muse-code,coding_agent,Meta,major_vendor,,
+nova,coding_agent,Compass AI,startup,,
+opencode,coding_agent,Anomaly,startup,,
+pi-acp,coding_agent,Sergii Kozak,independent,,community adapter for pi
+poolside,coding_agent,Poolside,ai_lab,,
+qoder,coding_agent,Qoder,startup,,
+qwen-code,coding_agent,Alibaba,major_vendor,,
+sigit,coding_agent,smbCloud,startup,,removed 2026-04-29 and later re-added
+stakpak,domain_agent,Stakpak,startup,,DevOps
+vtcode,coding_agent,vinhnx,independent,,

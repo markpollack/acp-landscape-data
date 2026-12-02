@@ -1,0 +1,3 @@
+client_id,github_repo,reason
+minion-mind,,"the page links the Obsidian Agent Client plugin's repository, not Minion Mind's own"
+tidewave,tidewave-ai/tidewave_app,"the page links the website; the desktop app is public at this repository"

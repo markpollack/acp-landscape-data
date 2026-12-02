@@ -1,0 +1,33 @@
+source,entry_ref,same_as_source,same_as_ref,relation,note
+acp-agents-page,block.github.io/goose/docs/guides/acp-clients,acp-registry,goose,same,Goose by Block
+acp-agents-page,cline.bot,acp-registry,cline,same,Cline CLI
+acp-agents-page,docs.augmentcode.com/cli/acp,acp-registry,auggie,same,Augment Code's CLI is Auggie
+acp-agents-page,docs.qoder.com/cli/acp,acp-registry,qoder,same,Qoder CLI
+acp-agents-page,factory.ai,acp-registry,factory-droid,same,Factory Droid
+acp-agents-page,fast-agent.ai/acp,acp-registry,fast-agent,same,fast-agent
+acp-agents-page,github.com/sst/opencode,acp-registry,opencode,same,OpenCode; the repository moved from sst to anomalyco
+acp-agents-page,platform.claude.com/docs/en/agent-sdk/overview,acp-registry,claude-acp,same,Claude Agent
+acp-agents-page,github.com/features/copilot,acp-registry,github-copilot,different,the page entry already joins the Copilot CLI (github-copilot-cli); github-copilot is the language-server listing
+acp-agents-page,commandcode.ai/docs/acp,acp-registry-queue,command-code,same,PRs 717 and 722 add Command Code
+acp-agents-page,docs.openhands.dev/openhands/usage/run-openhands/acp,acp-registry-queue,openhands,same,PR 83 adds OpenHands
+acp-agents-page,github.com/badlogic/pi-mono,acp-registry-queue,pi,same,PR 189 adds the pi coding agent the page links
+acp-agents-page,github.com/droodotfoo/raxol,acp-registry-queue,raxol,same,PR 492 by the repository's owner
+acp-agents-page,github.com/estaxnet/inferpal,acp-registry-queue,inferpal,same,PR 680 by the repository's owner
+acp-agents-page,github.com/gerardogrisolini/zencode,acp-registry-queue,zencode,same,PR 723 by the repository's owner
+acp-agents-page,github.com/muvon/octomind,acp-registry-queue,octomind,same,PR 659 adds Octomind
+acp-agents-page,github.com/randynorthrup/muse-spark-code,acp-registry-queue,muse-spark-code,same,PR 661 by the repository's owner
+acp-agents-page,github.com/whq02/mercurycli,acp-registry-queue,mercury-cli,same,PR 738 by the repository's owner
+acp-agents-page,hermes-agent.nousresearch.com/docs/user-guide/features/acp,acp-registry-queue,hermes-agent,same,four PRs add Hermes Agent
+acp-agents-page,zycode.dev,acp-registry-queue,zycode,same,PR 735 adds zycode
+acp-agents-page,github.com/stdiobus/stdiobus,acp-registry-queue,stdio-bus,same,PR 156 adds stdio Bus
+acp-agents-page,github.com/stdiobus/stdiobus,acp-clients-page,stdiobus.com,same,stdio Bus is listed as both an agent and a client
+acp-agents-page,evermind-ai.github.io/Raven/agent-protocols,acp-clients-page,github.com/evermind-ai/raven,same,Raven by Evermind is listed as both an agent and a client
+acp-agents-page,phil65.github.io/agentpool/advanced/acp-integration,acp-clients-page,phil65.github.io/agentpool,same,AgentPool is listed as both an agent and a client
+acp-agents-page,junie.jetbrains.com,acp-clients-page,blog.jetbrains.com/ai/2025/10/jetbrains-zed-open-interoperability-for-ai-coding-agents-in-your-ide,different,Junie is the agent; the clients entry is the JetBrains IDEs
+acp-clients-page,blog.jetbrains.com/ai/2025/10/jetbrains-zed-open-interoperability-for-ai-coding-agents-in-your-ide,acp-registry,junie,different,the JetBrains IDEs are a client; Junie is the agent
+acp-clients-page,devin.ai/desktop,acp-registry,devin,different,Devin Desktop is a client; Devin's CLI is the agent
+acp-clients-page,docs.langchain.com/oss/python/deepagents/acp,acp-registry,deepagents,same,the clients entry documents DeepAgents over ACP
+acp-clients-page,fast-agent.ai/acp,acp-registry,fast-agent,same,fast-agent is listed as both an agent and a client
+acp-clients-page,github.com/smagnuso/hydra-acp,acp-registry-queue,hydra,same,PR 376 by the repository's owner
+acp-clients-page,poolside.ai/get-started,acp-registry,poolside,different,Poolside Desktop Assistant is a client; Poolside's CLI is the agent
+acp-clients-page,stdiobus.com,acp-registry-queue,stdio-bus,same,stdio Bus is listed as both an agent and a client

@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The ACP Landscape, November 2026</title>
+<!--
+  Source of talk/acp-landscape-2026-11.pdf. Build with talk/src/build.sh.
+  Every number comes from talk/src/facts.py on the snapshot named in FOOT below.
+-->
+<style>
+@page { size: 980px 552px; margin: 0; }
+:root {
+  --bg: #020915; --ink: #f2f5f9; --muted: #8b95a5; --line: #1f2a3a; --accent: #4fc3f7;
+  --call: #2b2a1c; --callline: #e0b84f;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: var(--bg); }
+body { color: var(--ink); font-family: "Inter", sans-serif; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.slide { width: 980px; height: 552px; position: relative; overflow: hidden; padding: 40px 64px 48px;
+  page-break-after: always; break-after: page; background: var(--bg); }
+.kicker { font-family: "DejaVu Sans Mono", monospace; font-size: 14px; letter-spacing: .32em; color: var(--accent);
+  text-transform: uppercase; margin: 0 0 6px; }
+h1 { font-family: "EB Garamond", serif; font-weight: 500; font-size: 42px; line-height: 1.08; margin: 0 0 22px; letter-spacing: -.01em; }
+h1.big { font-size: 54px; }
+ul { list-style: none; margin: 0; padding: 0; }
+li { position: relative; padding-left: 30px; font-size: 21px; line-height: 1.38; margin: 0 0 14px; }
+li::before { content: ""; position: absolute; left: 4px; top: 11px; width: 9px; height: 9px; background: var(--accent); }
+ul.tight li { font-size: 19px; margin-bottom: 10px; }
+.call { margin-top: 18px; background: var(--call); border-left: 4px solid var(--callline); padding: 12px 18px; font-size: 19px; }
+table { border-collapse: collapse; width: 100%; font-size: 17.5px; }
+th { text-align: left; font-family: "DejaVu Sans Mono", monospace; font-weight: 400; font-size: 12.5px; letter-spacing: .14em;
+  color: var(--muted); text-transform: uppercase; padding: 0 12px 8px 0; border-bottom: 1px solid var(--line); }
+td { padding: 9px 12px 9px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+td.n, th.n { text-align: right; white-space: nowrap; }
+td.n { font-weight: 600; }
+table.small { font-size: 16px; }
+table.small td { padding: 7px 12px 7px 0; }
+.foot { position: absolute; left: 64px; right: 40px; bottom: 16px; font-family: "DejaVu Sans Mono", monospace; font-size: 10px;
+  color: var(--muted); display: flex; justify-content: space-between; }
+.note { font-size: 13px; color: var(--muted); margin-top: 14px; }
+.chart { display: flex; justify-content: center; }
+.chart img { max-width: 852px; max-height: 410px; }
+.center { display: flex; flex-direction: column; justify-content: center; height: 100%; }
+.title-slide h1 { font-size: 60px; margin-bottom: 14px; }
+.sub { font-size: 24px; color: #c9d1dc; margin: 0 0 40px; }
+.by { font-family: "DejaVu Sans Mono", monospace; font-size: 13px; color: var(--muted); letter-spacing: .06em; }
+.findings { counter-reset: f; }
+.finding { display: grid; grid-template-columns: 56px 1fr; margin-bottom: 20px; }
+.finding .num { font-family: "EB Garamond", serif; font-size: 44px; line-height: 1; color: var(--accent); }
+.finding h2 { font-family: "EB Garamond", serif; font-weight: 500; font-size: 27px; margin: 0 0 4px; }
+.finding p { margin: 0; font-size: 17px; line-height: 1.4; color: #c9d1dc; }
+.sides { display: grid; grid-template-columns: 1fr 150px 1fr; align-items: center; margin: 4px 0 22px; text-align: center; }
+.side h3 { font-family: "DejaVu Sans Mono", monospace; font-size: 14px; letter-spacing: .2em; color: var(--accent); margin: 0 0 4px; font-weight: 400; }
+.side p { margin: 0; font-size: 16px; line-height: 1.4; }
+.side .m { color: var(--muted); font-size: 14px; }
+.arrow { font-size: 14px; color: var(--muted); }
+.quote { font-family: "EB Garamond", serif; font-size: 30px; line-height: 1.25; }
+.k { color: var(--accent); }
+</style>
+</head>
+<body>
+
+<!-- 1 -->
+<section class="slide title-slide"><div class="center">
+  <p class="kicker">ACP landscape survey</p>
+  <h1>The ACP Landscape, November 2026</h1>
+  <p class="sub">Where ACP is used, who lists it, and what is waiting</p>
+  <p class="by">Mark Pollack · data snapshot 30 November 2026</p>
+</div></section>
+
+<!-- 2 -->
+<section class="slide">
+  <p class="kicker">Key findings</p>
+  <h1>Three findings</h1>
+  <div class="findings">
+    <div class="finding"><div class="num">1</div><div>
+      <h2>ACP clients have left the editor</h2>
+      <p>65 development environments outside the editor against 32 editors. This quarter so far, 28 joined against 5 editors.</p>
+    </div></div>
+    <div class="finding"><div class="num">2</div><div>
+      <h2>Messaging is a major category</h2>
+      <p>40 chat and messaging clients, more than editors: 14 bridges into chat apps, 13 personal chat apps, 11 team workspaces where people and agents work together, and 2 business assistants.</p>
+    </div></div>
+    <div class="finding"><div class="num">3</div><div>
+      <h2>The registry lists coding agents; the variety waits in the queue</h2>
+      <p>39 of the 46 listed agents are coding agents, and none is a developer workflow. 144 agents wait in 182 pull requests; 1 has a review decision.</p>
+    </div></div>
+  </div>
+  <p class="note">Counts from the ACP registry, its open pull requests and the ACP docs pages on 30 November 2026. Segments and kinds are our classification.</p>
+</section>
+
+<!-- 3 -->
+<section class="slide">
+  <h1>Two sides of ACP</h1>
+  <div class="sides">
+    <div class="side"><h3>ACP CLIENT</h3><p>the app a person uses</p><p class="m">Zed, JetBrains, Orca, a Slack bridge</p></div>
+    <div class="arrow">starts it and talks<br>ACP over stdio →</div>
+    <div class="side"><h3>ACP AGENT</h3><p>does the work; the "server"</p><p class="m">Claude Code, Codex, Junie, Copilot CLI</p></div>
+  </div>
+  <table>
+    <tr><th>Side</th><th>Listed in</th><th class="n">Count</th></tr>
+    <tr><td>Agents</td><td>The ACP registry: curated, installable from Zed and JetBrains</td><td class="n">46</td></tr>
+    <tr><td>Agents</td><td>The registry's queue: pull requests asking to be listed</td><td class="n">182 pull requests, 144 agents</td></tr>
+    <tr><td>Agents</td><td>The ACP docs Agents page: hand-edited</td><td class="n">52</td></tr>
+    <tr><td>Clients</td><td>The ACP docs Clients page: the only list of clients</td><td class="n">189</td></tr>
+  </table>
+</section>
+
+<!-- 4 -->
+<section class="slide">
+  <p class="kicker">Agents and clients · every list we checked</p>
+  <h1>Where agents and clients are listed</h1>
+  <table class="small">
+    <tr><th>List</th><th>Side</th><th>Status</th><th class="n">Count</th></tr>
+    <tr><td>The ACP registry and its four feeds</td><td>Agents</td><td>listed</td><td class="n">46</td></tr>
+    <tr><td>The registry's queue (open pull requests)</td><td>Agents</td><td>waiting, not listed</td><td class="n">182 PRs, 144 agents</td></tr>
+    <tr><td>The ACP docs Agents page</td><td>Agents</td><td>hand-edited; 28 not in the registry</td><td class="n">52</td></tr>
+    <tr><td>Each client's own agent picker</td><td>Agents</td><td>that client's choice</td><td class="n">Toad 21, acpx 30, Orca 20*</td></tr>
+    <tr><td>The ACP docs Clients page</td><td>Clients</td><td>the only list of clients</td><td class="n">189 products</td></tr>
+    <tr><td>npm, VS Code, Open VSX, JetBrains Marketplace</td><td>Both</td><td>not counted: "ACP" also names other protocols</td><td class="n">—</td></tr>
+  </table>
+  <p class="note">* Counted from each client's repository on 23 November 2026.</p>
+</section>
+
+<!-- 5 -->
+<section class="slide">
+  <p class="kicker">Finding 1 · Clients · the ACP docs Clients page</p>
+  <h1>ACP clients: 189 products, 32 in an editor</h1>
+  <table>
+    <tr><th>Segment</th><th class="n">Clients</th><th class="n">Joined this quarter</th><th>What it is</th></tr>
+    <tr><td>Development environments outside the editor</td><td class="n">65</td><td class="n">28</td><td>Agent workbenches, terminals, phone and remote control</td></tr>
+    <tr><td>Chat and messaging (people)</td><td class="n">40</td><td class="n">13</td><td>Chat apps; bridges into Slack, Telegram, WeChat</td></tr>
+    <tr><td>IDEs and editors</td><td class="n">32</td><td class="n">5</td><td>Code editors and plugins; Obsidian, Zotero, Unity</td></tr>
+    <tr><td>Integration (programs)</td><td class="n">13</td><td class="n">5</td><td>Programs calling an agent: task APIs, gateways</td></tr>
+    <tr><td>Frameworks, orchestration, notebooks, other</td><td class="n">39</td><td class="n">9</td><td>Agent frameworks, schedulers, notebooks</td></tr>
+  </table>
+  <p class="note">Counted once per product. "This quarter": joined the page from 1 October to 30 November 2026. Segments are our classification.</p>
+</section>
+
+<!-- 6 -->
+<section class="slide">
+  <p class="kicker">Finding 1 · Clients · the ACP docs Clients page</p>
+  <div class="chart"><img src="../../snapshots/2026-11-30/charts/segments-over-time-deck.png" alt="Where ACP clients are growing"></div>
+</section>
+
+<!-- 7 -->
+<section class="slide">
+  <p class="kicker">Finding 1 · Clients · the ACP docs Clients page</p>
+  <div class="chart" style="margin-top:30px"><img src="../../snapshots/2026-11-30/charts/new-per-quarter-deck.png" alt="New ACP clients per quarter, by segment"></div>
+</section>
+
+<!-- 8 -->
+<section class="slide">
+  <p class="kicker">Finding 1 · Clients · the ACP docs Clients page</p>
+  <h1>Development environments outside the editor: 65</h1>
+  <ul class="tight">
+    <li>37 agent workbenches, 15 phone and remote-control apps, 13 terminals</li>
+    <li>34 of the 37 workbenches are about software development, just not about editing files</li>
+    <li>19 run many agents in parallel, each in its own Git worktree, with diff review and merge</li>
+    <li>Orca (147k ★), AionUi (35k), Orchestrator.inc (15k); the median workbench has about 50 stars</li>
+    <li>Several call themselves an "agentic development environment", or ADE</li>
+  </ul>
+  <div class="call">Orca: "Get work done dramatically faster than any IDE." Superlite: "Run AI agents without living in an IDE."</div>
+</section>
+
+<!-- 9 -->
+<section class="slide">
+  <p class="kicker">Finding 1 · Clients · the ACP docs Clients page</p>
+  <h1>Integration: programs calling agents, 13</h1>
+  <ul class="tight">
+    <li>6 let an application, a website or a task API call an agent: Remote Agent Server, Open Agent API, ACP to AG-UI</li>
+    <li>4 are transports over WebSocket, HTTP or a router: ACP Remote, Aptove Bridge, acp_rpc_bridge, stdio Bus</li>
+    <li>2 translate ACP into another agent protocol (A2A, AHP); 1 is an assistant hub</li>
+    <li>All are small: the largest has 33 GitHub stars</li>
+  </ul>
+  <div class="call">The ACP spec defines one transport, stdio. A network transport over HTTP and WebSocket is proposed in an RFD, at Draft stage on 2 December 2026.</div>
+  <p class="note">Spec: agentclientprotocol.com/protocol/transports. RFD stages: agentclientprotocol.com/rfds/updates.</p>
+</section>
+
+<!-- 10 -->
+<section class="slide">
+  <p class="kicker">Finding 2 · Clients · the ACP docs Clients page</p>
+  <h1>Chat and messaging: 40 clients, more than editors</h1>
+  <table class="small">
+    <tr><th>Kind</th><th class="n">Clients</th><th>Largest, by GitHub stars</th></tr>
+    <tr><td>Bridges: one chat app to any agent</td><td class="n">14</td><td>cc-connect (16.5k), WeChat ACP (856), AcpGram (Telegram)</td></tr>
+    <tr><td>Personal chat apps</td><td class="n">13</td><td>ClawX (7.6k), DeepChat (6.4k), qwen-audio-agent (3.3k, voice)</td></tr>
+    <tr><td>Team workspaces: people and agents together</td><td class="n">11</td><td>Octop (12.7k), Switch (4.9k), AgentConnect (1.6k)</td></tr>
+    <tr><td>Business assistants</td><td class="n">2</td><td>Ghosty Teams, duckdb-claude-slack</td></tr>
+  </table>
+  <div class="call">13 joined this quarter, against 5 editors. 7 of the 11 team workspaces are for software teams.</div>
+</section>
+
+<!-- 11 -->
+<section class="slide">
+  <p class="kicker">Finding 2 · Clients · the ACP docs Clients page</p>
+  <div class="chart" style="margin-top:22px"><img src="../../snapshots/2026-11-30/charts/chat-breakdown-deck.png" alt="Chat and messaging: 40 clients"></div>
+</section>
+
+<!-- 12 -->
+<section class="slide">
+  <p class="kicker">Finding 3 · Agents · listed in the ACP registry</p>
+  <h1>The registry today: 46 agents</h1>
+  <table>
+    <tr><th>Kind</th><th class="n">Agents</th><th>Examples</th></tr>
+    <tr><td>Coding agents and CLI wrappers</td><td class="n">39</td><td>Claude, Codex, Copilot, Cursor, Junie, Kiro, Devin</td></tr>
+    <tr><td>Framework adapters</td><td class="n">3</td><td>DeepAgents, fast-agent, Harn</td></tr>
+    <tr><td>Domain-specific</td><td class="n">3</td><td>Stakpak (DevOps), Corust (Rust), Cortex Code (data)</td></tr>
+    <tr><td>Non-coding</td><td class="n">1</td><td>Agoragentic (paid AI services)</td></tr>
+    <tr><td>Developer workflows</td><td class="n">0</td><td>—</td></tr>
+  </table>
+  <p class="note">Kinds are our classification.</p>
+</section>
+
+<!-- 13 -->
+<section class="slide">
+  <p class="kicker">Finding 3 · Agents · listed in the ACP registry</p>
+  <h1>28 → 46 since 14 April</h1>
+  <ul>
+    <li>17 of today's 46 were first listed after 14 April; 14 of them are coding agents</li>
+    <li>9 from major vendors and AI labs: Amazon, Google, IBM, Meta, Snowflake; xAI, Poolside, MiniMax, Moonshot</li>
+    <li>6 from startups, among them Cognition (Devin), Dirac and Harn; 2 from independent developers</li>
+    <li>About 2 to 3 a month</li>
+  </ul>
+  <p class="note">Maker types are our classification.</p>
+</section>
+
+<!-- 14 -->
+<section class="slide">
+  <p class="kicker">Finding 3 · Agents · the ACP registry's history</p>
+  <div class="chart" style="margin-top:10px"><img src="../../snapshots/2026-11-30/charts/registry-growth-deck.png" alt="ACP registry: listed agents since it opened"></div>
+</section>
+
+<!-- 15 -->
+<section class="slide">
+  <p class="kicker">Finding 3 · Agents · listed in the ACP registry</p>
+  <div class="chart"><img src="../../snapshots/2026-11-30/charts/agents-registry-over-time-deck.png" alt="ACP agents in the registry, by kind"></div>
+</section>
+
+<!-- 16 -->
+<section class="slide">
+  <p class="kicker">Finding 3 · Agents · waiting in the registry's queue, not listed</p>
+  <h1>The queue: 182 pull requests waiting</h1>
+  <ul>
+    <li>163 submit an agent: 144 distinct agents once resubmissions count once</li>
+    <li>100 are coding agents; 13 platforms, 10 general agents, 8 developer workflows, 5 domain agents</li>
+    <li>1 of the 182 pull requests has a review decision</li>
+    <li>The median one has waited about 80 days; a merged pull request was typically open about an hour</li>
+  </ul>
+  <p class="note">Merged: the median of 331 merged registry pull requests. Kinds are our classification.</p>
+</section>
+
+<!-- 17 -->
+<section class="slide">
+  <p class="kicker">Finding 3 · Agents · waiting in the registry's queue, not listed</p>
+  <div class="chart"><img src="../../snapshots/2026-11-30/charts/agents-queue-over-time-deck.png" alt="ACP agents waiting in the registry's queue"></div>
+</section>
+
+<!-- 18 -->
+<section class="slide">
+  <p class="kicker">Finding 3 · Agents · waiting in the registry's queue, not listed</p>
+  <h1>Developer workflows in the queue: 8</h1>
+  <table class="small">
+    <tr><th>Submission</th><th>Focus</th><th class="n">Waiting</th></tr>
+    <tr><td>Product Intelligence (#165)</td><td>YouTrack tickets with code context</td><td class="n">263 days</td></tr>
+    <tr><td>Pulumi Neo (#457)</td><td>Cloud infrastructure</td><td class="n">130 days</td></tr>
+    <tr><td>GitLab Duo (#496)</td><td>GitLab Duo chat, unofficial</td><td class="n">110 days</td></tr>
+    <tr><td>RunWield (#580)</td><td>Plan review, validation, work records</td><td class="n">84 days</td></tr>
+    <tr><td>JAIPilot (#655)</td><td>Java testing and coverage</td><td class="n">57 days</td></tr>
+    <tr><td>codetopo (#670)</td><td>Code-graph questions</td><td class="n">50 days</td></tr>
+    <tr><td>Agentic Flows (#790)</td><td>n8n-style flows from the editor</td><td class="n">11 days</td></tr>
+    <tr><td>Blaze (#819)</td><td>Salesforce DevOps</td><td class="n">0 days</td></tr>
+  </table>
+</section>
+
+<!-- 19 -->
+<section class="slide">
+  <p class="kicker">Finding 3 · Agents · listed and waiting</p>
+  <h1>Beyond coding: listed and waiting</h1>
+  <ul class="tight">
+    <li>Listed: Agoragentic (paid AI services), Cortex Code (Snowflake, data), Stakpak (DevOps), Corust (Rust)</li>
+    <li>Waiting, 5 domain agents: Longbridge (equity research), Bezi and AI Game Developer (games), FrontierStack (server administration), Onde Code (models)</li>
+    <li>Waiting, 10 general agents, among them Workweaver (business operations)</li>
+    <li>Waiting, 13 platforms: 5dive and OpenRig (agent fleets), megha (cloud sessions), Aegis (REST and webhooks around Claude Code)</li>
+  </ul>
+  <p class="note">Kinds are our classification.</p>
+</section>
+
+<!-- 20 -->
+<section class="slide">
+  <p class="kicker">Clients · the ACP docs Clients page</p>
+  <h1>Three acts</h1>
+  <ul>
+    <li>Born in the IDE: one plugin per agent, per editor, solved once (32 clients; 5 joined this quarter)</li>
+    <li>Then development environments outside the editor: still software, not files (65; 28 this quarter)</li>
+    <li>Now chat and integration: people talk to agents where they work (40); programs call agents (13)</li>
+    <li>Business assistants so far: 2 of the 40 chat and messaging clients</li>
+  </ul>
+</section>
+
+<!-- 21 -->
+<section class="slide">
+  <p class="kicker">What to watch</p>
+  <h1>What to watch</h1>
+  <ul>
+    <li>A network transport: the ACP spec defines stdio only; HTTP and WebSocket are an RFD at Draft stage</li>
+    <li>ACP v2: the proposal and its fifteen RFDs moved to Preview on 20 November 2026</li>
+    <li>The queue: 182 pull requests, 1 with a review decision; the registry went from 42 to 46 agents since 1 October</li>
+    <li>Messaging: 13 new chat and messaging clients this quarter, second only to development environments</li>
+  </ul>
+</section>
+
+<!-- 22 -->
+<section class="slide">
+  <p class="kicker">Appendix · Agents · the ACP registry's history</p>
+  <h1>Why agents leave the registry</h1>
+  <table class="small">
+    <tr><th>Reason</th><th class="n">Delistings</th><th>Examples</th></tr>
+    <tr><td>Authentication policy</td><td class="n">6</td><td>The 2025-12-25 purge; Claude itself was parked and relisted</td></tr>
+    <tr><td>Failed the registry's checks</td><td class="n">3</td><td>DimCode (postinstall script), siGit (non-JSON on stdout)</td></tr>
+    <tr><td>Rename, merge or consolidation</td><td class="n">3</td><td>Claude Code → Claude Agent, kilo-code → kilo, OpenCode V2</td></tr>
+    <tr><td>Unexplained or incidental</td><td class="n">2</td><td>Junie, Stakpak, both relisted days later</td></tr>
+  </table>
+  <div class="call">Quarantine is the commoner exit: 19 times, an agent stayed listed but its updates were held back.</div>
+  <p class="note">Reasons are our classification, from each delisting's commit and pull request.</p>
+</section>
+
+<!-- 23 -->
+<section class="slide">
+  <p class="kicker">Appendix · Agents · the ACP registry's feeds</p>
+  <h1>One registry, four feeds</h1>
+  <table>
+    <tr><th>Feed</th><th class="n">Agents</th><th>Used by</th><th>Differs by</th></tr>
+    <tr><td>registry.json</td><td class="n">46</td><td>Zed and most third-party clients</td><td>GitHub Copilot CLI, not Copilot</td></tr>
+    <tr><td>registry-for-jetbrains.json</td><td class="n">46</td><td>JetBrains AI Assistant</td><td>GitHub Copilot, not the CLI</td></tr>
+    <tr><td>…-jetbrains-preview.json</td><td class="n">46</td><td>JetBrains nightly builds</td><td>preview versions where offered</td></tr>
+    <tr><td>…-jetbrains-air.json</td><td class="n">45</td><td>JetBrains Air</td><td>no Gemini CLI</td></tr>
+  </table>
+</section>
+
+<!-- 24 -->
+<section class="slide">
+  <p class="kicker">Appendix · Agents · the ACP docs Agents page</p>
+  <div class="chart"><img src="../../snapshots/2026-11-30/charts/agents-page-over-time-deck.png" alt="ACP agents on the docs Agents page"></div>
+</section>
+
+<!-- 25 -->
+<section class="slide">
+  <p class="kicker">Appendix · Agents · registry, queue and Agents page merged</p>
+  <div class="chart"><img src="../../snapshots/2026-11-30/charts/agents-all-over-time-deck.png" alt="All ACP agents, every list merged"></div>
+</section>
+
+<!-- 27 -->
+<section class="slide">
+  <p class="kicker">Appendix</p>
+  <h1>Method</h1>
+  <ul class="tight">
+    <li>One snapshot, 30 November 2026, of every list: the registry and its feeds, its open pull requests, the docs Agents and Clients pages</li>
+    <li>Dates come from each list's own git history: when an entry first appeared, not when we first saw it</li>
+    <li>Clients are counted once per product, not per listing</li>
+    <li>Kinds, segments, maker types and removal reasons are our classification; counts, dates and stars are facts</li>
+    <li>Star counts are skewed, so the slides quote medians and the largest examples, never sums</li>
+  </ul>
+</section>
+
+<!-- 28 -->
+<section class="slide">
+  <h1>Sources</h1>
+  <ul class="tight">
+    <li>ACP registry, its feeds and pull requests: github.com/agentclientprotocol/registry</li>
+    <li>ACP clients and agents pages, transports, RFDs: github.com/agentclientprotocol/agent-client-protocol and agentclientprotocol.com</li>
+    <li>JetBrains: blog.jetbrains.com/ai/2026/01/acp-agent-registry</li>
+    <li>Dataset: github.com/markpollack/acp-landscape-data, snapshot 2026-11-30</li>
+  </ul>
+</section>
+
+<script>
+const FOOT = "v5 (shared edition) · data 2026-11-30";
+const slides = document.querySelectorAll(".slide");
+slides.forEach((s, i) => {
+  if (i === 0) return;
+  const f = document.createElement("div");
+  f.className = "foot";
+  f.innerHTML = `<span>The ACP Landscape, November 2026</span><span>${FOOT} · ${i + 1}/${slides.length}</span>`;
+  s.appendChild(f);
+});
+</script>
+</body>
+</html>

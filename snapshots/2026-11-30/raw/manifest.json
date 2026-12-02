@@ -1,0 +1,35 @@
+{
+  "collected_at": "2026-11-30T18:22:11+00:00",
+  "sources": {
+    "registry": {
+      "source": "agentclientprotocol/registry",
+      "commit": "15419628bcf74d0dd11bf5d85e7cedd95fcf7bff",
+      "committed_at": "2026-11-30T17:29:21+00:00",
+      "open-prs": 182,
+      "merged-prs": 331,
+      "closed-prs": 441
+    },
+    "docs-pages": {
+      "source": "agentclientprotocol/agent-client-protocol",
+      "pages": {
+        "clients-page": "docs/get-started/clients.mdx",
+        "agents-page": "docs/get-started/agents.mdx"
+      },
+      "commit": "927e31867b31b1e3c961c7edee7e3680b90be718",
+      "committed_at": "2026-11-26T14:01:32+00:00"
+    },
+    "registry-feeds": {
+      "registry": 46,
+      "registry-for-jetbrains": 46,
+      "registry-for-jetbrains-preview": 46,
+      "registry-for-jetbrains-air": 45
+    },
+    "github": {
+      "repositories": 185
+    },
+    "github-manifests": {
+      "repositories": 147
+    }
+  },
+  "finished_at": "2026-11-30T18:45:06+00:00"
+}

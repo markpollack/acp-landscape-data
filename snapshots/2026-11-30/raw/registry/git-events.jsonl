@@ -1,0 +1,86 @@
+{"commit": "860b104704508c656c32ec498fa10242fc17ef3b", "date": "2025-12-17T14:00:38+01:00", "status": "A", "path": "auggie/agent.json"}
+{"commit": "860b104704508c656c32ec498fa10242fc17ef3b", "date": "2025-12-17T14:00:38+01:00", "status": "A", "path": "mistral-vibe/agent.json"}
+{"commit": "860b104704508c656c32ec498fa10242fc17ef3b", "date": "2025-12-17T14:00:38+01:00", "status": "A", "path": "opencode/agent.json"}
+{"commit": "860b104704508c656c32ec498fa10242fc17ef3b", "date": "2025-12-17T14:00:38+01:00", "status": "A", "path": "stakpak/agent.json"}
+{"commit": "83956920a7bb44083bef014e5a1fd19c7c26e1e0", "date": "2025-12-17T19:23:01+01:00", "status": "A", "path": "cagent/agent.json"}
+{"commit": "83956920a7bb44083bef014e5a1fd19c7c26e1e0", "date": "2025-12-17T19:23:01+01:00", "status": "A", "path": "claude-code/agent.json"}
+{"commit": "83956920a7bb44083bef014e5a1fd19c7c26e1e0", "date": "2025-12-17T19:23:01+01:00", "status": "A", "path": "code-assistant/agent.json"}
+{"commit": "83956920a7bb44083bef014e5a1fd19c7c26e1e0", "date": "2025-12-17T19:23:01+01:00", "status": "A", "path": "codex/agent.json"}
+{"commit": "83956920a7bb44083bef014e5a1fd19c7c26e1e0", "date": "2025-12-17T19:23:01+01:00", "status": "A", "path": "gemini/agent.json"}
+{"commit": "83956920a7bb44083bef014e5a1fd19c7c26e1e0", "date": "2025-12-17T19:23:01+01:00", "status": "A", "path": "goose/agent.json"}
+{"commit": "83956920a7bb44083bef014e5a1fd19c7c26e1e0", "date": "2025-12-17T19:23:01+01:00", "status": "A", "path": "kimi/agent.json"}
+{"commit": "83956920a7bb44083bef014e5a1fd19c7c26e1e0", "date": "2025-12-17T19:23:01+01:00", "status": "A", "path": "qwen-code/agent.json"}
+{"commit": "53d3a2a21b4962888e6d1f1f4a6885c33dc8a163", "date": "2025-12-19T15:46:58+01:00", "status": "R", "path": "claude/agent.json", "from_path": "claude-code/agent.json"}
+{"commit": "06f2dc8e2bf79b1afda5b6727bc217966ee50103", "date": "2025-12-25T17:20:43+01:00", "status": "R", "path": "_not_yet_unsupported/cagent/agent.json", "from_path": "cagent/agent.json"}
+{"commit": "06f2dc8e2bf79b1afda5b6727bc217966ee50103", "date": "2025-12-25T17:20:43+01:00", "status": "R", "path": "_not_yet_unsupported/claude/agent.json", "from_path": "claude/agent.json"}
+{"commit": "06f2dc8e2bf79b1afda5b6727bc217966ee50103", "date": "2025-12-25T17:20:43+01:00", "status": "R", "path": "_not_yet_unsupported/code-assistant/agent.json", "from_path": "code-assistant/agent.json"}
+{"commit": "06f2dc8e2bf79b1afda5b6727bc217966ee50103", "date": "2025-12-25T17:20:43+01:00", "status": "R", "path": "_not_yet_unsupported/goose/agent.json", "from_path": "goose/agent.json"}
+{"commit": "06f2dc8e2bf79b1afda5b6727bc217966ee50103", "date": "2025-12-25T17:20:43+01:00", "status": "R", "path": "_not_yet_unsupported/kimi/agent.json", "from_path": "kimi/agent.json"}
+{"commit": "06f2dc8e2bf79b1afda5b6727bc217966ee50103", "date": "2025-12-25T17:20:43+01:00", "status": "R", "path": "_not_yet_unsupported/stakpak/agent.json", "from_path": "stakpak/agent.json"}
+{"commit": "3483bf0311779c22872ee7cebc4157ab1b1429a4", "date": "2025-12-25T17:50:23+01:00", "status": "R", "path": "_not_yet_unsupported/claude-acp/agent.json", "from_path": "_not_yet_unsupported/claude/agent.json"}
+{"commit": "3483bf0311779c22872ee7cebc4157ab1b1429a4", "date": "2025-12-25T17:50:23+01:00", "status": "R", "path": "codex-acp/agent.json", "from_path": "codex/agent.json"}
+{"commit": "468b396c0164fc643c3ca7a35cf3c32c939be7ba", "date": "2026-01-16T11:36:09+01:00", "status": "A", "path": "github-copilot/agent.json"}
+{"commit": "77e64ed94581d76d4a8732fe93172d3e29081b85", "date": "2026-01-20T13:28:00+01:00", "status": "A", "path": "factory-droid/agent.json"}
+{"commit": "d68c05d55ead373260c18f4be8c1a7b72d8173d7", "date": "2026-01-28T10:00:11+01:00", "status": "R", "path": "claude-code-acp/agent.json", "from_path": "_not_yet_unsupported/claude-acp/agent.json"}
+{"commit": "405e963052d3d788fd349ec9dd9d99b0cd047fb5", "date": "2026-02-05T18:13:00+01:00", "status": "A", "path": "junie-acp/agent.json"}
+{"commit": "3459799d5abf2461f10e4c5558521ceb279680cb", "date": "2026-02-05T23:57:09+01:00", "status": "R", "path": "_not_yet_unsupported/junie-acp/agent.json", "from_path": "junie-acp/agent.json"}
+{"commit": "baf0d63673a73c4392e6113a943a5e1570cb91c3", "date": "2026-02-06T14:27:17+01:00", "status": "A", "path": "qoder/agent.json"}
+{"commit": "eed48e5bf43289a8bc4cf3f706bf41ce07ef2528", "date": "2026-02-06T14:34:42+01:00", "status": "D", "path": "_not_yet_unsupported/kimi/agent.json"}
+{"commit": "bb1b44abe4f035ff75f4adfba18537b5470bd000", "date": "2026-02-06T14:35:43+01:00", "status": "A", "path": "kimi/agent.json"}
+{"commit": "63037df07a320197cc55fdd25e5bfe693a8a6e1e", "date": "2026-02-09T18:15:46+01:00", "status": "R", "path": "junie-acp/agent.json", "from_path": "_not_yet_unsupported/junie-acp/agent.json"}
+{"commit": "e69c745a6d483d2175d30d2dc413c255e1c6f59e", "date": "2026-02-10T21:19:36+01:00", "status": "A", "path": "corust-agent/agent.json"}
+{"commit": "b1fcb0e6c0f4d3dd7c39686e650f74e4c96c11fe", "date": "2026-02-10T21:22:35+01:00", "status": "A", "path": "codebuddy-code/agent.json"}
+{"commit": "c4d32417de9ca99a6692e5cadc684a255df248a2", "date": "2026-02-10T21:25:55+01:00", "status": "A", "path": "stakpak/agent.json"}
+{"commit": "a0eb68e4abee55fa38279e21ef6b05019395442f", "date": "2026-02-11T12:34:27+01:00", "status": "D", "path": "_not_yet_unsupported/stakpak/agent.json"}
+{"commit": "c274f17f728f7fd11097ce51436b812892b15184", "date": "2026-02-11T17:40:21+00:00", "status": "R", "path": "_not_yet_unsupported/stakpak/agent.json", "from_path": "stakpak/agent.json"}
+{"commit": "bd5d51656802bd40fe49c6ea735f319351b027ef", "date": "2026-02-12T09:53:21+00:00", "status": "R", "path": "stakpak/agent.json", "from_path": "_not_yet_unsupported/stakpak/agent.json"}
+{"commit": "4a348f2cbc7eb92a73902d24619980673a0a8f2c", "date": "2026-02-15T19:13:59+01:00", "status": "A", "path": "cline/agent.json"}
+{"commit": "d78362e511f251f43b93676dc62aed7f2ce63561", "date": "2026-02-17T20:41:26+01:00", "status": "A", "path": "claude-acp/agent.json"}
+{"commit": "d78362e511f251f43b93676dc62aed7f2ce63561", "date": "2026-02-17T20:41:26+01:00", "status": "D", "path": "claude-code-acp/agent.json"}
+{"commit": "66db432dbc2499406352933fb20761b87b4f2d45", "date": "2026-02-23T09:43:47+01:00", "status": "A", "path": "goose/agent.json"}
+{"commit": "8354de0dad46c04cc5496569e724489d31718fcf", "date": "2026-02-23T10:20:47+01:00", "status": "A", "path": "autohand/agent.json"}
+{"commit": "a7023f1d13b8f60e6e02ce3e1f496b8d808bd6ab", "date": "2026-02-24T10:34:04+01:00", "status": "A", "path": "minion-code/agent.json"}
+{"commit": "2ccadcf9631689ef1194be45e60b61a4c9b63650", "date": "2026-02-27T00:28:25+01:00", "status": "D", "path": "_not_yet_unsupported/cagent/agent.json"}
+{"commit": "2ccadcf9631689ef1194be45e60b61a4c9b63650", "date": "2026-02-27T00:28:25+01:00", "status": "D", "path": "_not_yet_unsupported/code-assistant/agent.json"}
+{"commit": "2ccadcf9631689ef1194be45e60b61a4c9b63650", "date": "2026-02-27T00:28:25+01:00", "status": "D", "path": "_not_yet_unsupported/goose/agent.json"}
+{"commit": "3327c2a73fba7db74be35cb08f0a16371aa48171", "date": "2026-02-27T17:09:17+01:00", "status": "A", "path": "kilo-code/agent.json"}
+{"commit": "a7488dc45c07487a42f1d786a39e45cafd36f406", "date": "2026-02-27T17:09:17+01:00", "status": "A", "path": "kilo/agent.json"}
+{"commit": "7793bdafdf040fb98163ef8cda91675752534b01", "date": "2026-02-27T17:09:17+01:00", "status": "D", "path": "kilo-code/agent.json"}
+{"commit": "17b940ce98dffe9141343ddf5c2e3aa40fcc838b", "date": "2026-02-27T17:22:07+01:00", "status": "R", "path": "junie/agent.json", "from_path": "junie-acp/agent.json"}
+{"commit": "96f9ab89df1497f6d5080717119667fbbbe9a118", "date": "2026-02-27T17:23:06+01:00", "status": "A", "path": "pi-acp/agent.json"}
+{"commit": "2acf5ffa532724c136f0123e3a81e79b70451af3", "date": "2026-02-28T16:29:42+01:00", "status": "A", "path": "amp-acp/agent.json"}
+{"commit": "8f2bb56df2c2953b8b961894b34d5651f4687c30", "date": "2026-03-03T10:19:44+01:00", "status": "A", "path": "github-copilot-cli/agent.json"}
+{"commit": "12dcbe370388e7b422ca967647eda329ba6a2fe7", "date": "2026-03-04T11:21:03+01:00", "status": "A", "path": "cursor-acp/agent.json"}
+{"commit": "60364354104cc73f34125f20b7ed9ba927a6cff7", "date": "2026-03-04T11:35:05+01:00", "status": "R", "path": "cursor/agent.json", "from_path": "cursor-acp/agent.json"}
+{"commit": "49cb149d6e5840118e6ac18ab6ecbff893171ed7", "date": "2026-03-05T09:11:42+01:00", "status": "A", "path": "crow-cli/agent.json"}
+{"commit": "2f41f1cb65dd054d9f3c4b51ce0038286b57bb5b", "date": "2026-03-05T11:00:20+01:00", "status": "A", "path": "dimcode/agent.json"}
+{"commit": "0c0eb667ddfb7d27066078c7fef318801bfabdb8", "date": "2026-03-05T18:00:16+01:00", "status": "R", "path": "codebuddy/agent.json", "from_path": "codebuddy-code/agent.json"}
+{"commit": "ec81a72e33ff6f7ecb5a351d3edcecb2f3e9d654", "date": "2026-03-05T17:29:14+00:00", "status": "R", "path": "codebuddy-code/agent.json", "from_path": "codebuddy/agent.json"}
+{"commit": "04dececfb0020c55ae8cf1c8802c968328276018", "date": "2026-03-06T08:05:35+01:00", "status": "A", "path": "nova/agent.json"}
+{"commit": "08e79a9c319039936a1b8cb6f644c482e804ab93", "date": "2026-03-09T06:05:37+00:00", "status": "A", "path": "fast-agent/agent.json"}
+{"commit": "5903f1a2dc4b844c6962127898616016f058cf10", "date": "2026-03-12T10:06:57+01:00", "status": "A", "path": "deepagents/agent.json"}
+{"commit": "7ffdc170b269817303642b657061f7eea0199df9", "date": "2026-04-04T07:59:38+00:00", "status": "D", "path": "dimcode/agent.json"}
+{"commit": "fedcb4c55539fb658af3c73f7bd71d61d04e0225", "date": "2026-04-28T19:22:00+02:00", "status": "A", "path": "poolside/agent.json"}
+{"commit": "489b226c0f4b2fddcc76404c61805a1b3b29f5b9", "date": "2026-04-28T19:22:40+02:00", "status": "A", "path": "dirac/agent.json"}
+{"commit": "1a665e2f3b8a985566f151f86959854efa87acea", "date": "2026-04-28T17:23:52+00:00", "status": "A", "path": "agoragentic-acp/agent.json"}
+{"commit": "afa62218e3f1de96942426fbc70cf3defae9f9c0", "date": "2026-04-28T17:34:32+00:00", "status": "A", "path": "cortex-code/agent.json"}
+{"commit": "c61be94a0c4425481000086e435cd0433ae2cc21", "date": "2026-04-29T14:12:38+00:00", "status": "A", "path": "dimcode/agent.json"}
+{"commit": "cc1d20de57b8e2fb640b60075ccadd87ba5e57df", "date": "2026-04-29T14:13:06+00:00", "status": "A", "path": "sigit/agent.json"}
+{"commit": "362078a45b278c40d2db1eb968b5351ca9a6b751", "date": "2026-04-29T14:19:00+00:00", "status": "A", "path": "vtcode/agent.json"}
+{"commit": "0a93d0d171a537d7d203f1f40a01c6dec668870d", "date": "2026-04-29T14:32:02+00:00", "status": "A", "path": "llmrix-devtool/agent.json"}
+{"commit": "cfb8bbb58cd9080d56e967ff21a6c33abc820930", "date": "2026-04-29T16:45:41+02:00", "status": "D", "path": "llmrix-devtool/agent.json"}
+{"commit": "20a636453f30c8f2b98a151af83f7aa064a45a9c", "date": "2026-04-29T16:48:21+02:00", "status": "D", "path": "sigit/agent.json"}
+{"commit": "f3826ddd6e35951ea9b7fd0cf43c35a30c3c64cd", "date": "2026-04-30T09:50:15+00:00", "status": "A", "path": "glm-acp-agent/agent.json"}
+{"commit": "243741e4cc63b12fd8a2c38dca85bfcec2634f0c", "date": "2026-05-04T08:29:55+00:00", "status": "A", "path": "sigit/agent.json"}
+{"commit": "5f75875636222bd33dedf17a85991ebf6f795b92", "date": "2026-05-29T11:45:44+02:00", "status": "A", "path": "grok-build/agent.json"}
+{"commit": "624eb7eac1501c060baee4097bc93bd5ffe48424", "date": "2026-06-15T08:43:48+00:00", "status": "A", "path": "devin/agent.json"}
+{"commit": "9ac4db3ccdedce86f279a385cd866f68d40a30b7", "date": "2026-07-06T14:05:52+02:00", "status": "A", "path": "harn/agent.json"}
+{"commit": "a3d294f480dee2e506a1c51f802455d4d49783a2", "date": "2026-08-20T17:08:17+02:00", "status": "A", "path": "antigravity-acp/agent.json"}
+{"commit": "420328a2430da7f275839d0ac531f286c0ecbb1f", "date": "2026-09-08T11:31:53+02:00", "status": "A", "path": "kimchi/agent.json"}
+{"commit": "e6ee4459191372a55f2c6cebce1cc1a2aeaf9a64", "date": "2026-09-12T20:02:13+02:00", "status": "A", "path": "minimax-code/agent.json"}
+{"commit": "041c5cfccec528a205c63d73a2f69fa3a69a184f", "date": "2026-10-14T00:53:15+00:00", "status": "A", "path": "bob/agent.json"}
+{"commit": "646939317b05898b2ac44546f4701facb93647aa", "date": "2026-10-21T13:21:43+02:00", "status": "A", "path": "opencode-v2/agent.json"}
+{"commit": "fac5dbff167e369c592770be47bd44c1732f257c", "date": "2026-11-02T13:43:18+01:00", "status": "A", "path": "kiro/agent.json"}
+{"commit": "9f2837a922c750b41d593f36ecaf1849302d648d", "date": "2026-11-06T18:35:09+01:00", "status": "A", "path": "kimi-code/agent.json"}
+{"commit": "f0447893e12bdcde29b85e7fdc4aa421accd4376", "date": "2026-11-13T14:32:39+01:00", "status": "A", "path": "muse-code/agent.json"}
+{"commit": "b1534631422d637249fd4eb90f34307cb5c85dd7", "date": "2026-11-23T14:39:54+00:00", "status": "D", "path": "opencode-v2/agent.json"}

@@ -1,0 +1,62 @@
+{
+  "id": "kimchi",
+  "name": "Kimchi",
+  "version": "1.37.6",
+  "description": "Coding agent powered by multi-model orchestration",
+  "repository": "https://github.com/getkimchi/kimchi",
+  "website": "https://kimchi.dev",
+  "authors": [
+    "Kimchi"
+  ],
+  "license": "Apache-2.0",
+  "license_url": "https://github.com/getkimchi/kimchi/blob/master/LICENSE",
+  "distribution": {
+    "binary": {
+      "darwin-aarch64": {
+        "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.37.6/kimchi_darwin_arm64.tar.gz",
+        "sha256": "2d66ddb853741c04b452f93964a5b533273f1195b9b9031f4bb71fe464d06fd7",
+        "cmd": "./bin/kimchi",
+        "args": [
+          "--mode",
+          "acp"
+        ]
+      },
+      "darwin-x86_64": {
+        "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.37.6/kimchi_darwin_amd64.tar.gz",
+        "sha256": "ca176f628f1cbd853423b63384277998b854be891b4db313a89c904d6bf98728",
+        "cmd": "./bin/kimchi",
+        "args": [
+          "--mode",
+          "acp"
+        ]
+      },
+      "linux-aarch64": {
+        "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.37.6/kimchi_linux_arm64.tar.gz",
+        "sha256": "c2a3fe6e7038ad7b0b165ce962577a151722804a1804aa6767e02d7fa37dee1a",
+        "cmd": "./bin/kimchi",
+        "args": [
+          "--mode",
+          "acp"
+        ]
+      },
+      "linux-x86_64": {
+        "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.37.6/kimchi_linux_amd64.tar.gz",
+        "sha256": "3df984fd2e98c9a76201cc8d192208d6dbb6f6394bee2a539b139d1e68c91333",
+        "cmd": "./bin/kimchi",
+        "args": [
+          "--mode",
+          "acp"
+        ]
+      },
+      "windows-x86_64": {
+        "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.37.6/kimchi_windows_amd64.zip",
+        "sha256": "381e36b89f39066ad1a8aa696ad3695cf15f0b6639c043041fe46c963cfae732",
+        "cmd": "./bin/kimchi.exe",
+        "args": [
+          "--mode",
+          "acp"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+# Collect today's snapshot, build it and draw the charts.
+#
+# Safe to run every day: an existing snapshot is reused rather than collected again. When the
+# sources hold something not yet classified (a new client, agent, open pull request or
+# removal), the build stops and names it; add the rows to classification/ and run this again.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+date="${1:-$(date -u +%F)}"
+if [[ ! -d "snapshots/$date/raw" ]]; then
+  uv run acp-collect --date "$date"
+fi
+uv run acp-build --date "$date"
+uv run acp-charts --date "$date"

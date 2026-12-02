@@ -1,0 +1,205 @@
+listing_key,section,name,client_id,role
+editors-and-ides|https://github.com/anycode-ade/anycode,Editors and IDEs,Anycode,anycode,primary
+editors-and-ides|https://athas.dev,Editors and IDEs,Athas,athas,primary
+editors-and-ides|https://github.com/Areo-Joe/chrome-acp,Editors and IDEs,Chrome ACP,chrome-acp,primary
+editors-and-ides|https://github.com/aganhui/acp-sidepanel,Editors and IDEs,ACP Sidebar,acp-sidebar,primary
+editors-and-ides|https://github.com/xenodium/agent-shell,Editors and IDEs,agent-shell.el,agent-shell,primary
+editors-and-ides|https://marketplace.visualstudio.com/items?itemName=AntonSubbotin.exo,Editors and IDEs,Exo for VSCode,exo,primary
+editors-and-ides|https://www.jetbrains.com/help/ai-assistant/acp.html,Editors and IDEs,JetBrains,jetbrains,primary
+editors-and-ides|https://necoder.com/en/,Editors and IDEs,necoder,necoder,primary
+editors-and-ides|https://neovim.io,Editors and IDEs,neovim,,heading
+editors-and-ides|https://github.com/olimorris/codecompanion.nvim,Editors and IDEs,CodeCompanion,codecompanion,primary
+editors-and-ides|https://github.com/carlos-algms/agentic.nvim,Editors and IDEs,carlos-algms/agentic.nvim,agentic-nvim,primary
+editors-and-ides|https://github.com/yetone/avante.nvim,Editors and IDEs,yetone/avante.nvim,avante-nvim,primary
+editors-and-ides|https://github.com/Ruddickmg/hermes.nvim,Editors and IDEs,hermes.nvim,hermes-nvim,primary
+editors-and-ides|https://obsidian.md,Editors and IDEs,Obsidian,,heading
+editors-and-ides|https://github.com/RAIT-09/obsidian-agent-client,Editors and IDEs,Agent Client,obsidian-agent-client,primary
+editors-and-ides|https://github.com/donivatamazondotcom/obsidian-agent-console,Editors and IDEs,Agent Console,obsidian-agent-console,primary
+editors-and-ides|https://github.com/logancyang/obsidian-copilot,Editors and IDEs,Copilot for Obsidian,obsidian-copilot,primary
+editors-and-ides|https://github.com/vlln/obsidian-harness,Editors and IDEs,Obsidian Harness,obsidian-harness,primary
+editors-and-ides|https://oleafly.com,Editors and IDEs,Oleafly,oleafly,primary
+editors-and-ides|https://openknowledge.ai,Editors and IDEs,Open Knowledge,open-knowledge,primary
+editors-and-ides|https://pulsar-edit.dev,Editors and IDEs,Pulsar,pulsar-acp-agent,primary
+editors-and-ides|https://www.qt.io/development/tools/qt-creator-ide,Editors and IDEs,Qt Creator,qt-creator-acp,primary
+editors-and-ides|https://www.sublimetext.com,Editors and IDEs,Sublime Text,sublime-acp,primary
+editors-and-ides|https://github.com/3DLabInstruments/UnityACPClient,Editors and IDEs,Unity ACP Client,unity-acp-client,primary
+editors-and-ides|https://github.com/nuskey8/UnityAgentClient,Editors and IDEs,Unity Agent Client,unity-agent-client,primary
+editors-and-ides|https://marketplace.visualstudio.com/items?itemName=poolside-ai.vs-acp-assistant,Editors and IDEs,Poolside Assistant,poolside-assistant,primary
+editors-and-ides|visual-studio-code,Editors and IDEs,Visual Studio Code,,heading
+editors-and-ides|https://github.com/formulahendry/vscode-acp,Editors and IDEs,ACP Client,acp-client-vscode,primary
+editors-and-ides|https://github.com/solutionsunity/acp-patchbay,Editors and IDEs,ACP Patchbay,acp-patchbay,primary
+editors-and-ides|https://marketplace.visualstudio.com/items?itemName=duclvz.acp-pro,Editors and IDEs,ACP Pro Extension,acp-pro,primary
+editors-and-ides|https://open-vsx.org/extension/duclvz/acp-pro,Editors and IDEs,ACP Pro Extension,acp-pro,variant
+editors-and-ides|https://marketplace.visualstudio.com/items?itemName=multicoder.multicoder,Editors and IDEs,Multicoder,multicoder,primary
+editors-and-ides|https://marketplace.visualstudio.com/items?itemName=poolside-ai.acp-assistant,Editors and IDEs,Poolside Assistant,poolside-assistant,variant
+editors-and-ides|https://github.com/LeulAria/volt,Editors and IDEs,Volt,volt,primary
+editors-and-ides|https://zed.dev/docs/ai/external-agents,Editors and IDEs,Zed,zed,primary
+editors-and-ides|https://www.zotero.org,Editors and IDEs,Zotero,zusia,primary
+cli-and-tui|https://github.com/openclaw/acpx,CLI and TUI,acpx (CLI),acpx,primary
+cli-and-tui|https://github.com/tfcace/hash,CLI and TUI,Hash (shell),hash-shell,primary
+cli-and-tui|https://github.com/smagnuso/hydra-acp,CLI and TUI,Hydra,hydra-acp,primary
+cli-and-tui|https://github.com/Kagura-0001/lucid,CLI and TUI,lucid,lucid,primary
+cli-and-tui|https://github.com/openma-ai/Martty,CLI and TUI,Martty,martty,primary
+cli-and-tui|https://github.com/pi-is314/opencode-acp-client,CLI and TUI,opencode-acp-client,opencode-acp-client,primary
+cli-and-tui|https://github.com/tilework-tech/nori-cli,CLI and TUI,Nori CLI,nori-cli,primary
+cli-and-tui|https://github.com/stablyai/orca,CLI and TUI,Orca CLI,orca,also_listed
+cli-and-tui|https://github.com/poolsideai/pool,CLI and TUI,pool,pool,primary
+cli-and-tui|https://github.com/EverMind-AI/Raven,CLI and TUI,Raven,raven,primary
+cli-and-tui|https://www.batrachian.ai/,CLI and TUI,Toad,toad,primary
+cli-and-tui|https://github.com/microsoft/intelligent-terminal,CLI and TUI,Intelligent Terminal,intelligent-terminal,primary
+cli-and-tui|https://github.com/getspur/SpurCode,CLI and TUI,SpurCode,spurcode,primary
+cli-and-tui|https://github.com/ranvirsingh/acp-runner,CLI and TUI,acp-runner,acp-runner,primary
+desktop-and-web|https://github.com/formulahendry/acp-ui,Desktop and Web,ACP UI,acp-ui,primary
+desktop-and-web|https://github.com/ClickPM/AcpAgentClient,Desktop and Web,AcpAgent Client,acpagent-client,primary
+desktop-and-web|https://acpira.com,Desktop and Web,Acpira,acpira,primary
+desktop-and-web|https://github.com/sxhxliang/agent-studio,Desktop and Web,Agent Studio,agent-studio,primary
+desktop-and-web|https://github.com/agentconnect-md/agentconnect,Desktop and Web,AgentConnect,agentconnect,primary
+desktop-and-web|https://github.com/agentrq/agentrq,Desktop and Web,AgentRQ,agentrq,primary
+desktop-and-web|https://github.com/iOfficeAI/AionUi,Desktop and Web,AionUi,aionui,primary
+desktop-and-web|https://github.com/AiRC-ai/AiRC-Orchestration,Desktop and Web,AiRC Orchestration,airc-orchestration,primary
+desktop-and-web|https://aizen.win,Desktop and Web,aizen,aizen,primary
+desktop-and-web|https://github.com/Alekla0126/alchemist-coder,Desktop and Web,Alchemist Coder,alchemist-coder,primary
+desktop-and-web|https://bellowsai.app,Desktop and Web,Bellows,bellows,primary
+desktop-and-web|https://braide.dev,Desktop and Web,Braide,braide,primary
+desktop-and-web|https://cpcl.dev,Desktop and Web,Capsule,capsule,primary
+desktop-and-web|https://github.com/joeyshi12/casper,Desktop and Web,Casper,casper,primary
+desktop-and-web|https://chipschat.ai,Desktop and Web,Chips,chips,primary
+desktop-and-web|https://github.com/zhangcongmr/clover,Desktop and Web,Clover,clover,primary
+desktop-and-web|https://callbro.ai,Desktop and Web,CallBro,callbro,primary
+desktop-and-web|https://github.com/xintaofei/codeg,Desktop and Web,Codeg,codeg,primary
+desktop-and-web|https://coincide.dev,Desktop and Web,Coincide,coincide,primary
+desktop-and-web|https://github.com/compozy/compozy,Desktop and Web,CompozyOS,compozy,primary
+desktop-and-web|https://github.com/daruda-ai/daruda,Desktop and Web,Daruda,daruda,primary
+desktop-and-web|https://github.com/ThinkInAIXYZ/deepchat,Desktop and Web,DeepChat,deepchat,primary
+desktop-and-web|https://devin.ai/desktop,Desktop and Web,Devin Desktop,devin-desktop,primary
+desktop-and-web|https://github.com/Zfinix/eleven,Desktop and Web,Eleven,eleven,primary
+desktop-and-web|https://fabriqa.ai,Desktop and Web,fabriqa.ai,fabriqa,primary
+desktop-and-web|https://github.com/Piebald-AI/gemini-cli-desktop,Desktop and Web,gemini-cli-desktop,gemini-cli-desktop,primary
+desktop-and-web|https://ghosty.studio,Desktop and Web,Ghosty Teams,ghosty-teams,primary
+desktop-and-web|https://github.com/diodeme/Gold-Band,Desktop and Web,Gold Band,gold-band,primary
+desktop-and-web|https://github.com/OpenSource03/harnss,Desktop and Web,Harnss,harnss,primary
+desktop-and-web|https://github.com/recailai/jockey,Desktop and Web,Jockey,jockey,primary
+desktop-and-web|https://www.gitkraken.com/kepler,Desktop and Web,Kepler,kepler,primary
+desktop-and-web|https://github.com/Reqeique/Kronos,Desktop and Web,Kronos,kronos,primary
+desktop-and-web|https://www.littleguys.dev,Desktop and Web,littleguys,littleguys,primary
+desktop-and-web|https://lody.ai,Desktop and Web,Lody,lody,primary
+desktop-and-web|https://minion-mind.nebulame.com/,Desktop and Web,Minion Mind,minion-mind,primary
+desktop-and-web|https://github.com/inercia/mitto,Desktop and Web,Mitto,mitto,primary
+desktop-and-web|https://github.com/beyond5959/ngent,Desktop and Web,Ngent,ngent,primary
+desktop-and-web|https://github.com/savvasioakeim/OctoShell,Desktop and Web,OctoShell,octoshell,primary
+desktop-and-web|https://github.com/martianacademy/olympus-coder,Desktop and Web,Olympus Coder,olympus-coder,primary
+desktop-and-web|https://github.com/EvanZhang008/open-walnut,Desktop and Web,Open Walnut,open-walnut,primary
+desktop-and-web|https://onorca.dev,Desktop and Web,Orca,orca,primary
+desktop-and-web|https://orchestrator.inc,Desktop and Web,Orchestrator.inc,orchestrator-inc,primary
+desktop-and-web|https://orylo.io/en,Desktop and Web,Orylo,orylo,primary
+desktop-and-web|https://outmake.app,Desktop and Web,Outmake,outmake,primary
+desktop-and-web|https://github.com/maziluiosif/oxi,Desktop and Web,oxi,oxi,primary
+desktop-and-web|https://github.com/lukaisluka/Panda,Desktop and Web,Panda,panda,primary
+desktop-and-web|https://github.com/chenweigao/perch,Desktop and Web,Perch,perch,primary
+desktop-and-web|https://github.com/echoVic/pilion-browser,Desktop and Web,Pilion Browser,pilion-browser,primary
+desktop-and-web|https://poolside.ai/get-started,Desktop and Web,Poolside Desktop Assistant,poolside-desktop,primary
+desktop-and-web|https://github.com/prismalens/prismalens,Desktop and Web,PrismaLens,prismalens,primary
+desktop-and-web|https://github.com/QwenAudio/qwen-audio-agent,Desktop and Web,qwen-audio-agent,qwen-audio-agent,primary
+desktop-and-web|https://github.com/rayclaw/rayclaw?tab=readme-ov-file#acp-agent-client-protocol,Desktop and Web,RayClaw,rayclaw,primary
+desktop-and-web|https://github.com/rends-east/reemoat,Desktop and Web,Reemoat,reemoat,primary
+desktop-and-web|https://github.com/ma-pony/remote-agent-server,Desktop and Web,Remote Agent Server,remote-agent-server,primary
+desktop-and-web|https://github.com/SuperagenticAI/rlm-code,Desktop and Web,RLM Code,rlm-code,primary
+desktop-and-web|https://github.com/murray17/rovai-ai,Desktop and Web,Rovai AI,rovai,primary
+desktop-and-web|https://seira.bot,Desktop and Web,Seira,seira,primary
+desktop-and-web|https://shellular.dev,Desktop and Web,Shellular,shellular,also_listed
+desktop-and-web|https://sidequery.dev,Desktop and Web,Sidequery,sidequery,primary
+desktop-and-web|https://sikemux.com,Desktop and Web,Sikemux,sikemux,primary
+desktop-and-web|https://skylands.ai,Desktop and Web,Skylands,skylands,primary
+desktop-and-web|https://superlite.dev,Desktop and Web,Superlite,superlite,primary
+desktop-and-web|https://tesseract.dev,Desktop and Web,Tesseract,tesseract,primary
+desktop-and-web|https://tidewave.ai/,Desktop and Web,Tidewave,tidewave,primary
+desktop-and-web|https://github.com/tlbx-ai/tlbx,Desktop and Web,tlbx,tlbx,primary
+desktop-and-web|https://getvalo.dev,Desktop and Web,Valo,valo,primary
+desktop-and-web|https://github.com/Astrmira/Varin,Desktop and Web,Varin,varin,primary
+desktop-and-web|https://github.com/vibex-ai/vibex,Desktop and Web,Vibex,vibex,primary
+desktop-and-web|https://github.com/jazzenchen/VibeAround,Desktop and Web,VibeAround,vibearound,primary
+desktop-and-web|https://usevolant.com,Desktop and Web,Volant,volant,primary
+desktop-and-web|https://github.com/mcpc-tech/ai-elements-remix-template,Desktop and Web,Web Browser with AI SDK,web-browser-ai-sdk,primary
+desktop-and-web|https://yardlet.app,Desktop and Web,Yardlet,yardlet,primary
+desktop-and-web|https://zorvolabs.xyz,Desktop and Web,Zorvo,zorvo,primary
+desktop-and-web|https://github.com/dbkangaroo/kangaroo,Desktop and Web,Kangaroo,kangaroo,primary
+desktop-and-web|https://github.com/zvzuola/acp-components,Desktop and Web,ACP Components,acp-components,primary
+desktop-and-web|https://github.com/newioapp/acp-inspector,Desktop and Web,ACP Inspector,acp-inspector,primary
+desktop-and-web|https://newio.app,Desktop and Web,Newio,newio,primary
+desktop-and-web|https://github.com/ValueCell-ai/ClawX,Desktop and Web,ClawX,clawx,primary
+desktop-and-web|https://github.com/tonhowtf/omniget,Desktop and Web,OmniGet,omniget,primary
+desktop-and-web|https://github.com/Paca-AI/paca,Desktop and Web,Paca,paca,primary
+desktop-and-web|https://github.com/Threadlines/threadlines,Desktop and Web,Threadlines,threadlines,primary
+desktop-and-web|https://github.com/Zythum/fello,Desktop and Web,Fello,fello,primary
+desktop-and-web|https://github.com/happier-dev/happier,Desktop and Web,Happier,happier,primary
+notebook-and-data-tools|https://github.com/wiki3-ai/agent-client-kernel,Notebook and data tools,agent-client-kernel,agent-client-kernel,primary
+notebook-and-data-tools|https://github.com/thrashr888/alchemy,Notebook and data tools,Alchemy,alchemy,primary
+notebook-and-data-tools|https://github.com/sidequery/duckdb-acp,Notebook and data tools,sidequery/duckdb-acp,duckdb-acp,primary
+notebook-and-data-tools|https://github.com/marimo-team/marimo,Notebook and data tools,marimo notebook,marimo,primary
+notebook-and-data-tools|https://getspur.dev/spurlab,Notebook and data tools,SpurLab,spurlab,primary
+mobile-clients|https://github.com/fboldo/acpantenna,Mobile clients,acpantenna,acpantenna,primary
+mobile-clients|https://github.com/mantou132/AgentDeck,Mobile clients,AgentDeck,agentdeck,primary
+mobile-clients|https://agmente.halliharp.com,Mobile clients,Agmente,agmente,primary
+mobile-clients|https://chipschat.ai,Mobile clients,Chips,chips,also_listed
+mobile-clients|https://github.com/arafatamim/Ferngeist,Mobile clients,Ferngeist,ferngeist,primary
+mobile-clients|https://www.getpullrequest.com,Mobile clients,GetPullRequest,getpullrequest,primary
+mobile-clients|https://happy.engineering/,Mobile clients,Happy,happy,primary
+mobile-clients|https://mobaide.com,Mobile clients,Mobaide,mobaide,primary
+mobile-clients|https://github.com/Eric-Song-Nop/mobvibe,Mobile clients,Mobvibe,mobvibe,primary
+mobile-clients|https://github.com/EvanZhang008/open-walnut,Mobile clients,Open Walnut,open-walnut,also_listed
+mobile-clients|https://onorca.dev,Mobile clients,Orca Mobile,orca,also_listed
+mobile-clients|https://github.com/rends-east/reemoat,Mobile clients,Reemoat,reemoat,also_listed
+mobile-clients|https://runmote.dev,Mobile clients,Runmote,runmote,primary
+mobile-clients|https://shellular.dev,Mobile clients,Shellular,shellular,primary
+mobile-clients|https://sikemux.com,Mobile clients,Sikemux,sikemux,also_listed
+mobile-clients|https://github.com/Bibarud/TermFold,Mobile clients,TermFold,termfold,primary
+mobile-clients|https://play.google.com/store/apps/details?id=com.intellexie.vacp,Mobile clients,VACP,vacp,primary
+messaging|https://github.com/broven/acp-discord,Messaging,ACP Discord,acp-discord,primary
+messaging|https://github.com/galiprandi/acp-connector,Messaging,acp-connector,acp-connector,primary
+messaging|https://github.com/selesnow/acpgram,Messaging,AcpGram,acpgram,primary
+messaging|https://github.com/sidequery/duckdb-claude-slack,Messaging,duckdb-claude-slack,duckdb-claude-slack,primary
+messaging|https://github.com/DiscreteTom/juan,Messaging,Juan,juan,primary
+messaging|https://github.com/Open-ACP/OpenACP,Messaging,OpenACP,openacp,primary
+messaging|https://github.com/mgaitan/telegram-acp-bot,Messaging,Telegram ACP Bot,telegram-acp-bot,primary
+messaging|https://github.com/SuperKenVery/Telegram-ACP/,Messaging,Telegram-ACP,telegram-acp,primary
+messaging|https://github.com/vcoderun/acprouter,Messaging,ACP Router,acp-router,primary
+messaging|https://github.com/formulahendry/wechat-acp,Messaging,WeChat ACP,wechat-acp,primary
+messaging|https://github.com/happysnaker/qq-ai-bot,Messaging,qq-ai-bot,qq-ai-bot,primary
+messaging|https://github.com/Justkog/sniptail,Messaging,Sniptail,sniptail,primary
+messaging|https://github.com/4t145/lark-acp,Messaging,Lark ACP,lark-acp,primary
+messaging|https://github.com/zooid-ai/zooid,Messaging,Zooid,zooid,primary
+messaging|https://github.com/pomerium/agentops,Messaging,Pomerium AgentOps,pomerium-agentops,primary
+messaging|https://github.com/jazzenchen/VibeAround,Messaging,VibeAround,vibearound,also_listed
+messaging|https://github.com/chenhg5/cc-connect,Messaging,cc-connect,cc-connect,primary
+messaging|https://github.com/yoqu/gonggong-space,Messaging,Gonggong Space,gonggong-space,primary
+messaging|https://github.com/fboldo/acpantenna,Messaging,acpantenna,acpantenna,also_listed
+messaging|https://github.com/nia-teams/agent-bridge,Messaging,Nia Teams Agent Bridge,nia-teams-bridge,primary
+messaging|https://github.com/sandbox-quantum/switch,Messaging,Switch,switch,primary
+frameworks|https://phil65.github.io/agentpool/,Frameworks,AgentPool,agentpool,primary
+frameworks|https://fast-agent.ai/acp/,Frameworks,fast-agent,fast-agent,primary
+frameworks|https://github.com/vcoderun/acpkit/,Frameworks,ACP Kit,acp-kit,primary
+frameworks|https://docs.koog.ai/agent-client-protocol/,Frameworks,Koog,koog,primary
+frameworks|https://docs.langchain.com/oss/python/deepagents/acp,Frameworks,LangChain / LangGraph,langchain,primary
+frameworks|https://github.com/AstraBert/workflows-acp,Frameworks,LlamaIndex,llamaindex-workflows-acp,primary
+frameworks|https://github.com/phil65/llmling-agent,Frameworks,LLMling-Agent,llmling-agent,primary
+frameworks|https://mastra.ai/docs/agents/acp,Frameworks,Mastra,mastra,primary
+frameworks|https://github.com/rivet-dev/agentos,Frameworks,AgentOS,agentos,primary
+connectors|https://github.com/Intellexie/acp_rpc_bridge,Connectors,acp_rpc_bridge,acp-rpc-bridge,primary
+connectors|https://github.com/namanrajpal/acp-to-agui,Connectors,ACP to AG-UI,acp-to-agui,primary
+connectors|https://github.com/agentrq/acp-gateway,Connectors,AgentRQ,agentrq,also_listed
+connectors|https://github.com/formulahendry/ahp-acp-gateway,Connectors,AHP-ACP Gateway,ahp-acp-gateway,primary
+connectors|https://github.com/aptove/bridge,Connectors,Aptove Bridge,aptove-bridge,primary
+connectors|https://github.com/vcoderun/acpkit/tree/main/packages/transports/acpremote,Connectors,ACP Remote,acp-remote,primary
+connectors|https://docs.openclaw.ai/cli/acp,Connectors,OpenClaw,openclaw,primary
+connectors|https://stdiobus.com,Connectors,stdio Bus,stdio-bus,primary
+connectors|https://github.com/phimage/acpdbg,Connectors,acpdbg,acpdbg,primary
+connectors|https://github.com/TencentCloud/Octop,Connectors,Octop,octop,primary
+connectors|https://github.com/kanywst/a2acode,Connectors,a2acode,a2acode,primary
+connectors|https://github.com/brstic/remote-acp,Connectors,Remote ACP Bridge,remote-acp-bridge,primary
+connectors|https://github.com/jiangxingfan1-coder/Open-Agent-API,Connectors,Open Agent API,open-agent-api,primary
+connectors|https://github.com/olofd/agneta,Connectors,Agneta,agneta,primary
+cli-and-tui|https://github.com/WrongStack/WrongStack/blob/main/docs/subcommands/acp.md,CLI and TUI,WrongStack,wrongstack,primary
+desktop-and-web|https://appubot.com,Desktop and Web,AppuBot,appubot,primary
+desktop-and-web|https://gerdr.dev,Desktop and Web,Gerdr,gerdr,primary
+desktop-and-web|https://github.com/WittyRyuji/WittyCode,Desktop and Web,WittyCode,wittycode,primary
+messaging|https://github.com/lukeinx/agy-remote-wecom,Messaging,agy-remote-wecom,agy-remote-wecom,primary

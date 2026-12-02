@@ -1,0 +1,188 @@
+pr,subject,kind,community_adapter,maker,note
+35,xsf-acpkit,coding_agent,false,,
+50,aider-acp,coding_agent,true,,community bridge for Aider
+83,openhands,coding_agent,false,OpenHands,
+93,xsfire-camp,coding_agent,false,,
+146,,maintenance,false,,CI
+156,stdio-bus,agent_platform,false,,"routing kernel; also on the clients page"
+165,product-intelligence-agent,developer_workflow,false,,YouTrack tickets with code context
+185,argy-code,coding_agent,false,,
+189,pi,coding_agent,true,,adapter for pi; pi-acp is already listed
+200,codeep,coding_agent,false,,
+203,,maintenance,false,,registry format
+251,,maintenance,false,,registry build
+255,hermes-agent,general_agent,false,Nous Research,
+292,aegis,agent_platform,false,,"REST, MCP, SSE and webhooks around Claude Code"
+300,,maintenance,false,JetBrains,bundle Junie in the JetBrains registry
+301,omp,coding_agent,false,,Oh My Pi
+308,chump,coding_agent,false,,
+312,nano-agent,coding_agent,false,,
+321,,maintenance,false,,VT Code update
+323,,maintenance,false,,registry format
+325,zot-acp,coding_agent,true,,
+333,openheim,unclear,false,,no description
+343,acp-bridge,agent_platform,false,,bridges local model servers to ACP and A2A
+344,workweaver,general_agent,false,,business operations
+361,,maintenance,false,,Factory Droid fix
+370,pando,unclear,false,,"""my AI assistant"""
+376,hydra,agent_platform,false,,"session proxy; also on the clients page"
+378,codehalter,coding_agent,false,,local models
+384,reasonix,coding_agent,false,,DeepSeek models
+387,waibee,coding_agent,false,,
+399,pixir,coding_agent,false,,
+403,nova-ai,coding_agent,false,DataLab Rotterdam,
+405,mastracode,coding_agent,false,Mastra,
+409,mimocode,coding_agent,false,Xiaomi,
+411,codewhale,coding_agent,false,,
+421,spettro,unclear,false,,no description
+423,superqode,coding_agent,false,,
+427,bodega-one-code,coding_agent,false,,
+431,,maintenance,false,,Cortex Code update
+435,bezi,domain_agent,false,Bezi,game development
+436,hermes-agent,general_agent,false,Nous Research,resubmission
+438,zed-lm-studio-agent,coding_agent,false,,local models through LM Studio
+439,native-glm-acp,coding_agent,false,,GLM models
+443,gptme,coding_agent,false,,
+453,codebuff-acp,coding_agent,true,,unofficial adapter for Codebuff
+457,pulumi-neo,developer_workflow,false,Pulumi,cloud infrastructure
+461,claudexor,coding_agent,false,,
+462,hive,coding_agent,false,,
+470,codex-acp-bridge,coding_agent,true,,second adapter for Codex
+471,,maintenance,false,,Mistral Vibe fix
+472,letta-acp,coding_agent,false,Letta,
+475,waveloom,coding_agent,false,,
+481,reasonix,coding_agent,false,,resubmission
+482,kiro-gateway,coding_agent,true,,adapter for Kiro
+484,siada-cli,coding_agent,false,Li Auto,
+488,aither-adk,general_agent,false,,
+491,atomcode,coding_agent,false,AtomGit,
+492,raxol,coding_agent,false,,
+495,,maintenance,false,,protocol matrix
+496,gitlab-duo-acp,developer_workflow,true,,unofficial GitLab Duo adapter
+501,benaiah,coding_agent,false,,
+502,omp,coding_agent,false,,resubmission
+505,longbridge,domain_agent,false,Longbridge,equity research
+506,deepseek-harness,coding_agent,true,,adapter for DeepSeek Harness
+507,fivedive,agent_platform,false,,agent fleets
+508,pi-acp-jetbrain,coding_agent,true,,adapter for pi
+509,deepseek-harness,coding_agent,true,,resubmission
+514,xiaoyu,coding_agent,false,,
+526,fir,coding_agent,false,,
+539,agent-vesper,coding_agent,false,,
+540,fx,coding_agent,false,Vercel Labs,
+545,raven-harness,coding_agent,false,,local models
+546,hermes-agent,general_agent,false,Nous Research,resubmission
+548,chutes,coding_agent,false,Chutes,
+550,,maintenance,false,,GLM Agent model list
+551,elph,unclear,false,,
+552,spirit,general_agent,false,,
+555,dora,general_agent,false,,
+558,graff,coding_agent,false,,
+561,,maintenance,false,,Kiro CLI was listed by another pull request
+562,clio-coder,coding_agent,false,,
+564,muse-acp,coding_agent,true,,adapter for Muse Code
+566,zcode,coding_agent,true,,adapter for ZCode
+568,kit,unclear,false,,
+572,omp,coding_agent,false,,resubmission
+574,nail-agent,unclear,false,,
+575,kiro-acp-bridge,coding_agent,true,,adapter for Kiro
+576,neoncodex,coding_agent,false,,
+577,aster,coding_agent,false,,
+580,runwield,developer_workflow,false,,"plan review, validation, work records"
+590,fx,coding_agent,false,Vercel Labs,resubmission
+593,felan,coding_agent,false,,
+598,agent-bridge,agent_platform,true,,one bridge for many CLI agents
+600,todoforai,agent_platform,false,,cloud-hosted agents
+603,flixa,coding_agent,false,,
+613,omp,coding_agent,false,,resubmission
+619,pursers,agent_platform,false,,"coordinates agent work: claims, leases, review"
+620,aivyx-coder,coding_agent,false,,local models only
+623,magpi-acp,coding_agent,true,,adapter for pi
+626,sangxia-ai,coding_agent,false,,DeepSeek in JetBrains IDEs
+632,agy-acp,coding_agent,true,,adapters for Antigravity and DeepSeek Harness
+637,reasonix,coding_agent,false,,resubmission
+642,tempr,coding_agent,false,,
+644,agentao,coding_agent,false,,
+645,astracode,coding_agent,false,,
+650,zcode,coding_agent,true,,resubmission
+651,mastracode,coding_agent,false,Mastra,resubmission
+653,nine-router,agent_platform,false,,router
+654,zap,coding_agent,false,,
+655,jaipilot,developer_workflow,false,,Java testing and coverage
+656,gradum,coding_agent,false,,
+659,octomind,coding_agent,false,,
+660,mammouth-code,coding_agent,false,,
+661,muse-spark-code,coding_agent,true,,unofficial adapter for Muse Code
+662,garuda,coding_agent,false,,
+666,zcode,coding_agent,true,,resubmission
+668,shardflux,agent_platform,false,,each conversation in a cloud VM
+669,atlarix,coding_agent,false,,
+670,codetopo,developer_workflow,false,,read-only code graph
+672,paragon-agent,coding_agent,false,,
+680,inferpal,coding_agent,false,,
+683,shardflux,agent_platform,false,,resubmission
+686,zcode,coding_agent,true,,resubmission
+687,sherpa,coding_agent,false,,
+690,,maintenance,false,,draft to remove Gemini CLI; deferred
+691,jetbrains-pi-acp,coding_agent,true,,adapter for pi
+692,megha,agent_platform,false,,sessions on Codex Cloud and Claude Code on the web
+693,rpi-acp,coding_agent,false,,
+703,omp,coding_agent,false,,resubmission
+707,yaah,coding_agent,false,,
+708,nakata,coding_agent,false,,
+710,moca,coding_agent,false,,
+712,,maintenance,false,,icon
+716,,maintenance,false,,opencode version source
+717,command-code,coding_agent,false,,
+721,curtis,coding_agent,false,,
+722,command-code,coding_agent,false,,resubmission
+723,zencode,coding_agent,false,,
+729,deepseek-harness,coding_agent,true,,resubmission
+731,anyforge,general_agent,false,AnyForge,"programs, initiatives and crews"
+735,zycode,coding_agent,false,,
+736,perch-terminal,coding_agent,false,,
+738,mercury-cli,coding_agent,false,,
+744,,maintenance,false,JetBrains,JetBrains Air registry output
+745,onde-code,domain_agent,false,,fine-tuning and deploying models
+746,ai-game-developer,domain_agent,false,,"Unity, Godot and Unreal"
+747,,maintenance,false,,Kiro update
+748,crumb,coding_agent,false,,
+749,,maintenance,false,JetBrains,orders the JetBrains Air registry by GitHub stars
+751,reason,coding_agent,false,,
+757,elbow,coding_agent,false,,
+758,vims,general_agent,false,,private AI workspace
+760,agent86,coding_agent,false,,
+761,boldcreate,coding_agent,false,Syncfusion,
+765,rakitsu,framework,false,,YAML-configured agent runtime
+766,mccode,coding_agent,false,,
+768,umbra,coding_agent,false,,
+769,wrongstack,coding_agent,false,,
+773,hermes-agent,general_agent,false,Nous Research,resubmission
+775,openrig,agent_platform,false,,a team of coding agents
+776,lia,coding_agent,false,,
+779,atomcode,coding_agent,false,AtomGit,resubmission
+789,,maintenance,false,,Muse Code version source
+790,agentic-flows,developer_workflow,false,,n8n-style flows from the editor
+791,boldcreate,coding_agent,false,Syncfusion,resubmission
+793,traecli,coding_agent,false,ByteDance,
+795,antigravity-cli,coding_agent,false,Google,second entry for Antigravity's built-in server
+796,suzent,general_agent,false,,personal agent
+801,dexto,coding_agent,false,Truffle AI,
+802,agentty,coding_agent,false,,
+803,plato,coding_agent,false,,
+805,orchestrai,unclear,false,,no description of what it does
+806,capy-acp,coding_agent,true,,community adapter for Capy
+807,palgu,coding_agent,false,,model calls go through the user's Palgu gateway
+808,opengate,coding_agent,false,,runs against the user's own AI gateway
+809,jcode,coding_agent,false,,
+811,bub,agent_platform,false,,plugin-composable agent runtime
+812,frontierstack,domain_agent,false,Enfour,server and network administration
+813,,maintenance,false,,Kiro update
+814,praex,coding_agent,false,,
+815,palepale,coding_agent,false,,
+816,pax,coding_agent,false,Pydantic,draft; needs an unreleased pax acp
+817,fm-acp,general_agent,false,,Apple Foundation Model
+818,seagent,general_agent,false,,self-hosted system-engineering agent
+819,blaze,developer_workflow,false,,Salesforce DevOps
+820,,maintenance,false,,Kimi Code standalone binaries
+823,linnex-agent,coding_agent,false,,

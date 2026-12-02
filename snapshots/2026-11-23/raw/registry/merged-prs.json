@@ -1,0 +1,8592 @@
+[
+ {
+  "author": {
+   "id": "MDQ6VXNlcjg3NzU2OTE5",
+   "is_bot": false,
+   "login": "Switcha57",
+   "name": "Mauro Losurdo"
+  },
+  "createdAt": "2026-11-23T13:50:22Z",
+  "files": [
+   {
+    "path": "mistral-vibe/agent.json",
+    "additions": 11,
+    "deletions": 11
+   }
+  ],
+  "mergedAt": "2026-11-23T13:56:10Z",
+  "number": 800,
+  "title": "Update mistral-vibe to 3.1.4",
+  "url": "https://github.com/agentclientprotocol/registry/pull/800"
+ },
+ {
+  "author": {
+   "is_bot": true,
+   "login": "app/dependabot"
+  },
+  "createdAt": "2026-11-23T05:56:26Z",
+  "files": [
+   {
+    "path": ".github/workflows/build-registry.yml",
+    "additions": 3,
+    "deletions": 3
+   },
+   {
+    "path": ".github/workflows/check-license-urls.yml",
+    "additions": 1,
+    "deletions": 1
+   },
+   {
+    "path": ".github/workflows/daily-protocol-matrix.yml",
+    "additions": 1,
+    "deletions": 1
+   },
+   {
+    "path": ".github/workflows/update-versions.yml",
+    "additions": 2,
+    "deletions": 2
+   }
+  ],
+  "mergedAt": "2026-11-23T06:27:35Z",
+  "number": 799,
+  "title": "Bump astral-sh/setup-uv from 10.3.3 to 10.4.0",
+  "url": "https://github.com/agentclientprotocol/registry/pull/799"
+ },
+ {
+  "author": {
+   "is_bot": true,
+   "login": "app/dependabot"
+  },
+  "createdAt": "2026-11-23T05:56:20Z",
+  "files": [
+   {
+    "path": ".github/workflows/build-registry.yml",
+    "additions": 1,
+    "deletions": 1
+   },
+   {
+    "path": ".github/workflows/daily-protocol-matrix.yml",
+    "additions": 1,
+    "deletions": 1
+   },
+   {
+    "path": ".github/workflows/update-versions.yml",
+    "additions": 1,
+    "deletions": 1
+   }
+  ],
+  "mergedAt": "2026-11-23T06:27:12Z",
+  "number": 798,
+  "title": "Bump actions/create-github-app-token from 3.3.0 to 3.4.0",
+  "url": "https://github.com/agentclientprotocol/registry/pull/798"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjc4ODM1NjMz",
+   "is_bot": false,
+   "login": "iamanaws",
+   "name": "Angel J"
+  },
+  "createdAt": "2026-11-22T20:06:17Z",
+  "files": [
+   {
+    "path": "cursor/agent.json",
+    "additions": 7,
+    "deletions": 7
+   }
+  ],
+  "mergedAt": "2026-11-22T20:15:43Z",
+  "number": 797,
+  "title": "cursor: 2026.11.19 -> 2026.11.22",
+  "url": "https://github.com/agentclientprotocol/registry/pull/797"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjE5MzYyNzg=",
+   "is_bot": false,
+   "login": "evalstate",
+   "name": "shaun smith"
+  },
+  "createdAt": "2026-11-20T20:57:44Z",
+  "files": [
+   {
+    "path": "fast-agent/agent.json",
+    "additions": 2,
+    "deletions": 2
+   },
+   {
+    "path": "quarantine.json",
+    "additions": 1,
+    "deletions": 2
+   }
+  ],
+  "mergedAt": "2026-11-20T21:06:26Z",
+  "number": 794,
+  "title": "chore: update fast-agent to 0.10.63 and unquarantine",
+  "url": "https://github.com/agentclientprotocol/registry/pull/794"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjc4ODM1NjMz",
+   "is_bot": false,
+   "login": "iamanaws",
+   "name": "Angel J"
+  },
+  "createdAt": "2026-11-19T21:08:53Z",
+  "files": [
+   {
+    "path": "cursor/agent.json",
+    "additions": 7,
+    "deletions": 7
+   }
+  ],
+  "mergedAt": "2026-11-19T21:13:48Z",
+  "number": 792,
+  "title": "cursor: 2026.11.17 -> 2026.11.19",
+  "url": "https://github.com/agentclientprotocol/registry/pull/792"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjE4MDQ2MjA=",
+   "is_bot": false,
+   "login": "connortreacy",
+   "name": "Connor Treacy"
+  },
+  "createdAt": "2026-11-19T11:11:47Z",
+  "files": [
+   {
+    "path": "muse-code/agent.json",
+    "additions": 13,
+    "deletions": 13
+   }
+  ],
+  "mergedAt": "2026-11-19T13:13:45Z",
+  "number": 788,
+  "title": "Update muse-code to 1.4.24",
+  "url": "https://github.com/agentclientprotocol/registry/pull/788"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjIxMTEwNzQ=",
+   "is_bot": false,
+   "login": "benbrandt",
+   "name": "Ben Brandt"
+  },
+  "createdAt": "2026-11-19T08:52:39Z",
+  "files": [
+   {
+    "path": "claude-acp/agent.json",
+    "additions": 0,
+    "deletions": 10
+   }
+  ],
+  "mergedAt": "2026-11-19T08:53:47Z",
+  "number": 787,
+  "title": "Remove unsigned Windows binaries for claude-acp",
+  "url": "https://github.com/agentclientprotocol/registry/pull/787"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQ2NzEx",
+   "is_bot": false,
+   "login": "linux-china",
+   "name": "Libing Chen"
+  },
+  "createdAt": "2026-11-19T08:34:31Z",
+  "files": [
+   {
+    "path": "qoder/icon.svg",
+    "additions": 1,
+    "deletions": 3
+   }
+  ],
+  "mergedAt": "2026-11-19T09:31:08Z",
+  "number": 785,
+  "title": "chore: update Qoder CLI icon to new style",
+  "url": "https://github.com/agentclientprotocol/registry/pull/785"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjc4ODM1NjMz",
+   "is_bot": false,
+   "login": "iamanaws",
+   "name": "Angel J"
+  },
+  "createdAt": "2026-11-18T21:03:44Z",
+  "files": [
+   {
+    "path": "cursor/agent.json",
+    "additions": 7,
+    "deletions": 7
+   }
+  ],
+  "mergedAt": "2026-11-19T06:12:37Z",
+  "number": 784,
+  "title": "cursor: 2026.11.13 -> 2026.11.17",
+  "url": "https://github.com/agentclientprotocol/registry/pull/784"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjIzMjE4ODkx",
+   "is_bot": false,
+   "login": "Rizzen",
+   "name": "Mark Tkachenko"
+  },
+  "createdAt": "2026-11-18T16:37:46Z",
+  "files": [
+   {
+    "path": ".github/workflows/build_registry.py",
+    "additions": 2,
+    "deletions": 8
+   },
+   {
+    "path": ".github/workflows/tests/test_build_registry.py",
+    "additions": 9,
+    "deletions": 3
+   }
+  ],
+  "mergedAt": "2026-11-18T17:20:11Z",
+  "number": 783,
+  "title": "Unpin claude-acp version for JetBrains, keep npx only",
+  "url": "https://github.com/agentclientprotocol/registry/pull/783"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjI3NzYwOQ==",
+   "is_bot": false,
+   "login": "slapoguzov",
+   "name": "Slapoguzov Alexander"
+  },
+  "createdAt": "2026-11-17T16:07:24Z",
+  "files": [
+   {
+    "path": ".github/workflows/build_registry.py",
+    "additions": 9,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/tests/test_build_registry.py",
+    "additions": 1,
+    "deletions": 1
+   }
+  ],
+  "mergedAt": "2026-11-17T16:38:42Z",
+  "number": 781,
+  "title": "Pin claude-acp 0.107.2 (npx) for JetBrains",
+  "url": "https://github.com/agentclientprotocol/registry/pull/781"
+ },
+ {
+  "author": {
+   "id": "U_kgDOBX94pQ",
+   "is_bot": false,
+   "login": "SaladDay",
+   "name": "SaladDay"
+  },
+  "createdAt": "2026-11-17T09:46:46Z",
+  "files": [
+   {
+    "path": "minimax-code/agent.json",
+    "additions": 2,
+    "deletions": 2
+   }
+  ],
+  "mergedAt": "2026-11-18T12:36:24Z",
+  "number": 780,
+  "title": "fix(minimax-code): launch via @minimax-ai/code-acp@0.7.7",
+  "url": "https://github.com/agentclientprotocol/registry/pull/780"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjc4ODM1NjMz",
+   "is_bot": false,
+   "login": "iamanaws",
+   "name": "Angel J"
+  },
+  "createdAt": "2026-11-13T20:17:02Z",
+  "files": [
+   {
+    "path": "cursor/agent.json",
+    "additions": 7,
+    "deletions": 7
+   }
+  ],
+  "mergedAt": "2026-11-13T22:17:37Z",
+  "number": 778,
+  "title": "cursor: 2026.11.11 -> 2026.11.13",
+  "url": "https://github.com/agentclientprotocol/registry/pull/778"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjc4ODM1NjMz",
+   "is_bot": false,
+   "login": "iamanaws",
+   "name": "Angel J"
+  },
+  "createdAt": "2026-11-11T19:58:50Z",
+  "files": [
+   {
+    "path": "cursor/agent.json",
+    "additions": 7,
+    "deletions": 7
+   }
+  ],
+  "mergedAt": "2026-11-11T20:08:48Z",
+  "number": 774,
+  "title": "cursor: 2026.11.05 -> 2026.11.11",
+  "url": "https://github.com/agentclientprotocol/registry/pull/774"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjI3NzYwOQ==",
+   "is_bot": false,
+   "login": "slapoguzov",
+   "name": "Slapoguzov Alexander"
+  },
+  "createdAt": "2026-11-11T15:39:45Z",
+  "files": [
+   {
+    "path": ".github/workflows/build_registry.py",
+    "additions": 6,
+    "deletions": 1
+   },
+   {
+    "path": ".github/workflows/tests/test_build_registry.py",
+    "additions": 48,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-11-13T10:39:36Z",
+  "number": 772,
+  "title": "fix: guard Claude binary launches in JetBrains registries",
+  "url": "https://github.com/agentclientprotocol/registry/pull/772"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjEyMzk2NDI=",
+   "is_bot": false,
+   "login": "Kozzi11",
+   "name": "Daniel Kozak"
+  },
+  "createdAt": "2026-11-09T21:09:32Z",
+  "files": [
+   {
+    "path": "mistral-vibe/agent.json",
+    "additions": 11,
+    "deletions": 11
+   }
+  ],
+  "mergedAt": "2026-11-09T21:27:59Z",
+  "number": 770,
+  "title": "Update mistral-vibe to 3.1.1",
+  "url": "https://github.com/agentclientprotocol/registry/pull/770"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQ2NzEx",
+   "is_bot": false,
+   "login": "linux-china",
+   "name": "Libing Chen"
+  },
+  "createdAt": "2026-11-09T12:10:30Z",
+  "files": [
+   {
+    "path": "qoder/agent.json",
+    "additions": 2,
+    "deletions": 2
+   },
+   {
+    "path": "quarantine.json",
+    "additions": 0,
+    "deletions": 1
+   }
+  ],
+  "mergedAt": "2026-11-09T12:33:06Z",
+  "number": 767,
+  "title": "chore: Update qoder cli to 1.1.85 and unquarantine",
+  "url": "https://github.com/agentclientprotocol/registry/pull/767"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjcyMTc2MjA5",
+   "is_bot": false,
+   "login": "maxffarrell",
+   "name": ""
+  },
+  "createdAt": "2026-11-07T22:03:55Z",
+  "files": [
+   {
+    "path": ".github/workflows/build_registry.py",
+    "additions": 14,
+    "deletions": 1
+   },
+   {
+    "path": ".github/workflows/custom_agent_sources/opencode_v2.py",
+    "additions": 0,
+    "deletions": 66
+   },
+   {
+    "path": ".github/workflows/registry_utils.py",
+    "additions": 23,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/tests/test_opencode_compatibility.py",
+    "additions": 153,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/tests/test_opencode_v2_source.py",
+    "additions": 0,
+    "deletions": 126
+   },
+   {
+    "path": ".github/workflows/update_versions.py",
+    "additions": 5,
+    "deletions": 3
+   },
+   {
+    "path": ".github/workflows/verify_agents.py",
+    "additions": 2,
+    "deletions": 1
+   },
+   {
+    "path": "AGENTS.md",
+    "additions": 1,
+    "deletions": 1
+   },
+   {
+    "path": "opencode-v2/agent.json",
+    "additions": 0,
+    "deletions": 82
+   },
+   {
+    "path": "opencode-v2/icon.svg",
+    "additions": 0,
+    "deletions": 3
+   }
+  ],
+  "mergedAt": "2026-11-23T14:39:55Z",
+  "number": 764,
+  "title": "Consolidate OpenCode releases while preserving the legacy V2 ID",
+  "url": "https://github.com/agentclientprotocol/registry/pull/764"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjI3NzYwOQ==",
+   "is_bot": false,
+   "login": "slapoguzov",
+   "name": "Slapoguzov Alexander"
+  },
+  "createdAt": "2026-11-06T17:41:26Z",
+  "files": [
+   {
+    "path": "kimi/agent.json",
+    "additions": 2,
+    "deletions": 2
+   }
+  ],
+  "mergedAt": "2026-11-06T17:44:26Z",
+  "number": 762,
+  "title": "Mark Kimi CLI as legacy and point to Kimi Code",
+  "url": "https://github.com/agentclientprotocol/registry/pull/762"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjIxMTEwNzQ=",
+   "is_bot": false,
+   "login": "benbrandt",
+   "name": "Ben Brandt"
+  },
+  "createdAt": "2026-11-06T11:15:16Z",
+  "files": [
+   {
+    "path": "claude-acp/agent.json",
+    "additions": 42,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-11-09T08:13:22Z",
+  "number": 759,
+  "title": "Add Claude ACP binary distributions",
+  "url": "https://github.com/agentclientprotocol/registry/pull/759"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjc4ODM1NjMz",
+   "is_bot": false,
+   "login": "iamanaws",
+   "name": "Angel J"
+  },
+  "createdAt": "2026-11-05T20:27:05Z",
+  "files": [
+   {
+    "path": "cursor/agent.json",
+    "additions": 7,
+    "deletions": 7
+   }
+  ],
+  "mergedAt": "2026-11-05T21:03:46Z",
+  "number": 756,
+  "title": "cursor: 2026.10.22 -> 2026.11.05",
+  "url": "https://github.com/agentclientprotocol/registry/pull/756"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjE4MDQ2MjA=",
+   "is_bot": false,
+   "login": "connortreacy",
+   "name": "Connor Treacy"
+  },
+  "createdAt": "2026-11-05T15:34:11Z",
+  "files": [
+   {
+    "path": "muse-code/agent.json",
+    "additions": 82,
+    "deletions": 0
+   },
+   {
+    "path": "muse-code/icon.svg",
+    "additions": 1,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-11-13T13:32:41Z",
+  "number": 755,
+  "title": "feat: Add Muse Code",
+  "url": "https://github.com/agentclientprotocol/registry/pull/755"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjIxMTEwNzQ=",
+   "is_bot": false,
+   "login": "benbrandt",
+   "name": "Ben Brandt"
+  },
+  "createdAt": "2026-11-05T12:37:35Z",
+  "files": [
+   {
+    "path": ".github/workflows/build_registry.py",
+    "additions": 2,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/custom_agent_sources/opencode_v2.py",
+    "additions": 2,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/tests/test_build_registry.py",
+    "additions": 28,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/tests/test_verify_agents.py",
+    "additions": 111,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/verify_agents.py",
+    "additions": 18,
+    "deletions": 1
+   },
+   {
+    "path": "FORMAT.md",
+    "additions": 20,
+    "deletions": 0
+   },
+   {
+    "path": "agent.schema.json",
+    "additions": 2,
+    "deletions": 0
+   },
+   {
+    "path": "autohand/agent.json",
+    "additions": 16,
+    "deletions": 0
+   },
+   {
+    "path": "goose/agent.json",
+    "additions": 16,
+    "deletions": 0
+   },
+   {
+    "path": "kilo/agent.json",
+    "additions": 16,
+    "deletions": 0
+   },
+   {
+    "path": "kiro/agent.json",
+    "additions": 29,
+    "deletions": 11
+   },
+   {
+    "path": "mistral-vibe/agent.json",
+    "additions": 11,
+    "deletions": 11
+   },
+   {
+    "path": "opencode-v2/agent.json",
+    "additions": 16,
+    "deletions": 0
+   },
+   {
+    "path": "opencode/agent.json",
+    "additions": 16,
+    "deletions": 0
+   },
+   {
+    "path": "stakpak/agent.json",
+    "additions": 16,
+    "deletions": 0
+   },
+   {
+    "path": "vtcode/agent.json",
+    "additions": 10,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-11-05T20:55:13Z",
+  "number": 754,
+  "title": "Add Linux musl binary targets",
+  "url": "https://github.com/agentclientprotocol/registry/pull/754"
+ },
+ {
+  "author": {
+   "is_bot": true,
+   "login": "app/dependabot"
+  },
+  "createdAt": "2026-11-02T05:50:56Z",
+  "files": [
+   {
+    "path": ".github/workflows/build-registry.yml",
+    "additions": 3,
+    "deletions": 3
+   },
+   {
+    "path": ".github/workflows/check-license-urls.yml",
+    "additions": 1,
+    "deletions": 1
+   },
+   {
+    "path": ".github/workflows/daily-protocol-matrix.yml",
+    "additions": 1,
+    "deletions": 1
+   },
+   {
+    "path": ".github/workflows/update-versions.yml",
+    "additions": 2,
+    "deletions": 2
+   }
+  ],
+  "mergedAt": "2026-11-02T08:45:16Z",
+  "number": 743,
+  "title": "Bump astral-sh/setup-uv from 10.3.2 to 10.3.3",
+  "url": "https://github.com/agentclientprotocol/registry/pull/743"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjEwNTAyMTM=",
+   "is_bot": false,
+   "login": "formulahendry",
+   "name": "Jun Han"
+  },
+  "createdAt": "2026-11-02T05:13:20Z",
+  "files": [
+   {
+    "path": "github-copilot-cli/agent.json",
+    "additions": 1,
+    "deletions": 1
+   },
+   {
+    "path": "github-copilot/agent.json",
+    "additions": 1,
+    "deletions": 1
+   }
+  ],
+  "mergedAt": "2026-11-02T15:52:51Z",
+  "number": 742,
+  "title": "chore: restore GitHub Copilot name",
+  "url": "https://github.com/agentclientprotocol/registry/pull/742"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQ2ODY5NTY=",
+   "is_bot": false,
+   "login": "odellus",
+   "name": "Thomas Wood"
+  },
+  "createdAt": "2026-10-31T14:11:09Z",
+  "files": [
+   {
+    "path": "crow-cli/agent.json",
+    "additions": 12,
+    "deletions": 7
+   },
+   {
+    "path": "quarantine.json",
+    "additions": 0,
+    "deletions": 1
+   }
+  ],
+  "mergedAt": "2026-11-02T08:45:07Z",
+  "number": 734,
+  "title": "Update crow-cli to 0.1.49 and unquarantine",
+  "url": "https://github.com/agentclientprotocol/registry/pull/734"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjEyMzk2NDI=",
+   "is_bot": false,
+   "login": "Kozzi11",
+   "name": "Daniel Kozak"
+  },
+  "createdAt": "2026-10-30T16:29:10Z",
+  "files": [
+   {
+    "path": "mistral-vibe/agent.json",
+    "additions": 11,
+    "deletions": 11
+   }
+  ],
+  "mergedAt": "2026-10-30T16:33:45Z",
+  "number": 733,
+  "title": "Update mistral-vibe to 3.0.4",
+  "url": "https://github.com/agentclientprotocol/registry/pull/733"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQyMDM3MjE=",
+   "is_bot": false,
+   "login": "AlexPl292",
+   "name": "Alex Pl\u00e3te"
+  },
+  "createdAt": "2026-10-30T14:28:37Z",
+  "files": [
+   {
+    "path": ".github/workflows/build_registry.py",
+    "additions": 29,
+    "deletions": 9
+   },
+   {
+    "path": ".github/workflows/tests/test_build_registry.py",
+    "additions": 16,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-11-03T09:23:08Z",
+  "number": 732,
+  "title": "Add JetBrains-only environments.node block to the JetBrains registries",
+  "url": "https://github.com/agentclientprotocol/registry/pull/732"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjEyMzk2NDI=",
+   "is_bot": false,
+   "login": "Kozzi11",
+   "name": "Daniel Kozak"
+  },
+  "createdAt": "2026-10-28T09:33:22Z",
+  "files": [
+   {
+    "path": "mistral-vibe/agent.json",
+    "additions": 11,
+    "deletions": 11
+   }
+  ],
+  "mergedAt": "2026-10-28T12:45:21Z",
+  "number": 727,
+  "title": "Update mistral-vibe to 3.0.3",
+  "url": "https://github.com/agentclientprotocol/registry/pull/727"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjIzMjE4ODkx",
+   "is_bot": false,
+   "login": "Rizzen",
+   "name": "Mark Tkachenko"
+  },
+  "createdAt": "2026-10-27T13:52:45Z",
+  "files": [
+   {
+    "path": ".github/workflows/build_registry.py",
+    "additions": 105,
+    "deletions": 4
+   },
+   {
+    "path": ".github/workflows/check-license-urls.yml",
+    "additions": 26,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/tests/test_build_registry.py",
+    "additions": 239,
+    "deletions": 0
+   },
+   {
+    "path": "README.md",
+    "additions": 2,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-10-27T14:51:57Z",
+  "number": 724,
+  "title": "ci: check daily that license_url returns HTTP 200",
+  "url": "https://github.com/agentclientprotocol/registry/pull/724"
+ },
+ {
+  "author": {
+   "is_bot": true,
+   "login": "app/dependabot"
+  },
+  "createdAt": "2026-10-26T05:56:31Z",
+  "files": [
+   {
+    "path": ".github/workflows/update-versions.yml",
+    "additions": 3,
+    "deletions": 3
+   }
+  ],
+  "mergedAt": "2026-10-26T09:48:15Z",
+  "number": 720,
+  "title": "Bump actions/setup-python from 7.0.0 to 7.1.0",
+  "url": "https://github.com/agentclientprotocol/registry/pull/720"
+ },
+ {
+  "author": {
+   "is_bot": true,
+   "login": "app/dependabot"
+  },
+  "createdAt": "2026-10-26T05:55:16Z",
+  "files": [
+   {
+    "path": ".github/workflows/build-registry.yml",
+    "additions": 3,
+    "deletions": 3
+   },
+   {
+    "path": ".github/workflows/daily-protocol-matrix.yml",
+    "additions": 1,
+    "deletions": 1
+   },
+   {
+    "path": ".github/workflows/update-versions.yml",
+    "additions": 2,
+    "deletions": 2
+   }
+  ],
+  "mergedAt": "2026-10-26T09:48:27Z",
+  "number": 719,
+  "title": "Bump astral-sh/setup-uv from 10.3.0 to 10.3.2",
+  "url": "https://github.com/agentclientprotocol/registry/pull/719"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjM2NTY4MTg3",
+   "is_bot": false,
+   "login": "EugeneTheDev",
+   "name": "Andrey Bragin"
+  },
+  "createdAt": "2026-10-24T20:12:54Z",
+  "files": [
+   {
+    "path": ".github/workflows/update-versions.yml",
+    "additions": 2,
+    "deletions": 2
+   },
+   {
+    "path": "AGENTS.md",
+    "additions": 1,
+    "deletions": 1
+   }
+  ],
+  "mergedAt": "2026-10-24T20:14:38Z",
+  "number": 714,
+  "title": "ci: run version updates at minute 17 instead of the top of the hour",
+  "url": "https://github.com/agentclientprotocol/registry/pull/714"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjc4ODM1NjMz",
+   "is_bot": false,
+   "login": "iamanaws",
+   "name": "Angel J"
+  },
+  "createdAt": "2026-10-23T17:40:05Z",
+  "files": [
+   {
+    "path": "cursor/agent.json",
+    "additions": 7,
+    "deletions": 7
+   }
+  ],
+  "mergedAt": "2026-10-23T18:56:37Z",
+  "number": 711,
+  "title": "cursor: 2026.10.19 -> 2026.10.22",
+  "url": "https://github.com/agentclientprotocol/registry/pull/711"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjIxMTEwNzQ=",
+   "is_bot": false,
+   "login": "benbrandt",
+   "name": "Ben Brandt"
+  },
+  "createdAt": "2026-10-23T09:15:49Z",
+  "files": [
+   {
+    "path": ".github/workflows/build-registry.yml",
+    "additions": 2,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/daily-protocol-matrix.yml",
+    "additions": 1,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/scripts/run-registry-docker.sh",
+    "additions": 7,
+    "deletions": 2
+   },
+   {
+    "path": ".github/workflows/tests/test_registry_docker.py",
+    "additions": 114,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/update-versions.yml",
+    "additions": 1,
+    "deletions": 0
+   },
+   {
+    "path": "AGENTS.md",
+    "additions": 7,
+    "deletions": 1
+   }
+  ],
+  "mergedAt": "2026-10-23T09:19:03Z",
+  "number": 709,
+  "title": "ci: refresh Node security patches in workflows and local tooling",
+  "url": "https://github.com/agentclientprotocol/registry/pull/709"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQyMDM3MjE=",
+   "is_bot": false,
+   "login": "AlexPl292",
+   "name": "Alex Pl\u00e3te"
+  },
+  "createdAt": "2026-10-22T13:26:42Z",
+  "files": [
+   {
+    "path": "opencode/agent.json",
+    "additions": 1,
+    "deletions": 1
+   }
+  ],
+  "mergedAt": "2026-10-22T13:49:57Z",
+  "number": 706,
+  "title": "opencode: fix the windows-aarch64 cmd (./opencode.exe)",
+  "url": "https://github.com/agentclientprotocol/registry/pull/706"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjEyMzk2NDI=",
+   "is_bot": false,
+   "login": "Kozzi11",
+   "name": "Daniel Kozak"
+  },
+  "createdAt": "2026-10-21T19:05:07Z",
+  "files": [
+   {
+    "path": "mistral-vibe/agent.json",
+    "additions": 11,
+    "deletions": 11
+   }
+  ],
+  "mergedAt": "2026-10-22T09:58:49Z",
+  "number": 704,
+  "title": "Update mistral-vibe to 3.0.1",
+  "url": "https://github.com/agentclientprotocol/registry/pull/704"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjExNjk3NTI=",
+   "is_bot": false,
+   "login": "igorcosta",
+   "name": "Igor Costa"
+  },
+  "createdAt": "2026-10-21T10:19:01Z",
+  "files": [
+   {
+    "path": "autohand/agent.json",
+    "additions": 36,
+    "deletions": 7
+   }
+  ],
+  "mergedAt": "2026-11-02T08:45:43Z",
+  "number": 702,
+  "title": "Update Autohand to native ACP in CLI 0.9.9",
+  "url": "https://github.com/agentclientprotocol/registry/pull/702"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjc4ODM1NjMz",
+   "is_bot": false,
+   "login": "iamanaws",
+   "name": "Angel J"
+  },
+  "createdAt": "2026-10-20T17:44:20Z",
+  "files": [
+   {
+    "path": "cursor/agent.json",
+    "additions": 7,
+    "deletions": 7
+   }
+  ],
+  "mergedAt": "2026-10-20T17:48:50Z",
+  "number": 701,
+  "title": "cursor: 2026.10.18 -> 2026.10.19",
+  "url": "https://github.com/agentclientprotocol/registry/pull/701"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjI3NzYwOQ==",
+   "is_bot": false,
+   "login": "slapoguzov",
+   "name": "Slapoguzov Alexander"
+  },
+  "createdAt": "2026-10-20T13:25:58Z",
+  "files": [
+   {
+    "path": ".github/workflows/build-registry.yml",
+    "additions": 1,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/build_registry.py",
+    "additions": 17,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/tests/test_build_registry.py",
+    "additions": 30,
+    "deletions": 3
+   },
+   {
+    "path": "AGENTS.md",
+    "additions": 2,
+    "deletions": 2
+   },
+   {
+    "path": "FORMAT.md",
+    "additions": 1,
+    "deletions": 1
+   },
+   {
+    "path": "README.md",
+    "additions": 3,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-10-21T05:35:46Z",
+  "number": 700,
+  "title": "[Ready] Add a separate stable registry for JetBrains Air",
+  "url": "https://github.com/agentclientprotocol/registry/pull/700"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjc4ODM1NjMz",
+   "is_bot": false,
+   "login": "iamanaws",
+   "name": "Angel J"
+  },
+  "createdAt": "2026-10-19T18:57:25Z",
+  "files": [
+   {
+    "path": "cursor/agent.json",
+    "additions": 7,
+    "deletions": 7
+   }
+  ],
+  "mergedAt": "2026-10-19T19:00:10Z",
+  "number": 699,
+  "title": "cursor: 2026.10.16 -> 2026.10.18",
+  "url": "https://github.com/agentclientprotocol/registry/pull/699"
+ },
+ {
+  "author": {
+   "is_bot": true,
+   "login": "app/dependabot"
+  },
+  "createdAt": "2026-10-19T05:34:30Z",
+  "files": [
+   {
+    "path": ".github/workflows/build-registry.yml",
+    "additions": 1,
+    "deletions": 1
+   },
+   {
+    "path": ".github/workflows/daily-protocol-matrix.yml",
+    "additions": 1,
+    "deletions": 1
+   },
+   {
+    "path": ".github/workflows/update-versions.yml",
+    "additions": 1,
+    "deletions": 1
+   }
+  ],
+  "mergedAt": "2026-10-19T06:06:36Z",
+  "number": 698,
+  "title": "Bump actions/create-github-app-token from 3.2.0 to 3.3.0",
+  "url": "https://github.com/agentclientprotocol/registry/pull/698"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjc4ODM1NjMz",
+   "is_bot": false,
+   "login": "iamanaws",
+   "name": "Angel J"
+  },
+  "createdAt": "2026-10-17T16:06:18Z",
+  "files": [
+   {
+    "path": "cursor/agent.json",
+    "additions": 7,
+    "deletions": 7
+   }
+  ],
+  "mergedAt": "2026-10-17T19:30:47Z",
+  "number": 696,
+  "title": "cursor: 2026.10.14 -> 2026.10.16",
+  "url": "https://github.com/agentclientprotocol/registry/pull/696"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjExNjg2MTAw",
+   "is_bot": false,
+   "login": "ivanporty",
+   "name": "Ivan Porty"
+  },
+  "createdAt": "2026-10-16T18:48:19Z",
+  "files": [
+   {
+    "path": "antigravity-acp/agent.json",
+    "additions": 7,
+    "deletions": 7
+   }
+  ],
+  "mergedAt": "2026-10-17T19:30:24Z",
+  "number": 695,
+  "title": "Update Google Antigravity agent to 1.4.1",
+  "url": "https://github.com/agentclientprotocol/registry/pull/695"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjc4ODM1NjMz",
+   "is_bot": false,
+   "login": "iamanaws",
+   "name": "Angel J"
+  },
+  "createdAt": "2026-10-15T17:33:59Z",
+  "files": [
+   {
+    "path": "cursor/agent.json",
+    "additions": 6,
+    "deletions": 6
+   }
+  ],
+  "mergedAt": "2026-10-16T08:56:20Z",
+  "number": 694,
+  "title": "cursor: 2026.10.14-0f9edde -> 2026.10.14-941492e",
+  "url": "https://github.com/agentclientprotocol/registry/pull/694"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjM2NTY4MTg3",
+   "is_bot": false,
+   "login": "EugeneTheDev",
+   "name": "Andrey Bragin"
+  },
+  "createdAt": "2026-10-14T11:42:57Z",
+  "files": [
+   {
+    "path": ".github/workflows/build_registry.py",
+    "additions": 24,
+    "deletions": 2
+   },
+   {
+    "path": ".github/workflows/tests/test_build_registry.py",
+    "additions": 32,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/tests/test_update_versions.py",
+    "additions": 82,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/update-versions.yml",
+    "additions": 76,
+    "deletions": 67
+   },
+   {
+    "path": ".github/workflows/update_versions.py",
+    "additions": 32,
+    "deletions": 27
+   },
+   {
+    "path": "AGENTS.md",
+    "additions": 5,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-10-14T11:59:19Z",
+  "number": 689,
+  "title": "feat: isolate per-agent failures in update versions workflow",
+  "url": "https://github.com/agentclientprotocol/registry/pull/689"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjMwNzgyODI1",
+   "is_bot": false,
+   "login": "Adib234",
+   "name": ""
+  },
+  "createdAt": "2026-10-13T19:22:37Z",
+  "files": [
+   {
+    "path": ".github/workflows/custom_agent_sources/antigravity.py",
+    "additions": 191,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/tests/test_antigravity_source.py",
+    "additions": 343,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/update_versions.py",
+    "additions": 2,
+    "deletions": 1
+   }
+  ],
+  "mergedAt": "2026-10-21T00:11:25Z",
+  "number": 685,
+  "title": "Add custom source for antigravity-acp (stable)",
+  "url": "https://github.com/agentclientprotocol/registry/pull/685"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjIyMjgyNzcy",
+   "is_bot": false,
+   "login": "ruomengz",
+   "name": "ruomeng"
+  },
+  "createdAt": "2026-10-13T19:21:47Z",
+  "files": [
+   {
+    "path": "antigravity-acp/agent.json",
+    "additions": 7,
+    "deletions": 7
+   }
+  ],
+  "mergedAt": "2026-10-14T09:55:42Z",
+  "number": 684,
+  "title": "Update Google Antigravity agent to 1.4.0",
+  "url": "https://github.com/agentclientprotocol/registry/pull/684"
+ },
+ {
+  "author": {
+   "is_bot": true,
+   "login": "app/dependabot"
+  },
+  "createdAt": "2026-10-12T16:52:46Z",
+  "files": [
+   {
+    "path": ".github/workflows/build-registry.yml",
+    "additions": 3,
+    "deletions": 3
+   },
+   {
+    "path": ".github/workflows/daily-protocol-matrix.yml",
+    "additions": 1,
+    "deletions": 1
+   },
+   {
+    "path": ".github/workflows/update-versions.yml",
+    "additions": 3,
+    "deletions": 3
+   }
+  ],
+  "mergedAt": "2026-10-12T20:32:32Z",
+  "number": 679,
+  "title": "Bump astral-sh/setup-uv from 10.2.0 to 10.3.0",
+  "url": "https://github.com/agentclientprotocol/registry/pull/679"
+ },
+ {
+  "author": {
+   "is_bot": true,
+   "login": "app/dependabot"
+  },
+  "createdAt": "2026-10-12T16:52:31Z",
+  "files": [
+   {
+    "path": ".github/workflows/build-registry.yml",
+    "additions": 1,
+    "deletions": 1
+   },
+   {
+    "path": ".github/workflows/daily-protocol-matrix.yml",
+    "additions": 1,
+    "deletions": 1
+   },
+   {
+    "path": ".github/workflows/update-versions.yml",
+    "additions": 2,
+    "deletions": 2
+   }
+  ],
+  "mergedAt": "2026-10-12T20:24:38Z",
+  "number": 678,
+  "title": "Bump actions/upload-artifact from 7.0.1 to 7.0.2",
+  "url": "https://github.com/agentclientprotocol/registry/pull/678"
+ },
+ {
+  "author": {
+   "is_bot": true,
+   "login": "app/dependabot"
+  },
+  "createdAt": "2026-10-12T16:52:24Z",
+  "files": [
+   {
+    "path": ".github/workflows/build-registry.yml",
+    "additions": 2,
+    "deletions": 2
+   },
+   {
+    "path": ".github/workflows/daily-protocol-matrix.yml",
+    "additions": 1,
+    "deletions": 1
+   },
+   {
+    "path": ".github/workflows/update-versions.yml",
+    "additions": 2,
+    "deletions": 2
+   }
+  ],
+  "mergedAt": "2026-10-12T20:24:04Z",
+  "number": 677,
+  "title": "Bump actions/setup-node from 7.0.0 to 7.1.0",
+  "url": "https://github.com/agentclientprotocol/registry/pull/677"
+ },
+ {
+  "author": {
+   "is_bot": true,
+   "login": "app/dependabot"
+  },
+  "createdAt": "2026-10-12T16:52:15Z",
+  "files": [
+   {
+    "path": ".github/workflows/build-registry.yml",
+    "additions": 2,
+    "deletions": 2
+   },
+   {
+    "path": ".github/workflows/daily-protocol-matrix.yml",
+    "additions": 1,
+    "deletions": 1
+   },
+   {
+    "path": ".github/workflows/update-versions.yml",
+    "additions": 2,
+    "deletions": 2
+   }
+  ],
+  "mergedAt": "2026-10-12T18:16:36Z",
+  "number": 676,
+  "title": "Bump actions/download-artifact from 8.0.1 to 8.0.2",
+  "url": "https://github.com/agentclientprotocol/registry/pull/676"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjM2NTY4MTg3",
+   "is_bot": false,
+   "login": "EugeneTheDev",
+   "name": "Andrey Bragin"
+  },
+  "createdAt": "2026-10-12T12:14:18Z",
+  "files": [
+   {
+    "path": ".github/workflows/build_registry.py",
+    "additions": 1,
+    "deletions": 1
+   }
+  ],
+  "mergedAt": "2026-10-12T12:18:28Z",
+  "number": 674,
+  "title": "Revert \"feat: mark Copilot as bundled for JetBrains registry (#673)\"",
+  "url": "https://github.com/agentclientprotocol/registry/pull/674"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjM2NTY4MTg3",
+   "is_bot": false,
+   "login": "EugeneTheDev",
+   "name": "Andrey Bragin"
+  },
+  "createdAt": "2026-10-12T11:20:09Z",
+  "files": [
+   {
+    "path": ".github/workflows/build_registry.py",
+    "additions": 1,
+    "deletions": 1
+   }
+  ],
+  "mergedAt": "2026-10-12T11:35:58Z",
+  "number": 673,
+  "title": "feat: mark Copilot as bundled for JetBrains registry",
+  "url": "https://github.com/agentclientprotocol/registry/pull/673"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjM2NTY4MTg3",
+   "is_bot": false,
+   "login": "EugeneTheDev",
+   "name": "Andrey Bragin"
+  },
+  "createdAt": "2026-10-11T14:36:58Z",
+  "files": [
+   {
+    "path": "github-copilot-cli/agent.json",
+    "additions": 1,
+    "deletions": 1
+   },
+   {
+    "path": "github-copilot/agent.json",
+    "additions": 1,
+    "deletions": 1
+   }
+  ],
+  "mergedAt": "2026-10-11T14:41:04Z",
+  "number": 671,
+  "title": "chore: rename GitHub Copilot -> Copilot",
+  "url": "https://github.com/agentclientprotocol/registry/pull/671"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjEzNjU2Njk1",
+   "is_bot": false,
+   "login": "arvidOtt",
+   "name": "Arvid Ottenberg"
+  },
+  "createdAt": "2026-10-08T12:03:20Z",
+  "files": [
+   {
+    "path": "bob/agent.json",
+    "additions": 16,
+    "deletions": 0
+   },
+   {
+    "path": "bob/icon.svg",
+    "additions": 7,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-10-14T00:53:15Z",
+  "number": 664,
+  "title": "WIP: Add IBM Bob agent with metadata and icon",
+  "url": "https://github.com/agentclientprotocol/registry/pull/664"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjcyMTc2MjA5",
+   "is_bot": false,
+   "login": "maxffarrell",
+   "name": ""
+  },
+  "createdAt": "2026-10-06T00:40:58Z",
+  "files": [
+   {
+    "path": ".github/workflows/custom_agent_sources/opencode_v2.py",
+    "additions": 64,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/tests/test_opencode_v2_source.py",
+    "additions": 126,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/update_versions.py",
+    "additions": 2,
+    "deletions": 1
+   },
+   {
+    "path": "opencode-v2/agent.json",
+    "additions": 66,
+    "deletions": 0
+   },
+   {
+    "path": "opencode-v2/icon.svg",
+    "additions": 3,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-10-21T11:21:44Z",
+  "number": 657,
+  "title": "Add OpenCode V2 as a separate opt-in binary agent",
+  "url": "https://github.com/agentclientprotocol/registry/pull/657"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjc4ODM1NjMz",
+   "is_bot": false,
+   "login": "iamanaws",
+   "name": "Angel J"
+  },
+  "createdAt": "2026-10-02T18:10:54Z",
+  "files": [
+   {
+    "path": "cursor/agent.json",
+    "additions": 7,
+    "deletions": 7
+   }
+  ],
+  "mergedAt": "2026-10-14T19:03:56Z",
+  "number": 649,
+  "title": "cursor: 2026.10.01 -> 2026.10.14",
+  "url": "https://github.com/agentclientprotocol/registry/pull/649"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjMwNzgyODI1",
+   "is_bot": false,
+   "login": "Adib234",
+   "name": ""
+  },
+  "createdAt": "2026-10-02T13:40:22Z",
+  "files": [
+   {
+    "path": "antigravity-acp/agent.json",
+    "additions": 7,
+    "deletions": 7
+   }
+  ],
+  "mergedAt": "2026-10-02T13:49:19Z",
+  "number": 647,
+  "title": "Update Google Antigravity agent to 1.3.0",
+  "url": "https://github.com/agentclientprotocol/registry/pull/647"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjc4ODM1NjMz",
+   "is_bot": false,
+   "login": "iamanaws",
+   "name": "Angel J"
+  },
+  "createdAt": "2026-10-01T18:40:23Z",
+  "files": [
+   {
+    "path": "cursor/agent.json",
+    "additions": 7,
+    "deletions": 7
+   }
+  ],
+  "mergedAt": "2026-10-02T06:35:15Z",
+  "number": 646,
+  "title": "cursor: 2026.09.28 -> 2026.10.01",
+  "url": "https://github.com/agentclientprotocol/registry/pull/646"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjc4ODM1NjMz",
+   "is_bot": false,
+   "login": "iamanaws",
+   "name": "Angel J"
+  },
+  "createdAt": "2026-09-29T18:26:06Z",
+  "files": [
+   {
+    "path": "cursor/agent.json",
+    "additions": 7,
+    "deletions": 7
+   }
+  ],
+  "mergedAt": "2026-09-30T10:03:52Z",
+  "number": 640,
+  "title": "cursor: 2026.09.26 -> 2026.09.28",
+  "url": "https://github.com/agentclientprotocol/registry/pull/640"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjM2NTY4MTg3",
+   "is_bot": false,
+   "login": "EugeneTheDev",
+   "name": "Andrey Bragin"
+  },
+  "createdAt": "2026-09-28T13:00:03Z",
+  "files": [
+   {
+    "path": ".github/workflows/common.py",
+    "additions": 55,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/custom_agent_sources/__init__.py",
+    "additions": 20,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/custom_agent_sources/junie.py",
+    "additions": 82,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/github_api.py",
+    "additions": 130,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/jsonl_feed.py",
+    "additions": 37,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/registry_utils.py",
+    "additions": 6,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/tests/test_github_api.py",
+    "additions": 80,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/tests/test_jsonl_feed.py",
+    "additions": 54,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/tests/test_junie_source.py",
+    "additions": 103,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/tests/test_update_versions.py",
+    "additions": 0,
+    "deletions": 76
+   },
+   {
+    "path": ".github/workflows/update_versions.py",
+    "additions": 139,
+    "deletions": 211
+   },
+   {
+    "path": "AGENTS.md",
+    "additions": 18,
+    "deletions": 0
+   },
+   {
+    "path": "FORMAT.md",
+    "additions": 1,
+    "deletions": 1
+   },
+   {
+    "path": "agent.schema.json",
+    "additions": 4,
+    "deletions": 1
+   },
+   {
+    "path": "junie/agent.json",
+    "additions": 55,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-09-28T13:03:24Z",
+  "number": 635,
+  "title": "feat: allow custom agent updates source override per (agent id, channel), add Junie nighlty",
+  "url": "https://github.com/agentclientprotocol/registry/pull/635"
+ },
+ {
+  "author": {
+   "is_bot": true,
+   "login": "app/dependabot"
+  },
+  "createdAt": "2026-09-28T05:34:32Z",
+  "files": [
+   {
+    "path": ".github/workflows/build-registry.yml",
+    "additions": 3,
+    "deletions": 3
+   },
+   {
+    "path": ".github/workflows/daily-protocol-matrix.yml",
+    "additions": 1,
+    "deletions": 1
+   },
+   {
+    "path": ".github/workflows/update-versions.yml",
+    "additions": 3,
+    "deletions": 3
+   }
+  ],
+  "mergedAt": "2026-09-28T09:23:01Z",
+  "number": 634,
+  "title": "Bump astral-sh/setup-uv from 10.1.0 to 10.2.0",
+  "url": "https://github.com/agentclientprotocol/registry/pull/634"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjc4ODM1NjMz",
+   "is_bot": false,
+   "login": "iamanaws",
+   "name": "Angel J"
+  },
+  "createdAt": "2026-09-24T17:43:07Z",
+  "files": [
+   {
+    "path": "cursor/agent.json",
+    "additions": 7,
+    "deletions": 7
+   }
+  ],
+  "mergedAt": "2026-09-28T09:24:57Z",
+  "number": 631,
+  "title": "cursor: 2026.09.18 -> 2026.09.26",
+  "url": "https://github.com/agentclientprotocol/registry/pull/631"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjExNjg2MTAw",
+   "is_bot": false,
+   "login": "ivanporty",
+   "name": "Ivan Porty"
+  },
+  "createdAt": "2026-09-23T18:56:57Z",
+  "files": [
+   {
+    "path": "antigravity-acp/agent.json",
+    "additions": 10,
+    "deletions": 6
+   }
+  ],
+  "mergedAt": "2026-09-23T21:44:16Z",
+  "number": 627,
+  "title": "Update Google Antigravity agent to 1.2.1",
+  "url": "https://github.com/agentclientprotocol/registry/pull/627"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjEwNTAyMTM=",
+   "is_bot": false,
+   "login": "formulahendry",
+   "name": "Jun Han"
+  },
+  "createdAt": "2026-09-23T05:28:15Z",
+  "files": [
+   {
+    "path": "github-copilot/agent.json",
+    "additions": 1,
+    "deletions": 1
+   }
+  ],
+  "mergedAt": "2026-11-05T21:10:33Z",
+  "number": 624,
+  "title": "Update website URL for GitHub Copilot",
+  "url": "https://github.com/agentclientprotocol/registry/pull/624"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjI0MzYwMTI4",
+   "is_bot": false,
+   "login": "Ololoshechkin",
+   "name": "Briliantov Vadim"
+  },
+  "createdAt": "2026-09-22T13:36:31Z",
+  "files": [
+   {
+    "path": "dimcode/agent.json",
+    "additions": 1,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-09-22T13:37:41Z",
+  "number": 622,
+  "title": "Add license URL for DimCode",
+  "url": "https://github.com/agentclientprotocol/registry/pull/622"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjc4ODM1NjMz",
+   "is_bot": false,
+   "login": "iamanaws",
+   "name": "Angel J"
+  },
+  "createdAt": "2026-09-19T16:12:00Z",
+  "files": [
+   {
+    "path": "cursor/agent.json",
+    "additions": 7,
+    "deletions": 7
+   }
+  ],
+  "mergedAt": "2026-09-21T08:17:27Z",
+  "number": 617,
+  "title": "cursor: 2026.09.15 -> 2026.09.18",
+  "url": "https://github.com/agentclientprotocol/registry/pull/617"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjI3MDEyMjkz",
+   "is_bot": false,
+   "login": "JorneVL",
+   "name": "Jorne Van Landschoot"
+  },
+  "createdAt": "2026-09-19T09:12:26Z",
+  "files": [
+   {
+    "path": "quarantine.json",
+    "additions": 1,
+    "deletions": 2
+   }
+  ],
+  "mergedAt": "2026-09-21T08:17:56Z",
+  "number": 615,
+  "title": "Remove mistral-vibe from quarantine",
+  "url": "https://github.com/agentclientprotocol/registry/pull/615"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjM2NTY4MTg3",
+   "is_bot": false,
+   "login": "EugeneTheDev",
+   "name": "Andrey Bragin"
+  },
+  "createdAt": "2026-09-17T09:35:14Z",
+  "files": [
+   {
+    "path": ".github/workflows/update-versions.yml",
+    "additions": 162,
+    "deletions": 11
+   }
+  ],
+  "mergedAt": "2026-09-17T09:38:56Z",
+  "number": 611,
+  "title": "feat: make update versions workflow check updates independently and always commit working updates",
+  "url": "https://github.com/agentclientprotocol/registry/pull/611"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjc4ODM1NjMz",
+   "is_bot": false,
+   "login": "iamanaws",
+   "name": "Angel J"
+  },
+  "createdAt": "2026-09-16T17:26:20Z",
+  "files": [
+   {
+    "path": "cursor/agent.json",
+    "additions": 7,
+    "deletions": 7
+   }
+  ],
+  "mergedAt": "2026-09-17T13:14:08Z",
+  "number": 608,
+  "title": "cursor: 2026.09.10 -> 2026.09.15",
+  "url": "https://github.com/agentclientprotocol/registry/pull/608"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjMzOTIyOQ==",
+   "is_bot": false,
+   "login": "zerob13",
+   "name": "duskzhen"
+  },
+  "createdAt": "2026-09-15T07:23:12Z",
+  "files": [
+   {
+    "path": "dimcode/agent.json",
+    "additions": 1,
+    "deletions": 1
+   }
+  ],
+  "mergedAt": "2026-10-27T10:19:25Z",
+  "number": 605,
+  "title": "chore(dimcode): update dimcode website",
+  "url": "https://github.com/agentclientprotocol/registry/pull/605"
+ },
+ {
+  "author": {
+   "is_bot": true,
+   "login": "app/dependabot"
+  },
+  "createdAt": "2026-09-14T05:34:51Z",
+  "files": [
+   {
+    "path": ".github/workflows/build-registry.yml",
+    "additions": 3,
+    "deletions": 3
+   },
+   {
+    "path": ".github/workflows/daily-protocol-matrix.yml",
+    "additions": 1,
+    "deletions": 1
+   },
+   {
+    "path": ".github/workflows/update-versions.yml",
+    "additions": 3,
+    "deletions": 3
+   }
+  ],
+  "mergedAt": "2026-09-14T09:41:42Z",
+  "number": 602,
+  "title": "build(deps): bump astral-sh/setup-uv from 10.0.1 to 10.1.0",
+  "url": "https://github.com/agentclientprotocol/registry/pull/602"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjc4ODM1NjMz",
+   "is_bot": false,
+   "login": "iamanaws",
+   "name": "Angel J"
+  },
+  "createdAt": "2026-09-11T16:51:51Z",
+  "files": [
+   {
+    "path": "cursor/agent.json",
+    "additions": 7,
+    "deletions": 7
+   }
+  ],
+  "mergedAt": "2026-09-14T09:43:35Z",
+  "number": 596,
+  "title": "cursor: 2026.09.08 -> 2026.09.10",
+  "url": "https://github.com/agentclientprotocol/registry/pull/596"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjc4ODM1NjMz",
+   "is_bot": false,
+   "login": "iamanaws",
+   "name": "Angel J"
+  },
+  "createdAt": "2026-09-09T16:59:45Z",
+  "files": [
+   {
+    "path": "cursor/agent.json",
+    "additions": 7,
+    "deletions": 7
+   }
+  ],
+  "mergedAt": "2026-09-11T10:13:48Z",
+  "number": 588,
+  "title": "cursor: 2026.09.02 -> 2026.09.08",
+  "url": "https://github.com/agentclientprotocol/registry/pull/588"
+ },
+ {
+  "author": {
+   "id": "U_kgDOBX94pQ",
+   "is_bot": false,
+   "login": "SaladDay",
+   "name": "SaladDay"
+  },
+  "createdAt": "2026-09-09T07:07:15Z",
+  "files": [
+   {
+    "path": "minimax-code/agent.json",
+    "additions": 20,
+    "deletions": 0
+   },
+   {
+    "path": "minimax-code/icon.svg",
+    "additions": 3,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-09-12T18:02:13Z",
+  "number": 586,
+  "title": "Add MiniMax Code 0.2.7",
+  "url": "https://github.com/agentclientprotocol/registry/pull/586"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjIzMjE4ODkx",
+   "is_bot": false,
+   "login": "Rizzen",
+   "name": "Mark Tkachenko"
+  },
+  "createdAt": "2026-09-08T14:47:36Z",
+  "files": [
+   {
+    "path": ".github/workflows/build_registry.py",
+    "additions": 5,
+    "deletions": 1
+   },
+   {
+    "path": "CONTRIBUTING.md",
+    "additions": 4,
+    "deletions": 0
+   },
+   {
+    "path": "FORMAT.md",
+    "additions": 3,
+    "deletions": 0
+   },
+   {
+    "path": "agent.schema.json",
+    "additions": 9,
+    "deletions": 0
+   },
+   {
+    "path": "codebuddy-code/agent.json",
+    "additions": 1,
+    "deletions": 0
+   },
+   {
+    "path": "cortex-code/agent.json",
+    "additions": 1,
+    "deletions": 0
+   },
+   {
+    "path": "devin/agent.json",
+    "additions": 1,
+    "deletions": 0
+   },
+   {
+    "path": "factory-droid/agent.json",
+    "additions": 1,
+    "deletions": 0
+   },
+   {
+    "path": "github-copilot-cli/agent.json",
+    "additions": 1,
+    "deletions": 0
+   },
+   {
+    "path": "grok-build/agent.json",
+    "additions": 1,
+    "deletions": 0
+   },
+   {
+    "path": "junie/agent.json",
+    "additions": 1,
+    "deletions": 0
+   },
+   {
+    "path": "kimchi/agent.json",
+    "additions": 1,
+    "deletions": 0
+   },
+   {
+    "path": "qoder/agent.json",
+    "additions": 1,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-09-08T15:32:53Z",
+  "number": 584,
+  "title": "Make license_url mandatory field",
+  "url": "https://github.com/agentclientprotocol/registry/pull/584"
+ },
+ {
+  "author": {
+   "id": "U_kgDOEcE5nw",
+   "is_bot": false,
+   "login": "mncast",
+   "name": ""
+  },
+  "createdAt": "2026-09-08T10:11:20Z",
+  "files": [
+   {
+    "path": "kimchi/agent.json",
+    "additions": 5,
+    "deletions": 5
+   }
+  ],
+  "mergedAt": "2026-09-08T10:34:03Z",
+  "number": 582,
+  "title": "fix(kimchi): correct sha256 checksums for v1.1.11 release assets",
+  "url": "https://github.com/agentclientprotocol/registry/pull/582"
+ },
+ {
+  "author": {
+   "id": "U_kgDOEcE5nw",
+   "is_bot": false,
+   "login": "mncast",
+   "name": ""
+  },
+  "createdAt": "2026-09-08T09:17:06Z",
+  "files": [
+   {
+    "path": "kimchi/agent.json",
+    "additions": 44,
+    "deletions": 0
+   },
+   {
+    "path": "kimchi/icon.svg",
+    "additions": 3,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-09-08T09:31:54Z",
+  "number": 581,
+  "title": "Add Kimchi to the ACP Registry",
+  "url": "https://github.com/agentclientprotocol/registry/pull/581"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjM2NTY4MTg3",
+   "is_bot": false,
+   "login": "EugeneTheDev",
+   "name": "Andrey Bragin"
+  },
+  "createdAt": "2026-09-04T12:32:04Z",
+  "files": [
+   {
+    "path": ".github/workflows/build-registry.yml",
+    "additions": 2,
+    "deletions": 1
+   },
+   {
+    "path": ".github/workflows/build_registry.py",
+    "additions": 87,
+    "deletions": 5
+   },
+   {
+    "path": ".github/workflows/registry_utils.py",
+    "additions": 80,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/scripts/run-workflows-tests.sh",
+    "additions": 1,
+    "deletions": 1
+   },
+   {
+    "path": ".github/workflows/tests/test_build_registry.py",
+    "additions": 373,
+    "deletions": 1
+   },
+   {
+    "path": ".github/workflows/tests/test_registry_utils.py",
+    "additions": 167,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/tests/test_update_versions.py",
+    "additions": 236,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/update-versions.yml",
+    "additions": 38,
+    "deletions": 16
+   },
+   {
+    "path": ".github/workflows/update_versions.py",
+    "additions": 257,
+    "deletions": 86
+   },
+   {
+    "path": ".github/workflows/uv.lock",
+    "additions": 8,
+    "deletions": 0
+   },
+   {
+    "path": "AGENTS.md",
+    "additions": 34,
+    "deletions": 4
+   },
+   {
+    "path": "FORMAT.md",
+    "additions": 70,
+    "deletions": 0
+   },
+   {
+    "path": "README.md",
+    "additions": 9,
+    "deletions": 0
+   },
+   {
+    "path": "agent.schema.json",
+    "additions": 32,
+    "deletions": 2
+   },
+   {
+    "path": "claude-acp/agent.json",
+    "additions": 8,
+    "deletions": 0
+   },
+   {
+    "path": "codex-acp/agent.json",
+    "additions": 8,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-09-10T13:59:45Z",
+  "number": 573,
+  "title": "feat: set up preview versions monitoring and preview registry for JetBrains",
+  "url": "https://github.com/agentclientprotocol/registry/pull/573"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjc4ODM1NjMz",
+   "is_bot": false,
+   "login": "iamanaws",
+   "name": "Angel J"
+  },
+  "createdAt": "2026-09-03T16:53:13Z",
+  "files": [
+   {
+    "path": "cursor/agent.json",
+    "additions": 7,
+    "deletions": 7
+   }
+  ],
+  "mergedAt": "2026-09-04T15:43:07Z",
+  "number": 569,
+  "title": "cursor: 2026.08.31 -> 2026.09.02",
+  "url": "https://github.com/agentclientprotocol/registry/pull/569"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjExNjg2MTAw",
+   "is_bot": false,
+   "login": "ivanporty",
+   "name": "Ivan Porty"
+  },
+  "createdAt": "2026-09-02T20:47:11Z",
+  "files": [
+   {
+    "path": "antigravity-acp/agent.json",
+    "additions": 7,
+    "deletions": 6
+   }
+  ],
+  "mergedAt": "2026-09-03T16:34:25Z",
+  "number": 567,
+  "title": "Update Google Antigravity agent to 1.1.1",
+  "url": "https://github.com/agentclientprotocol/registry/pull/567"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjc4ODM1NjMz",
+   "is_bot": false,
+   "login": "iamanaws",
+   "name": "Angel J"
+  },
+  "createdAt": "2026-09-01T17:07:27Z",
+  "files": [
+   {
+    "path": "cursor/agent.json",
+    "additions": 7,
+    "deletions": 7
+   }
+  ],
+  "mergedAt": "2026-09-01T17:34:13Z",
+  "number": 565,
+  "title": "cursor: 2026.08.25 -> 2026.08.31",
+  "url": "https://github.com/agentclientprotocol/registry/pull/565"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjI0MzYwMTI4",
+   "is_bot": false,
+   "login": "Ololoshechkin",
+   "name": "Briliantov Vadim"
+  },
+  "createdAt": "2026-08-31T13:36:29Z",
+  "files": [
+   {
+    "path": "agent.schema.json",
+    "additions": 5,
+    "deletions": 0
+   },
+   {
+    "path": "agoragentic-acp/agent.json",
+    "additions": 1,
+    "deletions": 0
+   },
+   {
+    "path": "amp-acp/agent.json",
+    "additions": 1,
+    "deletions": 0
+   },
+   {
+    "path": "auggie/agent.json",
+    "additions": 1,
+    "deletions": 0
+   },
+   {
+    "path": "autohand/agent.json",
+    "additions": 1,
+    "deletions": 0
+   },
+   {
+    "path": "claude-acp/agent.json",
+    "additions": 1,
+    "deletions": 0
+   },
+   {
+    "path": "cline/agent.json",
+    "additions": 1,
+    "deletions": 0
+   },
+   {
+    "path": "codex-acp/agent.json",
+    "additions": 1,
+    "deletions": 0
+   },
+   {
+    "path": "corust-agent/agent.json",
+    "additions": 1,
+    "deletions": 0
+   },
+   {
+    "path": "crow-cli/agent.json",
+    "additions": 1,
+    "deletions": 0
+   },
+   {
+    "path": "cursor/agent.json",
+    "additions": 1,
+    "deletions": 0
+   },
+   {
+    "path": "deepagents/agent.json",
+    "additions": 1,
+    "deletions": 0
+   },
+   {
+    "path": "dirac/agent.json",
+    "additions": 1,
+    "deletions": 0
+   },
+   {
+    "path": "fast-agent/agent.json",
+    "additions": 1,
+    "deletions": 0
+   },
+   {
+    "path": "gemini/agent.json",
+    "additions": 1,
+    "deletions": 0
+   },
+   {
+    "path": "github-copilot/agent.json",
+    "additions": 1,
+    "deletions": 0
+   },
+   {
+    "path": "glm-acp-agent/agent.json",
+    "additions": 1,
+    "deletions": 0
+   },
+   {
+    "path": "goose/agent.json",
+    "additions": 1,
+    "deletions": 0
+   },
+   {
+    "path": "harn/agent.json",
+    "additions": 1,
+    "deletions": 0
+   },
+   {
+    "path": "kilo/agent.json",
+    "additions": 1,
+    "deletions": 0
+   },
+   {
+    "path": "kimi/agent.json",
+    "additions": 1,
+    "deletions": 0
+   },
+   {
+    "path": "minion-code/agent.json",
+    "additions": 1,
+    "deletions": 0
+   },
+   {
+    "path": "mistral-vibe/agent.json",
+    "additions": 1,
+    "deletions": 0
+   },
+   {
+    "path": "nova/agent.json",
+    "additions": 1,
+    "deletions": 0
+   },
+   {
+    "path": "opencode/agent.json",
+    "additions": 1,
+    "deletions": 0
+   },
+   {
+    "path": "pi-acp/agent.json",
+    "additions": 1,
+    "deletions": 0
+   },
+   {
+    "path": "poolside/agent.json",
+    "additions": 1,
+    "deletions": 0
+   },
+   {
+    "path": "qwen-code/agent.json",
+    "additions": 1,
+    "deletions": 0
+   },
+   {
+    "path": "sigit/agent.json",
+    "additions": 1,
+    "deletions": 0
+   },
+   {
+    "path": "stakpak/agent.json",
+    "additions": 1,
+    "deletions": 0
+   },
+   {
+    "path": "vtcode/agent.json",
+    "additions": 1,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-09-01T12:28:09Z",
+  "number": 560,
+  "title": "Add license/ToC URLs",
+  "url": "https://github.com/agentclientprotocol/registry/pull/560"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjc4ODM1NjMz",
+   "is_bot": false,
+   "login": "iamanaws",
+   "name": "Angel J"
+  },
+  "createdAt": "2026-08-27T22:44:36Z",
+  "files": [
+   {
+    "path": "cursor/agent.json",
+    "additions": 7,
+    "deletions": 7
+   }
+  ],
+  "mergedAt": "2026-09-01T16:53:05Z",
+  "number": 553,
+  "title": "cursor: 2026.08.11 -> 2026.08.25",
+  "url": "https://github.com/agentclientprotocol/registry/pull/553"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjgyOTAwNzM4",
+   "is_bot": false,
+   "login": "cynthialong0-0",
+   "name": ""
+  },
+  "createdAt": "2026-08-20T13:22:42Z",
+  "files": [
+   {
+    "path": "antigravity-acp/agent.json",
+    "additions": 37,
+    "deletions": 0
+   },
+   {
+    "path": "antigravity-acp/icon.svg",
+    "additions": 3,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-08-20T15:08:18Z",
+  "number": 542,
+  "title": "Add Google Antigravity agent",
+  "url": "https://github.com/agentclientprotocol/registry/pull/542"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjI0MzYwMTI4",
+   "is_bot": false,
+   "login": "Ololoshechkin",
+   "name": "Briliantov Vadim"
+  },
+  "createdAt": "2026-08-19T13:53:14Z",
+  "files": [
+   {
+    "path": ".github/workflows/build_registry.py",
+    "additions": 0,
+    "deletions": 6
+   }
+  ],
+  "mergedAt": "2026-08-19T13:53:28Z",
+  "number": 541,
+  "title": "Revert \"fix: pin Claude Agent 0.66.0 for JetBrains (#503)\"",
+  "url": "https://github.com/agentclientprotocol/registry/pull/541"
+ },
+ {
+  "author": {
+   "is_bot": true,
+   "login": "app/dependabot"
+  },
+  "createdAt": "2026-08-17T05:34:44Z",
+  "files": [
+   {
+    "path": ".github/workflows/build-registry.yml",
+    "additions": 3,
+    "deletions": 3
+   },
+   {
+    "path": ".github/workflows/daily-protocol-matrix.yml",
+    "additions": 1,
+    "deletions": 1
+   },
+   {
+    "path": ".github/workflows/update-versions.yml",
+    "additions": 3,
+    "deletions": 3
+   }
+  ],
+  "mergedAt": "2026-08-20T15:04:51Z",
+  "number": 524,
+  "title": "Bump astral-sh/setup-uv from 9.0.0 to 10.0.1",
+  "url": "https://github.com/agentclientprotocol/registry/pull/524"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjUwNTEzMDA=",
+   "is_bot": false,
+   "login": "rikumi",
+   "name": "Rikumi"
+  },
+  "createdAt": "2026-08-16T16:51:40Z",
+  "files": [
+   {
+    "path": "codebuddy-code/agent.json",
+    "additions": 2,
+    "deletions": 2
+   },
+   {
+    "path": "quarantine.json",
+    "additions": 0,
+    "deletions": 1
+   }
+  ],
+  "mergedAt": "2026-08-20T15:08:37Z",
+  "number": 518,
+  "title": "feat: update @tencent-ai/codebuddy-code to 2.137.0 to resolve missing binary issue",
+  "url": "https://github.com/agentclientprotocol/registry/pull/518"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjI3NzYwOQ==",
+   "is_bot": false,
+   "login": "slapoguzov",
+   "name": "Slapoguzov Alexander"
+  },
+  "createdAt": "2026-08-14T13:50:56Z",
+  "files": [
+   {
+    "path": ".github/workflows/build_registry.py",
+    "additions": 6,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-08-14T13:55:50Z",
+  "number": 503,
+  "title": "fix: pin Claude Agent 0.66.0 for JetBrains",
+  "url": "https://github.com/agentclientprotocol/registry/pull/503"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjM2NjI0MzU5",
+   "is_bot": false,
+   "login": "fscarponi",
+   "name": "Fabrizio Scarponi"
+  },
+  "createdAt": "2026-08-12T10:30:00Z",
+  "files": [
+   {
+    "path": "junie/agent.json",
+    "additions": 7,
+    "deletions": 7
+   }
+  ],
+  "mergedAt": "2026-08-12T17:41:06Z",
+  "number": 497,
+  "title": "Point Junie GA binaries to junie-acp-release (2783.3)",
+  "url": "https://github.com/agentclientprotocol/registry/pull/497"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjc4ODM1NjMz",
+   "is_bot": false,
+   "login": "iamanaws",
+   "name": "Angel J"
+  },
+  "createdAt": "2026-08-06T15:10:13Z",
+  "files": [
+   {
+    "path": "cursor/agent.json",
+    "additions": 7,
+    "deletions": 7
+   }
+  ],
+  "mergedAt": "2026-08-13T23:44:42Z",
+  "number": 485,
+  "title": "cursor: 2026.07.23 -> 2026.08.11",
+  "url": "https://github.com/agentclientprotocol/registry/pull/485"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjE5MzYyNzg=",
+   "is_bot": false,
+   "login": "evalstate",
+   "name": "shaun smith"
+  },
+  "createdAt": "2026-08-05T19:55:04Z",
+  "files": [
+   {
+    "path": "fast-agent/agent.json",
+    "additions": 6,
+    "deletions": 3
+   }
+  ],
+  "mergedAt": "2026-08-13T23:36:20Z",
+  "number": 479,
+  "title": "fix: configure fast-agent registry model",
+  "url": "https://github.com/agentclientprotocol/registry/pull/479"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjgwMTMwMjY=",
+   "is_bot": false,
+   "login": "aymeric-agre",
+   "name": "Aymeric Agr\u00e9"
+  },
+  "createdAt": "2026-08-04T12:09:32Z",
+  "files": [
+   {
+    "path": "mistral-vibe/agent.json",
+    "additions": 8,
+    "deletions": 8
+   }
+  ],
+  "mergedAt": "2026-08-05T15:28:22Z",
+  "number": 477,
+  "title": "fix(mistral-vibe): ship tar.gz for POSIX targets",
+  "url": "https://github.com/agentclientprotocol/registry/pull/477"
+ },
+ {
+  "author": {
+   "is_bot": true,
+   "login": "app/dependabot"
+  },
+  "createdAt": "2026-07-27T05:34:51Z",
+  "files": [
+   {
+    "path": ".github/workflows/build-registry.yml",
+    "additions": 5,
+    "deletions": 5
+   },
+   {
+    "path": ".github/workflows/daily-protocol-matrix.yml",
+    "additions": 2,
+    "deletions": 2
+   },
+   {
+    "path": ".github/workflows/update-versions.yml",
+    "additions": 4,
+    "deletions": 4
+   }
+  ],
+  "mergedAt": "2026-07-27T08:38:22Z",
+  "number": 464,
+  "title": "Build(deps): Bump actions/checkout from 7.0.0 to 7.0.1",
+  "url": "https://github.com/agentclientprotocol/registry/pull/464"
+ },
+ {
+  "author": {
+   "is_bot": true,
+   "login": "app/dependabot"
+  },
+  "createdAt": "2026-07-27T05:34:46Z",
+  "files": [
+   {
+    "path": ".github/workflows/build-registry.yml",
+    "additions": 3,
+    "deletions": 3
+   },
+   {
+    "path": ".github/workflows/daily-protocol-matrix.yml",
+    "additions": 1,
+    "deletions": 1
+   },
+   {
+    "path": ".github/workflows/update-versions.yml",
+    "additions": 3,
+    "deletions": 3
+   }
+  ],
+  "mergedAt": "2026-07-27T08:38:36Z",
+  "number": 463,
+  "title": "Build(deps): Bump astral-sh/setup-uv from 8.3.2 to 9.0.0",
+  "url": "https://github.com/agentclientprotocol/registry/pull/463"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjc4ODM1NjMz",
+   "is_bot": false,
+   "login": "iamanaws",
+   "name": "Angel J"
+  },
+  "createdAt": "2026-07-24T14:51:37Z",
+  "files": [
+   {
+    "path": "cursor/agent.json",
+    "additions": 7,
+    "deletions": 7
+   }
+  ],
+  "mergedAt": "2026-07-24T14:53:43Z",
+  "number": 459,
+  "title": "cursor: 2026.07.20 -> 2026.07.23",
+  "url": "https://github.com/agentclientprotocol/registry/pull/459"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjEwMDI0ODIx",
+   "is_bot": false,
+   "login": "xun404",
+   "name": "I'm xun."
+  },
+  "createdAt": "2026-07-24T04:50:31Z",
+  "files": [
+   {
+    "path": "kimi-code/agent.json",
+    "additions": 19,
+    "deletions": 0
+   },
+   {
+    "path": "kimi-code/icon.svg",
+    "additions": 3,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-11-06T17:35:10Z",
+  "number": 458,
+  "title": "Add kimi-code registry entry",
+  "url": "https://github.com/agentclientprotocol/registry/pull/458"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjM2NjI0MzU5",
+   "is_bot": false,
+   "login": "fscarponi",
+   "name": "Fabrizio Scarponi"
+  },
+  "createdAt": "2026-07-22T19:47:23Z",
+  "files": [
+   {
+    "path": "junie/agent.json",
+    "additions": 6,
+    "deletions": 1
+   },
+   {
+    "path": "quarantine.json",
+    "additions": 0,
+    "deletions": 1
+   }
+  ],
+  "mergedAt": "2026-07-23T04:49:58Z",
+  "number": 456,
+  "title": "Remove Junie Agent from quarantine and update agent.json with new repository path and Windows AArch64 support",
+  "url": "https://github.com/agentclientprotocol/registry/pull/456"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjc4ODM1NjMz",
+   "is_bot": false,
+   "login": "iamanaws",
+   "name": "Angel J"
+  },
+  "createdAt": "2026-07-22T15:01:15Z",
+  "files": [
+   {
+    "path": "cursor/agent.json",
+    "additions": 7,
+    "deletions": 7
+   }
+  ],
+  "mergedAt": "2026-07-22T15:22:41Z",
+  "number": 455,
+  "title": "cursor: 2026.07.17 -> 2026.07.20",
+  "url": "https://github.com/agentclientprotocol/registry/pull/455"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjM2NjI0MzU5",
+   "is_bot": false,
+   "login": "fscarponi",
+   "name": "Fabrizio Scarponi"
+  },
+  "createdAt": "2026-07-21T16:55:05Z",
+  "files": [
+   {
+    "path": "junie/agent.json",
+    "additions": 6,
+    "deletions": 6
+   }
+  ],
+  "mergedAt": "2026-07-21T17:08:19Z",
+  "number": 452,
+  "title": "Update junie/agent.json to version 2383.9.0 with updated distributions links",
+  "url": "https://github.com/agentclientprotocol/registry/pull/452"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjc4ODM1NjMz",
+   "is_bot": false,
+   "login": "iamanaws",
+   "name": "Angel J"
+  },
+  "createdAt": "2026-07-21T15:00:32Z",
+  "files": [
+   {
+    "path": "cursor/agent.json",
+    "additions": 7,
+    "deletions": 7
+   }
+  ],
+  "mergedAt": "2026-07-21T15:04:32Z",
+  "number": 451,
+  "title": "cursor: 2026.07.16 -> 2026.07.17",
+  "url": "https://github.com/agentclientprotocol/registry/pull/451"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjM2NjI0MzU5",
+   "is_bot": false,
+   "login": "fscarponi",
+   "name": "Fabrizio Scarponi"
+  },
+  "createdAt": "2026-07-20T11:48:24Z",
+  "files": [
+   {
+    "path": "junie/agent.json",
+    "additions": 6,
+    "deletions": 6
+   }
+  ],
+  "mergedAt": "2026-07-20T11:54:38Z",
+  "number": 449,
+  "title": "Update junie/agent.json to version 2144.11.0 with updated distributions links",
+  "url": "https://github.com/agentclientprotocol/registry/pull/449"
+ },
+ {
+  "author": {
+   "is_bot": true,
+   "login": "app/dependabot"
+  },
+  "createdAt": "2026-07-20T05:34:49Z",
+  "files": [
+   {
+    "path": ".github/workflows/build-registry.yml",
+    "additions": 2,
+    "deletions": 2
+   },
+   {
+    "path": ".github/workflows/daily-protocol-matrix.yml",
+    "additions": 1,
+    "deletions": 1
+   },
+   {
+    "path": ".github/workflows/update-versions.yml",
+    "additions": 2,
+    "deletions": 2
+   }
+  ],
+  "mergedAt": "2026-07-20T10:22:11Z",
+  "number": 448,
+  "title": "Build(deps): Bump actions/setup-node from 6.4.0 to 7.0.0",
+  "url": "https://github.com/agentclientprotocol/registry/pull/448"
+ },
+ {
+  "author": {
+   "is_bot": true,
+   "login": "app/dependabot"
+  },
+  "createdAt": "2026-07-20T05:34:44Z",
+  "files": [
+   {
+    "path": ".github/workflows/update-versions.yml",
+    "additions": 3,
+    "deletions": 3
+   }
+  ],
+  "mergedAt": "2026-07-20T10:22:28Z",
+  "number": 447,
+  "title": "Build(deps): Bump actions/setup-python from 6.3.0 to 7.0.0",
+  "url": "https://github.com/agentclientprotocol/registry/pull/447"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjc4ODM1NjMz",
+   "is_bot": false,
+   "login": "iamanaws",
+   "name": "Angel J"
+  },
+  "createdAt": "2026-07-17T14:39:37Z",
+  "files": [
+   {
+    "path": "cursor/agent.json",
+    "additions": 7,
+    "deletions": 7
+   }
+  ],
+  "mergedAt": "2026-07-20T10:23:45Z",
+  "number": 444,
+  "title": "cursor: 2026.07.09 -> 2026.07.16",
+  "url": "https://github.com/agentclientprotocol/registry/pull/444"
+ },
+ {
+  "author": {
+   "is_bot": true,
+   "login": "app/dependabot"
+  },
+  "createdAt": "2026-07-13T05:34:42Z",
+  "files": [
+   {
+    "path": ".github/workflows/build-registry.yml",
+    "additions": 3,
+    "deletions": 3
+   },
+   {
+    "path": ".github/workflows/daily-protocol-matrix.yml",
+    "additions": 1,
+    "deletions": 1
+   },
+   {
+    "path": ".github/workflows/update-versions.yml",
+    "additions": 3,
+    "deletions": 3
+   }
+  ],
+  "mergedAt": "2026-07-13T06:27:08Z",
+  "number": 437,
+  "title": "Build(deps): Bump astral-sh/setup-uv from 8.3.0 to 8.3.2",
+  "url": "https://github.com/agentclientprotocol/registry/pull/437"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjc4ODM1NjMz",
+   "is_bot": false,
+   "login": "iamanaws",
+   "name": "Angel J"
+  },
+  "createdAt": "2026-07-10T15:29:32Z",
+  "files": [
+   {
+    "path": "cursor/agent.json",
+    "additions": 7,
+    "deletions": 7
+   }
+  ],
+  "mergedAt": "2026-07-10T15:38:28Z",
+  "number": 434,
+  "title": "cursor: 2026.07.08 -> 2026.07.09",
+  "url": "https://github.com/agentclientprotocol/registry/pull/434"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjM2NjI0MzU5",
+   "is_bot": false,
+   "login": "fscarponi",
+   "name": "Fabrizio Scarponi"
+  },
+  "createdAt": "2026-07-09T19:05:11Z",
+  "files": [
+   {
+    "path": "junie/agent.json",
+    "additions": 6,
+    "deletions": 6
+   }
+  ],
+  "mergedAt": "2026-07-09T20:28:52Z",
+  "number": 433,
+  "title": "Update junie/agent.json to version 2144.9.0 with updated distribution links",
+  "url": "https://github.com/agentclientprotocol/registry/pull/433"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjc4ODM1NjMz",
+   "is_bot": false,
+   "login": "iamanaws",
+   "name": "Angel J"
+  },
+  "createdAt": "2026-07-09T15:54:28Z",
+  "files": [
+   {
+    "path": "cursor/agent.json",
+    "additions": 7,
+    "deletions": 7
+   }
+  ],
+  "mergedAt": "2026-07-09T16:05:55Z",
+  "number": 432,
+  "title": "cursor: 2026.07.01 -> 2026.07.08",
+  "url": "https://github.com/agentclientprotocol/registry/pull/432"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjI2MDM4ODEw",
+   "is_bot": false,
+   "login": "ishulgin",
+   "name": "Ilia Shulgin"
+  },
+  "createdAt": "2026-07-06T09:06:29Z",
+  "files": [
+   {
+    "path": ".github/workflows/tests/test_update_versions.py",
+    "additions": 93,
+    "deletions": 1
+   },
+   {
+    "path": ".github/workflows/tests/test_verify_agents.py",
+    "additions": 25,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/update_versions.py",
+    "additions": 65,
+    "deletions": 17
+   },
+   {
+    "path": ".github/workflows/verify_agents.py",
+    "additions": 38,
+    "deletions": 0
+   },
+   {
+    "path": "AGENTS.md",
+    "additions": 1,
+    "deletions": 0
+   },
+   {
+    "path": "CONTRIBUTING.md",
+    "additions": 2,
+    "deletions": 0
+   },
+   {
+    "path": "FORMAT.md",
+    "additions": 3,
+    "deletions": 0
+   },
+   {
+    "path": "agent.schema.json",
+    "additions": 5,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-07-14T09:17:19Z",
+  "number": 426,
+  "title": "Add SHA-256 checksum verification for binary distributions",
+  "url": "https://github.com/agentclientprotocol/registry/pull/426"
+ },
+ {
+  "author": {
+   "is_bot": true,
+   "login": "app/dependabot"
+  },
+  "createdAt": "2026-07-06T05:34:30Z",
+  "files": [
+   {
+    "path": ".github/workflows/build-registry.yml",
+    "additions": 3,
+    "deletions": 3
+   },
+   {
+    "path": ".github/workflows/daily-protocol-matrix.yml",
+    "additions": 1,
+    "deletions": 1
+   },
+   {
+    "path": ".github/workflows/update-versions.yml",
+    "additions": 3,
+    "deletions": 3
+   }
+  ],
+  "mergedAt": "2026-07-06T08:22:59Z",
+  "number": 425,
+  "title": "Build(deps): Bump astral-sh/setup-uv from 8.2.0 to 8.3.0",
+  "url": "https://github.com/agentclientprotocol/registry/pull/425"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjc4ODM1NjMz",
+   "is_bot": false,
+   "login": "iamanaws",
+   "name": "Angel J"
+  },
+  "createdAt": "2026-07-02T15:12:02Z",
+  "files": [
+   {
+    "path": "cursor/agent.json",
+    "additions": 7,
+    "deletions": 7
+   }
+  ],
+  "mergedAt": "2026-07-02T18:08:46Z",
+  "number": 422,
+  "title": "cursor: 2026.06.29 -> 2026.07.01",
+  "url": "https://github.com/agentclientprotocol/registry/pull/422"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjc4ODM1NjMz",
+   "is_bot": false,
+   "login": "iamanaws",
+   "name": "Angel J"
+  },
+  "createdAt": "2026-07-01T15:38:47Z",
+  "files": [
+   {
+    "path": "cursor/agent.json",
+    "additions": 7,
+    "deletions": 7
+   }
+  ],
+  "mergedAt": "2026-07-02T08:57:20Z",
+  "number": 419,
+  "title": "cursor: 2026.06.26 -> 2026.06.29",
+  "url": "https://github.com/agentclientprotocol/registry/pull/419"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjM2NjI0MzU5",
+   "is_bot": false,
+   "login": "fscarponi",
+   "name": "Fabrizio Scarponi"
+  },
+  "createdAt": "2026-06-30T18:47:21Z",
+  "files": [
+   {
+    "path": "junie/agent.json",
+    "additions": 6,
+    "deletions": 6
+   }
+  ],
+  "mergedAt": "2026-06-30T18:56:29Z",
+  "number": 416,
+  "title": "Update junie/agent.json to version 2144.7.0 with updated distribution links",
+  "url": "https://github.com/agentclientprotocol/registry/pull/416"
+ },
+ {
+  "author": {
+   "is_bot": true,
+   "login": "app/dependabot"
+  },
+  "createdAt": "2026-06-29T05:34:28Z",
+  "files": [
+   {
+    "path": ".github/workflows/update-versions.yml",
+    "additions": 3,
+    "deletions": 3
+   }
+  ],
+  "mergedAt": "2026-06-29T08:37:11Z",
+  "number": 413,
+  "title": "Build(deps): Bump actions/setup-python from 6.2.0 to 6.3.0",
+  "url": "https://github.com/agentclientprotocol/registry/pull/413"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjc4ODM1NjMz",
+   "is_bot": false,
+   "login": "iamanaws",
+   "name": "Angel J"
+  },
+  "createdAt": "2026-06-27T14:26:28Z",
+  "files": [
+   {
+    "path": "cursor/agent.json",
+    "additions": 7,
+    "deletions": 7
+   }
+  ],
+  "mergedAt": "2026-06-29T09:02:24Z",
+  "number": 410,
+  "title": "cursor: 2026.06.24 -> 2026.06.26",
+  "url": "https://github.com/agentclientprotocol/registry/pull/410"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjc4ODM1NjMz",
+   "is_bot": false,
+   "login": "iamanaws",
+   "name": "Angel J"
+  },
+  "createdAt": "2026-06-24T15:31:52Z",
+  "files": [
+   {
+    "path": "cursor/agent.json",
+    "additions": 7,
+    "deletions": 7
+   }
+  ],
+  "mergedAt": "2026-06-24T16:04:49Z",
+  "number": 404,
+  "title": "cursor: 2026.06.19 -> 2026.06.24",
+  "url": "https://github.com/agentclientprotocol/registry/pull/404"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjExOTQ0NTE0",
+   "is_bot": false,
+   "login": "sirgl",
+   "name": "Roman Ivanov"
+  },
+  "createdAt": "2026-06-23T15:28:48Z",
+  "files": [
+   {
+    "path": "junie/agent.json",
+    "additions": 6,
+    "deletions": 6
+   }
+  ],
+  "mergedAt": "2026-06-25T16:19:54Z",
+  "number": 402,
+  "title": "Update junie/agent.json to version 2045.46.0 with updated distribution links",
+  "url": "https://github.com/agentclientprotocol/registry/pull/402"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjIxMTEwNzQ=",
+   "is_bot": false,
+   "login": "benbrandt",
+   "name": "Ben Brandt"
+  },
+  "createdAt": "2026-06-23T09:03:45Z",
+  "files": [
+   {
+    "path": ".github/workflows/build_registry.py",
+    "additions": 0,
+    "deletions": 11
+   },
+   {
+    "path": "codex-acp/agent.json",
+    "additions": 5,
+    "deletions": 34
+   }
+  ],
+  "mergedAt": "2026-06-23T09:06:14Z",
+  "number": 401,
+  "title": "Point Codex to new ACP npm package",
+  "url": "https://github.com/agentclientprotocol/registry/pull/401"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjEzNzkwMTMw",
+   "is_bot": false,
+   "login": "kennethsinder",
+   "name": "Kenneth Sinder"
+  },
+  "createdAt": "2026-06-22T10:21:54Z",
+  "files": [
+   {
+    "path": "harn/agent.json",
+    "additions": 56,
+    "deletions": 0
+   },
+   {
+    "path": "harn/icon.svg",
+    "additions": 3,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-07-06T12:05:52Z",
+  "number": 397,
+  "title": "Add Harn",
+  "url": "https://github.com/agentclientprotocol/registry/pull/397"
+ },
+ {
+  "author": {
+   "is_bot": true,
+   "login": "app/dependabot"
+  },
+  "createdAt": "2026-06-22T05:34:38Z",
+  "files": [
+   {
+    "path": ".github/workflows/build-registry.yml",
+    "additions": 5,
+    "deletions": 5
+   },
+   {
+    "path": ".github/workflows/daily-protocol-matrix.yml",
+    "additions": 2,
+    "deletions": 2
+   },
+   {
+    "path": ".github/workflows/update-versions.yml",
+    "additions": 4,
+    "deletions": 4
+   }
+  ],
+  "mergedAt": "2026-06-22T10:07:42Z",
+  "number": 395,
+  "title": "Bump actions/checkout from 6.0.3 to 7.0.0",
+  "url": "https://github.com/agentclientprotocol/registry/pull/395"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjc4ODM1NjMz",
+   "is_bot": false,
+   "login": "iamanaws",
+   "name": "Angel J"
+  },
+  "createdAt": "2026-06-19T15:58:07Z",
+  "files": [
+   {
+    "path": "cursor/agent.json",
+    "additions": 7,
+    "deletions": 7
+   }
+  ],
+  "mergedAt": "2026-06-22T10:09:16Z",
+  "number": 394,
+  "title": "cursor: 2026.06.15 -> 2026.06.19",
+  "url": "https://github.com/agentclientprotocol/registry/pull/394"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjExOTQ0NTE0",
+   "is_bot": false,
+   "login": "sirgl",
+   "name": "Roman Ivanov"
+  },
+  "createdAt": "2026-06-18T14:30:44Z",
+  "files": [
+   {
+    "path": "junie/agent.json",
+    "additions": 6,
+    "deletions": 6
+   }
+  ],
+  "mergedAt": "2026-06-18T14:42:16Z",
+  "number": 392,
+  "title": "Update junie/agent.json to version 1966.57.0 with updated distribution links",
+  "url": "https://github.com/agentclientprotocol/registry/pull/392"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjY2MTUzMw==",
+   "is_bot": false,
+   "login": "anna239",
+   "name": "Anna Zhdan"
+  },
+  "createdAt": "2026-06-18T09:14:20Z",
+  "files": [
+   {
+    "path": "quarantine.json",
+    "additions": 1,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-06-18T09:16:23Z",
+  "number": 390,
+  "title": "Quarantine codebuddy-code: npx executable missing",
+  "url": "https://github.com/agentclientprotocol/registry/pull/390"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjExOTQ0NTE0",
+   "is_bot": false,
+   "login": "sirgl",
+   "name": "Roman Ivanov"
+  },
+  "createdAt": "2026-06-17T10:08:46Z",
+  "files": [
+   {
+    "path": "junie/agent.json",
+    "additions": 6,
+    "deletions": 6
+   }
+  ],
+  "mergedAt": "2026-06-17T10:13:09Z",
+  "number": 386,
+  "title": "Update junie/agent.json to version 1966.53.0 with updated distribution links",
+  "url": "https://github.com/agentclientprotocol/registry/pull/386"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjE2Mjc4MDE=",
+   "is_bot": false,
+   "login": "morgante",
+   "name": "Morgante Pell"
+  },
+  "createdAt": "2026-06-17T05:13:20Z",
+  "files": [
+   {
+    "path": "devin/agent.json",
+    "additions": 1,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-06-17T05:30:58Z",
+  "number": 383,
+  "title": "Add repository field to devin agent",
+  "url": "https://github.com/agentclientprotocol/registry/pull/383"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjIyMTkwMjQ1",
+   "is_bot": false,
+   "login": "jiec-msft",
+   "name": "Mason Chen"
+  },
+  "createdAt": "2026-06-17T02:51:51Z",
+  "files": [
+   {
+    "path": "github-copilot/agent.json",
+    "additions": 2,
+    "deletions": 2
+   }
+  ],
+  "mergedAt": "2026-06-17T04:33:21Z",
+  "number": 382,
+  "title": "Update github-copilot version to 1.508.0",
+  "url": "https://github.com/agentclientprotocol/registry/pull/382"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjE2Mjc4MDE=",
+   "is_bot": false,
+   "login": "morgante",
+   "name": "Morgante Pell"
+  },
+  "createdAt": "2026-06-17T02:29:33Z",
+  "files": [
+   {
+    "path": "devin/agent.json",
+    "additions": 7,
+    "deletions": 7
+   }
+  ],
+  "mergedAt": "2026-06-17T03:44:22Z",
+  "number": 381,
+  "title": "Update devin to 2026.7.16",
+  "url": "https://github.com/agentclientprotocol/registry/pull/381"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjc4ODM1NjMz",
+   "is_bot": false,
+   "login": "iamanaws",
+   "name": "Angel J"
+  },
+  "createdAt": "2026-06-16T18:02:03Z",
+  "files": [
+   {
+    "path": "cursor/agent.json",
+    "additions": 6,
+    "deletions": 6
+   }
+  ],
+  "mergedAt": "2026-06-16T19:29:31Z",
+  "number": 380,
+  "title": "cursor: 2026.06.15-03-48-54-da23e37 -> 2026.06.15-18-00-12-6f5a2cf",
+  "url": "https://github.com/agentclientprotocol/registry/pull/380"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjI0MzYwMTI4",
+   "is_bot": false,
+   "login": "Ololoshechkin",
+   "name": "Briliantov Vadim"
+  },
+  "createdAt": "2026-06-16T15:00:21Z",
+  "files": [
+   {
+    "path": "devin/agent.json",
+    "additions": 2,
+    "deletions": 2
+   }
+  ],
+  "mergedAt": "2026-06-16T15:01:58Z",
+  "number": 379,
+  "title": "Fix command path syntax for Windows executables",
+  "url": "https://github.com/agentclientprotocol/registry/pull/379"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjEwNTAyMTM=",
+   "is_bot": false,
+   "login": "formulahendry",
+   "name": "Jun Han"
+  },
+  "createdAt": "2026-06-16T09:05:29Z",
+  "files": [
+   {
+    "path": "github-copilot/agent.json",
+    "additions": 2,
+    "deletions": 2
+   }
+  ],
+  "mergedAt": "2026-06-16T09:52:22Z",
+  "number": 377,
+  "title": "Update github-copilot version to 1.507.0",
+  "url": "https://github.com/agentclientprotocol/registry/pull/377"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjc4ODM1NjMz",
+   "is_bot": false,
+   "login": "iamanaws",
+   "name": "Angel J"
+  },
+  "createdAt": "2026-06-15T17:58:36Z",
+  "files": [
+   {
+    "path": "cursor/agent.json",
+    "additions": 7,
+    "deletions": 7
+   }
+  ],
+  "mergedAt": "2026-06-15T18:06:03Z",
+  "number": 374,
+  "title": "cursor: 2026.06.12 -> 2026.06.15",
+  "url": "https://github.com/agentclientprotocol/registry/pull/374"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjc4ODM1NjMz",
+   "is_bot": false,
+   "login": "iamanaws",
+   "name": "Angel J"
+  },
+  "createdAt": "2026-06-13T14:57:31Z",
+  "files": [
+   {
+    "path": "cursor/agent.json",
+    "additions": 6,
+    "deletions": 6
+   }
+  ],
+  "mergedAt": "2026-06-15T10:05:59Z",
+  "number": 372,
+  "title": "cursor: 2026.06.12-01-15-52-7244546 -> 2026.06.12-19-59-36-f6aba9a",
+  "url": "https://github.com/agentclientprotocol/registry/pull/372"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjc4ODM1NjMz",
+   "is_bot": false,
+   "login": "iamanaws",
+   "name": "Angel J"
+  },
+  "createdAt": "2026-06-12T02:28:46Z",
+  "files": [
+   {
+    "path": "cursor/agent.json",
+    "additions": 7,
+    "deletions": 7
+   }
+  ],
+  "mergedAt": "2026-06-12T04:35:27Z",
+  "number": 369,
+  "title": "cursor: 2026.06.04 -> 2026.06.12",
+  "url": "https://github.com/agentclientprotocol/registry/pull/369"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjExOTQ0NTE0",
+   "is_bot": false,
+   "login": "sirgl",
+   "name": "Roman Ivanov"
+  },
+  "createdAt": "2026-06-11T18:02:42Z",
+  "files": [
+   {
+    "path": "junie/agent.json",
+    "additions": 6,
+    "deletions": 6
+   }
+  ],
+  "mergedAt": "2026-06-11T18:42:54Z",
+  "number": 368,
+  "title": "Update junie/agent.json to version 1892.26.0 with updated distribution links",
+  "url": "https://github.com/agentclientprotocol/registry/pull/368"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjU5NjU2OTM1",
+   "is_bot": false,
+   "login": "shindgew",
+   "name": "$H!NDGEKYUME"
+  },
+  "createdAt": "2026-06-10T03:35:46Z",
+  "files": [
+   {
+    "path": "grok-build/agent.json",
+    "additions": 5,
+    "deletions": 33
+   }
+  ],
+  "mergedAt": "2026-06-15T15:22:23Z",
+  "number": 367,
+  "title": "Switch grok-build to npx distribution",
+  "url": "https://github.com/agentclientprotocol/registry/pull/367"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjE2Mjc4MDE=",
+   "is_bot": false,
+   "login": "morgante",
+   "name": "Morgante Pell"
+  },
+  "createdAt": "2026-06-09T22:53:40Z",
+  "files": [
+   {
+    "path": "devin/agent.json",
+    "additions": 43,
+    "deletions": 0
+   },
+   {
+    "path": "devin/icon.svg",
+    "additions": 3,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-06-15T08:43:48Z",
+  "number": 364,
+  "title": "Add Devin CLI agent",
+  "url": "https://github.com/agentclientprotocol/registry/pull/364"
+ },
+ {
+  "author": {
+   "id": "U_kgDOBbT3yw",
+   "is_bot": false,
+   "login": "AlexandrSuhinin",
+   "name": "Aleksandr Suhinin"
+  },
+  "createdAt": "2026-06-09T10:50:31Z",
+  "files": [
+   {
+    "path": ".github/workflows/build_registry.py",
+    "additions": 2,
+    "deletions": 2
+   }
+  ],
+  "mergedAt": "2026-06-09T11:30:26Z",
+  "number": 362,
+  "title": "Update JB codex version",
+  "url": "https://github.com/agentclientprotocol/registry/pull/362"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQyNjg5MA==",
+   "is_bot": false,
+   "login": "ignatov",
+   "name": "Sergey Ignatov"
+  },
+  "createdAt": "2026-06-08T10:09:34Z",
+  "files": [
+   {
+    "path": "quarantine.json",
+    "additions": 1,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-06-08T10:17:38Z",
+  "number": 359,
+  "title": "[codex] Quarantine crow-cli 0.1.25 auto-update",
+  "url": "https://github.com/agentclientprotocol/registry/pull/359"
+ },
+ {
+  "author": {
+   "is_bot": true,
+   "login": "app/dependabot"
+  },
+  "createdAt": "2026-06-08T05:34:20Z",
+  "files": [
+   {
+    "path": ".github/workflows/build-registry.yml",
+    "additions": 3,
+    "deletions": 3
+   },
+   {
+    "path": ".github/workflows/daily-protocol-matrix.yml",
+    "additions": 1,
+    "deletions": 1
+   },
+   {
+    "path": ".github/workflows/update-versions.yml",
+    "additions": 3,
+    "deletions": 3
+   }
+  ],
+  "mergedAt": "2026-06-08T09:41:47Z",
+  "number": 358,
+  "title": "Bump astral-sh/setup-uv from 8.1.0 to 8.2.0",
+  "url": "https://github.com/agentclientprotocol/registry/pull/358"
+ },
+ {
+  "author": {
+   "is_bot": true,
+   "login": "app/dependabot"
+  },
+  "createdAt": "2026-06-08T05:34:14Z",
+  "files": [
+   {
+    "path": ".github/workflows/build-registry.yml",
+    "additions": 5,
+    "deletions": 5
+   },
+   {
+    "path": ".github/workflows/daily-protocol-matrix.yml",
+    "additions": 2,
+    "deletions": 2
+   },
+   {
+    "path": ".github/workflows/update-versions.yml",
+    "additions": 4,
+    "deletions": 4
+   }
+  ],
+  "mergedAt": "2026-06-08T09:41:59Z",
+  "number": 357,
+  "title": "Bump actions/checkout from 6.0.2 to 6.0.3",
+  "url": "https://github.com/agentclientprotocol/registry/pull/357"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjc4ODM1NjMz",
+   "is_bot": false,
+   "login": "iamanaws",
+   "name": "Angel J"
+  },
+  "createdAt": "2026-06-02T17:18:52Z",
+  "files": [
+   {
+    "path": "cursor/agent.json",
+    "additions": 7,
+    "deletions": 7
+   }
+  ],
+  "mergedAt": "2026-06-09T19:07:43Z",
+  "number": 346,
+  "title": "cursor: 2026.05.28 -> 2026.06.04",
+  "url": "https://github.com/agentclientprotocol/registry/pull/346"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjExOTQ0NTE0",
+   "is_bot": false,
+   "login": "sirgl",
+   "name": "Roman Ivanov"
+  },
+  "createdAt": "2026-06-02T11:40:06Z",
+  "files": [
+   {
+    "path": "junie/agent.json",
+    "additions": 6,
+    "deletions": 6
+   }
+  ],
+  "mergedAt": "2026-06-03T20:54:08Z",
+  "number": 345,
+  "title": "Update junie/agent.json to version 1831.35.0 with updated distribution links",
+  "url": "https://github.com/agentclientprotocol/registry/pull/345"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjU5NjU2OTM1",
+   "is_bot": false,
+   "login": "shindgew",
+   "name": "$H!NDGEKYUME"
+  },
+  "createdAt": "2026-06-01T02:09:29Z",
+  "files": [
+   {
+    "path": "grok-build/agent.json",
+    "additions": 14,
+    "deletions": 14
+   },
+   {
+    "path": "grok-build/icon.svg",
+    "additions": 2,
+    "deletions": 2
+   }
+  ],
+  "mergedAt": "2026-06-04T17:10:22Z",
+  "number": 342,
+  "title": "Update grok-build",
+  "url": "https://github.com/agentclientprotocol/registry/pull/342"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjExOTQ0NTE0",
+   "is_bot": false,
+   "login": "sirgl",
+   "name": "Roman Ivanov"
+  },
+  "createdAt": "2026-05-28T14:35:56Z",
+  "files": [
+   {
+    "path": "junie/agent.json",
+    "additions": 6,
+    "deletions": 6
+   }
+  ],
+  "mergedAt": "2026-06-01T12:39:25Z",
+  "number": 337,
+  "title": "Update junie/agent.json to version 1755.50.0 with updated distribution links",
+  "url": "https://github.com/agentclientprotocol/registry/pull/337"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjc5NDU5MQ==",
+   "is_bot": false,
+   "login": "agentcooper",
+   "name": "Artem Tyurin"
+  },
+  "createdAt": "2026-05-27T15:53:34Z",
+  "files": [
+   {
+    "path": "poolside/agent.json",
+    "additions": 1,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-05-29T09:22:39Z",
+  "number": 332,
+  "title": "Bring back repo URL for pool",
+  "url": "https://github.com/agentclientprotocol/registry/pull/332"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjc4ODM1NjMz",
+   "is_bot": false,
+   "login": "iamanaws",
+   "name": "Angel J"
+  },
+  "createdAt": "2026-05-25T15:48:06Z",
+  "files": [
+   {
+    "path": "cursor/agent.json",
+    "additions": 7,
+    "deletions": 7
+   }
+  ],
+  "mergedAt": "2026-06-01T17:01:43Z",
+  "number": 329,
+  "title": "cursor: 2026.05.20 -> 2026.05.28",
+  "url": "https://github.com/agentclientprotocol/registry/pull/329"
+ },
+ {
+  "author": {
+   "is_bot": true,
+   "login": "app/dependabot"
+  },
+  "createdAt": "2026-05-25T07:27:36Z",
+  "files": [
+   {
+    "path": ".github/workflows/update-versions.yml",
+    "additions": 2,
+    "deletions": 2
+   }
+  ],
+  "mergedAt": "2026-05-29T09:34:24Z",
+  "number": 328,
+  "title": "Bump actions/github-script from 373c709c69115d41ff229c7e5df9f8788daa9553 to 3a2844b7e9c422d3c10d287c895573f7108da1b3",
+  "url": "https://github.com/agentclientprotocol/registry/pull/328"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjc4ODM1NjMz",
+   "is_bot": false,
+   "login": "iamanaws",
+   "name": "Angel J"
+  },
+  "createdAt": "2026-05-21T14:38:28Z",
+  "files": [
+   {
+    "path": "cursor/agent.json",
+    "additions": 7,
+    "deletions": 7
+   }
+  ],
+  "mergedAt": "2026-05-21T15:33:47Z",
+  "number": 320,
+  "title": "cursor: 2026.05.09 -> 2026.05.20",
+  "url": "https://github.com/agentclientprotocol/registry/pull/320"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQyMDM3MjE=",
+   "is_bot": false,
+   "login": "AlexPl292",
+   "name": "Alex Pl\u00e3te"
+  },
+  "createdAt": "2026-05-21T13:52:58Z",
+  "files": [
+   {
+    "path": ".github/workflows/build-registry.yml",
+    "additions": 1,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-05-22T14:50:17Z",
+  "number": 319,
+  "title": "Include registry-for-jetbrains.json in GitHub release",
+  "url": "https://github.com/agentclientprotocol/registry/pull/319"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjg4MzE3OTI=",
+   "is_bot": false,
+   "login": "wayfarer-rus",
+   "name": "Andrey Efimov"
+  },
+  "createdAt": "2026-05-19T15:08:03Z",
+  "files": [
+   {
+    "path": "junie/agent.json",
+    "additions": 6,
+    "deletions": 6
+   }
+  ],
+  "mergedAt": "2026-05-19T15:16:10Z",
+  "number": 316,
+  "title": "Update junie/agent.json to version 1668.43.0 with updated distribution links",
+  "url": "https://github.com/agentclientprotocol/registry/pull/316"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjIxMTEwNzQ=",
+   "is_bot": false,
+   "login": "benbrandt",
+   "name": "Ben Brandt"
+  },
+  "createdAt": "2026-05-19T15:06:42Z",
+  "files": [
+   {
+    "path": "mistral-vibe/agent.json",
+    "additions": 6,
+    "deletions": 10
+   },
+   {
+    "path": "quarantine.json",
+    "additions": 0,
+    "deletions": 1
+   }
+  ],
+  "mergedAt": "2026-05-19T15:07:44Z",
+  "number": 315,
+  "title": "Fix mistral-vibe",
+  "url": "https://github.com/agentclientprotocol/registry/pull/315"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjIxMTEwNzQ=",
+   "is_bot": false,
+   "login": "benbrandt",
+   "name": "Ben Brandt"
+  },
+  "createdAt": "2026-05-19T10:06:28Z",
+  "files": [
+   {
+    "path": ".github/workflows/build-registry.yml",
+    "additions": 26,
+    "deletions": 14
+   },
+   {
+    "path": ".github/workflows/build_registry.py",
+    "additions": 80,
+    "deletions": 3
+   },
+   {
+    "path": ".github/workflows/client.py",
+    "additions": 44,
+    "deletions": 12
+   },
+   {
+    "path": ".github/workflows/daily-protocol-matrix.yml",
+    "additions": 226,
+    "deletions": 38
+   },
+   {
+    "path": ".github/workflows/protocol_matrix.py",
+    "additions": 11,
+    "deletions": 15
+   },
+   {
+    "path": ".github/workflows/registry_utils.py",
+    "additions": 188,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/tests/test_build_registry.py",
+    "additions": 67,
+    "deletions": 1
+   },
+   {
+    "path": ".github/workflows/tests/test_registry_utils.py",
+    "additions": 117,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/tests/test_verify_agents.py",
+    "additions": 171,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/update-versions.yml",
+    "additions": 317,
+    "deletions": 64
+   },
+   {
+    "path": ".github/workflows/verify_agents.py",
+    "additions": 207,
+    "deletions": 33
+   }
+  ],
+  "mergedAt": "2026-05-19T11:32:36Z",
+  "number": 313,
+  "title": "CI Workflow updates",
+  "url": "https://github.com/agentclientprotocol/registry/pull/313"
+ },
+ {
+  "author": {
+   "is_bot": true,
+   "login": "app/dependabot"
+  },
+  "createdAt": "2026-05-18T07:45:13Z",
+  "files": [
+   {
+    "path": ".github/workflows/build-registry.yml",
+    "additions": 1,
+    "deletions": 1
+   },
+   {
+    "path": ".github/workflows/daily-protocol-matrix.yml",
+    "additions": 1,
+    "deletions": 1
+   },
+   {
+    "path": ".github/workflows/update-versions.yml",
+    "additions": 1,
+    "deletions": 1
+   }
+  ],
+  "mergedAt": "2026-05-18T10:18:21Z",
+  "number": 310,
+  "title": "Bump actions/create-github-app-token from 3.1.1 to 3.2.0",
+  "url": "https://github.com/agentclientprotocol/registry/pull/310"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQyNjg5MA==",
+   "is_bot": false,
+   "login": "ignatov",
+   "name": "Sergey Ignatov"
+  },
+  "createdAt": "2026-05-15T12:24:54Z",
+  "files": [
+   {
+    "path": "grok-build/agent.json",
+    "additions": 43,
+    "deletions": 0
+   },
+   {
+    "path": "grok-build/icon.svg",
+    "additions": 3,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-05-29T09:45:45Z",
+  "number": 307,
+  "title": "Add Grok Build agent",
+  "url": "https://github.com/agentclientprotocol/registry/pull/307"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQyNjg5MA==",
+   "is_bot": false,
+   "login": "ignatov",
+   "name": "Sergey Ignatov"
+  },
+  "createdAt": "2026-05-15T12:24:16Z",
+  "files": [
+   {
+    "path": "quarantine.json",
+    "additions": 1,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-05-15T12:27:13Z",
+  "number": 306,
+  "title": "Quarantine qoder auto-update",
+  "url": "https://github.com/agentclientprotocol/registry/pull/306"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjE4NTU2ODgy",
+   "is_bot": false,
+   "login": "watermarkhu",
+   "name": "Mark Shui Hu"
+  },
+  "createdAt": "2026-05-14T08:19:50Z",
+  "files": [
+   {
+    "path": "kimi/agent.json",
+    "additions": 7,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-06-01T16:22:46Z",
+  "number": 303,
+  "title": "Add Windows ARM64 configuration for kimi",
+  "url": "https://github.com/agentclientprotocol/registry/pull/303"
+ },
+ {
+  "author": {
+   "id": "U_kgDODytHJw",
+   "is_bot": false,
+   "login": "mdziedzic-jetbrains",
+   "name": ""
+  },
+  "createdAt": "2026-05-12T07:25:57Z",
+  "files": [
+   {
+    "path": "junie/agent.json",
+    "additions": 6,
+    "deletions": 6
+   }
+  ],
+  "mergedAt": "2026-05-12T09:20:22Z",
+  "number": 299,
+  "title": "Update junie/agent.json to version 1588.20",
+  "url": "https://github.com/agentclientprotocol/registry/pull/299"
+ },
+ {
+  "author": {
+   "id": "U_kgDOBbT3yw",
+   "is_bot": false,
+   "login": "AlexandrSuhinin",
+   "name": "Aleksandr Suhinin"
+  },
+  "createdAt": "2026-05-11T14:21:15Z",
+  "files": [
+   {
+    "path": ".github/workflows/build_registry.py",
+    "additions": 1,
+    "deletions": 1
+   }
+  ],
+  "mergedAt": "2026-05-11T15:20:31Z",
+  "number": 298,
+  "title": "Remove codex-acp from jetbrains bundled list",
+  "url": "https://github.com/agentclientprotocol/registry/pull/298"
+ },
+ {
+  "author": {
+   "id": "U_kgDOBbT3yw",
+   "is_bot": false,
+   "login": "AlexandrSuhinin",
+   "name": "Aleksandr Suhinin"
+  },
+  "createdAt": "2026-05-11T09:46:08Z",
+  "files": [
+   {
+    "path": ".github/workflows/build_registry.py",
+    "additions": 2,
+    "deletions": 2
+   }
+  ],
+  "mergedAt": "2026-05-11T10:27:09Z",
+  "number": 297,
+  "title": "Update codex version to 0.0.44",
+  "url": "https://github.com/agentclientprotocol/registry/pull/297"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjc4ODM1NjMz",
+   "is_bot": false,
+   "login": "iamanaws",
+   "name": "Angel J"
+  },
+  "createdAt": "2026-05-10T22:53:45Z",
+  "files": [
+   {
+    "path": "cursor/agent.json",
+    "additions": 7,
+    "deletions": 7
+   }
+  ],
+  "mergedAt": "2026-05-11T08:52:31Z",
+  "number": 295,
+  "title": "cursor: 2026.03.30 -> 2026.05.09",
+  "url": "https://github.com/agentclientprotocol/registry/pull/295"
+ },
+ {
+  "author": {
+   "id": "U_kgDOBbT3yw",
+   "is_bot": false,
+   "login": "AlexandrSuhinin",
+   "name": "Aleksandr Suhinin"
+  },
+  "createdAt": "2026-05-08T08:52:51Z",
+  "files": [
+   {
+    "path": ".github/workflows/build_registry.py",
+    "additions": 1,
+    "deletions": 1
+   }
+  ],
+  "mergedAt": "2026-05-08T08:54:02Z",
+  "number": 289,
+  "title": "Fix codex package in JB registry",
+  "url": "https://github.com/agentclientprotocol/registry/pull/289"
+ },
+ {
+  "author": {
+   "id": "U_kgDOBbT3yw",
+   "is_bot": false,
+   "login": "AlexandrSuhinin",
+   "name": "Aleksandr Suhinin"
+  },
+  "createdAt": "2026-05-07T14:11:00Z",
+  "files": [
+   {
+    "path": ".github/workflows/build_registry.py",
+    "additions": 12,
+    "deletions": 1
+   }
+  ],
+  "mergedAt": "2026-05-07T14:39:36Z",
+  "number": 288,
+  "title": "Add codex-acp to JetBrains registry",
+  "url": "https://github.com/agentclientprotocol/registry/pull/288"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjg4MzE3OTI=",
+   "is_bot": false,
+   "login": "wayfarer-rus",
+   "name": "Andrey Efimov"
+  },
+  "createdAt": "2026-05-07T09:52:05Z",
+  "files": [
+   {
+    "path": "junie/agent.json",
+    "additions": 6,
+    "deletions": 6
+   }
+  ],
+  "mergedAt": "2026-05-07T09:53:52Z",
+  "number": 287,
+  "title": "Update junie/agent.json to version 1543.24",
+  "url": "https://github.com/agentclientprotocol/registry/pull/287"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjIxMTEwNzQ=",
+   "is_bot": false,
+   "login": "benbrandt",
+   "name": "Ben Brandt"
+  },
+  "createdAt": "2026-05-06T08:15:14Z",
+  "files": [
+   {
+    "path": "quarantine.json",
+    "additions": 1,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-05-06T08:16:02Z",
+  "number": 285,
+  "title": "Quarantine Mistral Vibe",
+  "url": "https://github.com/agentclientprotocol/registry/pull/285"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjk0Nzc0NQ==",
+   "is_bot": false,
+   "login": "kameshsampath",
+   "name": "Kamesh Sampath"
+  },
+  "createdAt": "2026-05-04T09:04:14Z",
+  "files": [
+   {
+    "path": "cortex-code/agent.json",
+    "additions": 6,
+    "deletions": 6
+   }
+  ],
+  "mergedAt": "2026-05-04T09:07:12Z",
+  "number": 282,
+  "title": "(fix): make paths relative",
+  "url": "https://github.com/agentclientprotocol/registry/pull/282"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjk0Nzc0NQ==",
+   "is_bot": false,
+   "login": "kameshsampath",
+   "name": "Kamesh Sampath"
+  },
+  "createdAt": "2026-05-04T04:33:34Z",
+  "files": [
+   {
+    "path": "cortex-code/agent.json",
+    "additions": 21,
+    "deletions": 41
+   }
+  ],
+  "mergedAt": "2026-05-04T05:44:33Z",
+  "number": 281,
+  "title": "fix(cortex-code): bump to v1.0.73 and fix binary cmd path",
+  "url": "https://github.com/agentclientprotocol/registry/pull/281"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjIxMTEwNzQ=",
+   "is_bot": false,
+   "login": "benbrandt",
+   "name": "Ben Brandt"
+  },
+  "createdAt": "2026-05-03T19:51:09Z",
+  "files": [
+   {
+    "path": "agoragentic-acp/agent.json",
+    "additions": 1,
+    "deletions": 3
+   },
+   {
+    "path": "auggie/agent.json",
+    "additions": 4,
+    "deletions": 8
+   },
+   {
+    "path": "cline/agent.json",
+    "additions": 4,
+    "deletions": 8
+   },
+   {
+    "path": "codebuddy-code/agent.json",
+    "additions": 4,
+    "deletions": 8
+   },
+   {
+    "path": "crow-cli/agent.json",
+    "additions": 12,
+    "deletions": 24
+   },
+   {
+    "path": "dimcode/agent.json",
+    "additions": 2,
+    "deletions": 2
+   },
+   {
+    "path": "dirac/agent.json",
+    "additions": 4,
+    "deletions": 8
+   },
+   {
+    "path": "factory-droid/agent.json",
+    "additions": 4,
+    "deletions": 10
+   },
+   {
+    "path": "fast-agent/agent.json",
+    "additions": 4,
+    "deletions": 8
+   },
+   {
+    "path": "gemini/agent.json",
+    "additions": 4,
+    "deletions": 8
+   },
+   {
+    "path": "github-copilot-cli/agent.json",
+    "additions": 4,
+    "deletions": 8
+   },
+   {
+    "path": "glm-acp-agent/agent.json",
+    "additions": 2,
+    "deletions": 2
+   },
+   {
+    "path": "kilo/agent.json",
+    "additions": 14,
+    "deletions": 28
+   },
+   {
+    "path": "kimi/agent.json",
+    "additions": 10,
+    "deletions": 20
+   },
+   {
+    "path": "mistral-vibe/agent.json",
+    "additions": 8,
+    "deletions": 10
+   },
+   {
+    "path": "nova/agent.json",
+    "additions": 4,
+    "deletions": 8
+   },
+   {
+    "path": "opencode/agent.json",
+    "additions": 14,
+    "deletions": 28
+   },
+   {
+    "path": "qoder/agent.json",
+    "additions": 4,
+    "deletions": 8
+   },
+   {
+    "path": "quarantine.json",
+    "additions": 1,
+    "deletions": 0
+   },
+   {
+    "path": "qwen-code/agent.json",
+    "additions": 4,
+    "deletions": 9
+   }
+  ],
+  "mergedAt": "2026-05-03T19:58:39Z",
+  "number": 279,
+  "title": "Update all agent versions",
+  "url": "https://github.com/agentclientprotocol/registry/pull/279"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjIxMTEwNzQ=",
+   "is_bot": false,
+   "login": "benbrandt",
+   "name": "Ben Brandt"
+  },
+  "createdAt": "2026-05-03T19:28:59Z",
+  "files": [
+   {
+    "path": "quarantine.json",
+    "additions": 2,
+    "deletions": 1
+   }
+  ],
+  "mergedAt": "2026-05-03T19:30:06Z",
+  "number": 277,
+  "title": "Quarantine vtcode",
+  "url": "https://github.com/agentclientprotocol/registry/pull/277"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjg4MzE3OTI=",
+   "is_bot": false,
+   "login": "wayfarer-rus",
+   "name": "Andrey Efimov"
+  },
+  "createdAt": "2026-04-30T11:02:37Z",
+  "files": [
+   {
+    "path": "junie/agent.json",
+    "additions": 6,
+    "deletions": 6
+   }
+  ],
+  "mergedAt": "2026-04-30T11:04:00Z",
+  "number": 270,
+  "title": "Update junie/agent.json to version 1468.30.0",
+  "url": "https://github.com/agentclientprotocol/registry/pull/270"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjE3OTcxOTc=",
+   "is_bot": false,
+   "login": "setoelkahfi",
+   "name": "Seto Elkahfi"
+  },
+  "createdAt": "2026-04-30T05:52:50Z",
+  "files": [
+   {
+    "path": "sigit/agent.json",
+    "additions": 41,
+    "deletions": 0
+   },
+   {
+    "path": "sigit/icon.svg",
+    "additions": 98,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-05-04T08:29:56Z",
+  "number": 269,
+  "title": "Re-add siGit Code (v1.0.3, auth fix)",
+  "url": "https://github.com/agentclientprotocol/registry/pull/269"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjE2NTYwNTE=",
+   "is_bot": false,
+   "login": "stefandevo",
+   "name": "Stefan de Vogelaere"
+  },
+  "createdAt": "2026-04-29T19:25:00Z",
+  "files": [
+   {
+    "path": "glm-acp-agent/agent.json",
+    "additions": 15,
+    "deletions": 0
+   },
+   {
+    "path": "glm-acp-agent/icon.svg",
+    "additions": 1,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-04-30T09:50:15Z",
+  "number": 267,
+  "title": "Add glm-acp-agent",
+  "url": "https://github.com/agentclientprotocol/registry/pull/267"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjY2MTUzMw==",
+   "is_bot": false,
+   "login": "anna239",
+   "name": "Anna Zhdan"
+  },
+  "createdAt": "2026-04-29T14:48:09Z",
+  "files": [
+   {
+    "path": "sigit/agent.json",
+    "additions": 0,
+    "deletions": 41
+   },
+   {
+    "path": "sigit/icon.svg",
+    "additions": 0,
+    "deletions": 98
+   }
+  ],
+  "mergedAt": "2026-04-29T14:48:21Z",
+  "number": 265,
+  "title": "Revert \"Add siGit Code\"",
+  "url": "https://github.com/agentclientprotocol/registry/pull/265"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjY2MTUzMw==",
+   "is_bot": false,
+   "login": "anna239",
+   "name": "Anna Zhdan"
+  },
+  "createdAt": "2026-04-29T14:45:19Z",
+  "files": [
+   {
+    "path": "llmrix-devtool/agent.json",
+    "additions": 0,
+    "deletions": 20
+   },
+   {
+    "path": "llmrix-devtool/icon.svg",
+    "additions": 0,
+    "deletions": 13
+   }
+  ],
+  "mergedAt": "2026-04-29T14:45:42Z",
+  "number": 264,
+  "title": "Revert \"Add llmrix-devtool agent\"",
+  "url": "https://github.com/agentclientprotocol/registry/pull/264"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjIxMTEwNzQ=",
+   "is_bot": false,
+   "login": "benbrandt",
+   "name": "Ben Brandt"
+  },
+  "createdAt": "2026-04-29T07:06:28Z",
+  "files": [
+   {
+    "path": "poolside/agent.json",
+    "additions": 0,
+    "deletions": 1
+   }
+  ],
+  "mergedAt": "2026-04-29T08:44:31Z",
+  "number": 263,
+  "title": "Remove poolside repo to fix releases check",
+  "url": "https://github.com/agentclientprotocol/registry/pull/263"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjc5NDU5MQ==",
+   "is_bot": false,
+   "login": "agentcooper",
+   "name": "Artem Tyurin"
+  },
+  "createdAt": "2026-04-28T14:33:18Z",
+  "files": [
+   {
+    "path": "poolside/agent.json",
+    "additions": 44,
+    "deletions": 0
+   },
+   {
+    "path": "poolside/icon.svg",
+    "additions": 3,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-04-28T17:22:01Z",
+  "number": 260,
+  "title": "Add Poolside",
+  "url": "https://github.com/agentclientprotocol/registry/pull/260"
+ },
+ {
+  "author": {
+   "id": "U_kgDOEFKcBQ",
+   "is_bot": false,
+   "login": "dirac-run",
+   "name": "Max Trivedi"
+  },
+  "createdAt": "2026-04-28T14:27:19Z",
+  "files": [
+   {
+    "path": "dirac/agent.json",
+    "additions": 21,
+    "deletions": 0
+   },
+   {
+    "path": "dirac/icon.svg",
+    "additions": 6,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-04-28T17:22:40Z",
+  "number": 259,
+  "title": "Adding Dirac to registry ",
+  "url": "https://github.com/agentclientprotocol/registry/pull/259"
+ },
+ {
+  "author": {
+   "id": "U_kgDOCA4doA",
+   "is_bot": false,
+   "login": "llmrixing",
+   "name": "llmrixing"
+  },
+  "createdAt": "2026-04-28T00:43:43Z",
+  "files": [
+   {
+    "path": "llmrix-devtool/agent.json",
+    "additions": 20,
+    "deletions": 0
+   },
+   {
+    "path": "llmrix-devtool/icon.svg",
+    "additions": 13,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-04-29T14:32:03Z",
+  "number": 258,
+  "title": "Add llmrix-devtool agent",
+  "url": "https://github.com/agentclientprotocol/registry/pull/258"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjI4OTg2OTA2",
+   "is_bot": false,
+   "login": "lukealvoeiro",
+   "name": "Luke Alvoeiro"
+  },
+  "createdAt": "2026-04-27T06:31:03Z",
+  "files": [
+   {
+    "path": "factory-droid/agent.json",
+    "additions": 1,
+    "deletions": 1
+   }
+  ],
+  "mergedAt": "2026-04-27T07:09:36Z",
+  "number": 256,
+  "title": "Update factory-droid to use --output-format acp-daemon",
+  "url": "https://github.com/agentclientprotocol/registry/pull/256"
+ },
+ {
+  "author": {
+   "id": "U_kgDOCGH1og",
+   "is_bot": false,
+   "login": "rhein1",
+   "name": "Rhein1 / Agoragentic"
+  },
+  "createdAt": "2026-04-26T00:37:45Z",
+  "files": [
+   {
+    "path": "agoragentic-acp/agent.json",
+    "additions": 18,
+    "deletions": 0
+   },
+   {
+    "path": "agoragentic-acp/icon.svg",
+    "additions": 5,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-04-28T17:23:53Z",
+  "number": 254,
+  "title": "feat: add agoragentic-acp agent",
+  "url": "https://github.com/agentclientprotocol/registry/pull/254"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjE4NTU2ODgy",
+   "is_bot": false,
+   "login": "watermarkhu",
+   "name": "Mark Shui Hu"
+  },
+  "createdAt": "2026-04-23T18:25:58Z",
+  "files": [
+   {
+    "path": "opencode/agent.json",
+    "additions": 7,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-04-23T20:15:23Z",
+  "number": 253,
+  "title": "Add support for Windows ARM64 for OpenCode",
+  "url": "https://github.com/agentclientprotocol/registry/pull/253"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQyMDM3MjE=",
+   "is_bot": false,
+   "login": "AlexPl292",
+   "name": "Alex Pl\u00e3te"
+  },
+  "createdAt": "2026-04-22T14:29:26Z",
+  "files": [
+   {
+    "path": ".github/workflows/build_registry.py",
+    "additions": 10,
+    "deletions": 5
+   }
+  ],
+  "mergedAt": "2026-04-28T17:34:52Z",
+  "number": 250,
+  "title": "Flag bundled agents in JetBrains registry",
+  "url": "https://github.com/agentclientprotocol/registry/pull/250"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjY2MTUzMw==",
+   "is_bot": false,
+   "login": "anna239",
+   "name": "Anna Zhdan"
+  },
+  "createdAt": "2026-04-21T15:44:01Z",
+  "files": [
+   {
+    "path": "junie/agent.json",
+    "additions": 6,
+    "deletions": 6
+   }
+  ],
+  "mergedAt": "2026-04-21T15:44:59Z",
+  "number": 249,
+  "title": "update junie version",
+  "url": "https://github.com/agentclientprotocol/registry/pull/249"
+ },
+ {
+  "author": {
+   "id": "U_kgDOBbT3yw",
+   "is_bot": false,
+   "login": "AlexandrSuhinin",
+   "name": "Aleksandr Suhinin"
+  },
+  "createdAt": "2026-04-21T14:45:31Z",
+  "files": [
+   {
+    "path": ".github/workflows/build_registry.py",
+    "additions": 1,
+    "deletions": 17
+   }
+  ],
+  "mergedAt": "2026-04-21T14:49:20Z",
+  "number": 248,
+  "title": "Revert \"Add codex-acp to JetBrains registry\"",
+  "url": "https://github.com/agentclientprotocol/registry/pull/248"
+ },
+ {
+  "author": {
+   "id": "U_kgDOBbT3yw",
+   "is_bot": false,
+   "login": "AlexandrSuhinin",
+   "name": "Aleksandr Suhinin"
+  },
+  "createdAt": "2026-04-21T08:59:16Z",
+  "files": [
+   {
+    "path": ".github/workflows/build_registry.py",
+    "additions": 17,
+    "deletions": 1
+   }
+  ],
+  "mergedAt": "2026-04-21T09:04:48Z",
+  "number": 247,
+  "title": "Add codex-acp to JetBrains registry",
+  "url": "https://github.com/agentclientprotocol/registry/pull/247"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjY2MTUzMw==",
+   "is_bot": false,
+   "login": "anna239",
+   "name": "Anna Zhdan"
+  },
+  "createdAt": "2026-04-21T08:45:55Z",
+  "files": [
+   {
+    "path": ".github/workflows/build_registry.py",
+    "additions": 1,
+    "deletions": 1
+   }
+  ],
+  "mergedAt": "2026-04-21T08:46:52Z",
+  "number": 246,
+  "title": "enable junie for jb",
+  "url": "https://github.com/agentclientprotocol/registry/pull/246"
+ },
+ {
+  "author": {
+   "is_bot": true,
+   "login": "app/dependabot"
+  },
+  "createdAt": "2026-04-20T05:52:38Z",
+  "files": [
+   {
+    "path": ".github/workflows/build-registry.yml",
+    "additions": 3,
+    "deletions": 3
+   },
+   {
+    "path": ".github/workflows/daily-protocol-matrix.yml",
+    "additions": 1,
+    "deletions": 1
+   },
+   {
+    "path": ".github/workflows/update-versions.yml",
+    "additions": 1,
+    "deletions": 1
+   }
+  ],
+  "mergedAt": "2026-04-20T09:39:57Z",
+  "number": 245,
+  "title": "Bump astral-sh/setup-uv from 8.0.0 to 8.1.0",
+  "url": "https://github.com/agentclientprotocol/registry/pull/245"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjMzOTIyOQ==",
+   "is_bot": false,
+   "login": "zerob13",
+   "name": "duskzhen"
+  },
+  "createdAt": "2026-04-19T08:53:16Z",
+  "files": [
+   {
+    "path": "dimcode/agent.json",
+    "additions": 15,
+    "deletions": 0
+   },
+   {
+    "path": "dimcode/icon.svg",
+    "additions": 3,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-04-29T14:12:38Z",
+  "number": 244,
+  "title": "Add DimCode 0.0.51",
+  "url": "https://github.com/agentclientprotocol/registry/pull/244"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjk0Nzc0NQ==",
+   "is_bot": false,
+   "login": "kameshsampath",
+   "name": "Kamesh Sampath"
+  },
+  "createdAt": "2026-04-18T05:09:44Z",
+  "files": [
+   {
+    "path": "cortex-code/agent.json",
+    "additions": 63,
+    "deletions": 0
+   },
+   {
+    "path": "cortex-code/icon.svg",
+    "additions": 3,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-04-28T17:34:33Z",
+  "number": 242,
+  "title": "feat: add Snowflake Cortex Code to ACP registry",
+  "url": "https://github.com/agentclientprotocol/registry/pull/242"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjY2MTUzMw==",
+   "is_bot": false,
+   "login": "anna239",
+   "name": "Anna Zhdan"
+  },
+  "createdAt": "2026-04-16T17:41:06Z",
+  "files": [
+   {
+    "path": ".github/workflows/build-registry.yml",
+    "additions": 3,
+    "deletions": 3
+   }
+  ],
+  "mergedAt": "2026-04-16T17:41:16Z",
+  "number": 241,
+  "title": "ci: allow workflow_dispatch to trigger S3 upload and release",
+  "url": "https://github.com/agentclientprotocol/registry/pull/241"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjE3OTcxOTc=",
+   "is_bot": false,
+   "login": "setoelkahfi",
+   "name": "Seto Elkahfi"
+  },
+  "createdAt": "2026-04-14T21:33:46Z",
+  "files": [
+   {
+    "path": "sigit/agent.json",
+    "additions": 41,
+    "deletions": 0
+   },
+   {
+    "path": "sigit/icon.svg",
+    "additions": 98,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-04-29T14:13:06Z",
+  "number": 239,
+  "title": "Add siGit Code",
+  "url": "https://github.com/agentclientprotocol/registry/pull/239"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjg4MzE3OTI=",
+   "is_bot": false,
+   "login": "wayfarer-rus",
+   "name": "Andrey Efimov"
+  },
+  "createdAt": "2026-04-13T14:45:42Z",
+  "files": [
+   {
+    "path": "junie/agent.json",
+    "additions": 6,
+    "deletions": 6
+   }
+  ],
+  "mergedAt": "2026-04-13T14:47:12Z",
+  "number": 237,
+  "title": "Update junie/agent.json to version 1362.39.0",
+  "url": "https://github.com/agentclientprotocol/registry/pull/237"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQyNjg5MA==",
+   "is_bot": false,
+   "login": "ignatov",
+   "name": "Sergey Ignatov"
+  },
+  "createdAt": "2026-04-13T11:29:13Z",
+  "files": [
+   {
+    "path": ".github/workflows/tests/test_update_versions.py",
+    "additions": 109,
+    "deletions": 5
+   },
+   {
+    "path": ".github/workflows/update_versions.py",
+    "additions": 145,
+    "deletions": 42
+   }
+  ],
+  "mergedAt": "2026-04-13T14:14:12Z",
+  "number": 236,
+  "title": "Fix nightly version updates when distribution sources drift",
+  "url": "https://github.com/agentclientprotocol/registry/pull/236"
+ },
+ {
+  "author": {
+   "is_bot": true,
+   "login": "app/dependabot"
+  },
+  "createdAt": "2026-04-13T05:47:13Z",
+  "files": [
+   {
+    "path": ".github/workflows/update-versions.yml",
+    "additions": 2,
+    "deletions": 2
+   }
+  ],
+  "mergedAt": "2026-04-13T15:38:43Z",
+  "number": 235,
+  "title": "Bump actions/github-script from 8 to 9",
+  "url": "https://github.com/agentclientprotocol/registry/pull/235"
+ },
+ {
+  "author": {
+   "is_bot": true,
+   "login": "app/dependabot"
+  },
+  "createdAt": "2026-04-13T05:47:11Z",
+  "files": [
+   {
+    "path": ".github/workflows/build-registry.yml",
+    "additions": 1,
+    "deletions": 1
+   },
+   {
+    "path": ".github/workflows/daily-protocol-matrix.yml",
+    "additions": 1,
+    "deletions": 1
+   },
+   {
+    "path": ".github/workflows/update-versions.yml",
+    "additions": 1,
+    "deletions": 1
+   }
+  ],
+  "mergedAt": "2026-04-13T06:14:47Z",
+  "number": 234,
+  "title": "Bump actions/create-github-app-token from 3.0.0 to 3.1.1",
+  "url": "https://github.com/agentclientprotocol/registry/pull/234"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQ2ODY5NTY=",
+   "is_bot": false,
+   "login": "odellus",
+   "name": "Thomas Wood"
+  },
+  "createdAt": "2026-04-12T10:57:53Z",
+  "files": [
+   {
+    "path": "crow-cli/agent.json",
+    "additions": 29,
+    "deletions": 9
+   },
+   {
+    "path": "quarantine.json",
+    "additions": 0,
+    "deletions": 1
+   }
+  ],
+  "mergedAt": "2026-04-12T14:34:41Z",
+  "number": 232,
+  "title": "Update crow-cli",
+  "url": "https://github.com/agentclientprotocol/registry/pull/232"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjY2MTUzMw==",
+   "is_bot": false,
+   "login": "anna239",
+   "name": "Anna Zhdan"
+  },
+  "createdAt": "2026-04-11T05:34:38Z",
+  "files": [
+   {
+    "path": ".github/workflows/build_registry.py",
+    "additions": 0,
+    "deletions": 6
+   },
+   {
+    "path": "gemini/agent.json",
+    "additions": 2,
+    "deletions": 2
+   }
+  ],
+  "mergedAt": "2026-04-11T05:42:57Z",
+  "number": 230,
+  "title": "revert fixed version for gemini",
+  "url": "https://github.com/agentclientprotocol/registry/pull/230"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjIxMTEwNzQ=",
+   "is_bot": false,
+   "login": "benbrandt",
+   "name": "Ben Brandt"
+  },
+  "createdAt": "2026-04-08T12:57:46Z",
+  "files": [
+   {
+    "path": "quarantine.json",
+    "additions": 2,
+    "deletions": 1
+   }
+  ],
+  "mergedAt": "2026-04-08T12:58:36Z",
+  "number": 225,
+  "title": "Quarantine deepagents",
+  "url": "https://github.com/agentclientprotocol/registry/pull/225"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjg4MzE3OTI=",
+   "is_bot": false,
+   "login": "wayfarer-rus",
+   "name": "Andrey Efimov"
+  },
+  "createdAt": "2026-04-08T08:17:33Z",
+  "files": [
+   {
+    "path": "junie/agent.json",
+    "additions": 6,
+    "deletions": 6
+   }
+  ],
+  "mergedAt": "2026-04-08T11:58:58Z",
+  "number": 224,
+  "title": "Update junie/agent.json to version 1321.57.0 with updated distributio\u2026",
+  "url": "https://github.com/agentclientprotocol/registry/pull/224"
+ },
+ {
+  "author": {
+   "is_bot": true,
+   "login": "app/dependabot"
+  },
+  "createdAt": "2026-04-06T05:43:33Z",
+  "files": [
+   {
+    "path": ".github/workflows/build-registry.yml",
+    "additions": 3,
+    "deletions": 3
+   },
+   {
+    "path": ".github/workflows/daily-protocol-matrix.yml",
+    "additions": 1,
+    "deletions": 1
+   },
+   {
+    "path": ".github/workflows/update-versions.yml",
+    "additions": 1,
+    "deletions": 1
+   }
+  ],
+  "mergedAt": "2026-04-06T06:18:39Z",
+  "number": 220,
+  "title": "Bump astral-sh/setup-uv from 7.3.1 to 8.0.0",
+  "url": "https://github.com/agentclientprotocol/registry/pull/220"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjIxMTEwNzQ=",
+   "is_bot": false,
+   "login": "benbrandt",
+   "name": "Ben Brandt"
+  },
+  "createdAt": "2026-04-04T07:58:59Z",
+  "files": [
+   {
+    "path": "dimcode/agent.json",
+    "additions": 0,
+    "deletions": 14
+   },
+   {
+    "path": "dimcode/icon.svg",
+    "additions": 0,
+    "deletions": 3
+   },
+   {
+    "path": "quarantine.json",
+    "additions": 0,
+    "deletions": 1
+   }
+  ],
+  "mergedAt": "2026-04-04T07:59:39Z",
+  "number": 218,
+  "title": "Remove dimcode",
+  "url": "https://github.com/agentclientprotocol/registry/pull/218"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjIxMTEwNzQ=",
+   "is_bot": false,
+   "login": "benbrandt",
+   "name": "Ben Brandt"
+  },
+  "createdAt": "2026-04-04T07:50:13Z",
+  "files": [
+   {
+    "path": ".github/workflows/build-registry.yml",
+    "additions": 2,
+    "deletions": 0
+   },
+   {
+    "path": "quarantine.json",
+    "additions": 0,
+    "deletions": 1
+   }
+  ],
+  "mergedAt": "2026-04-04T07:52:16Z",
+  "number": 217,
+  "title": "Unquarantine cursor",
+  "url": "https://github.com/agentclientprotocol/registry/pull/217"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjEwOTc1Nzg=",
+   "is_bot": false,
+   "login": "vinhnx",
+   "name": "Vinh Nguyen"
+  },
+  "createdAt": "2026-04-04T00:15:23Z",
+  "files": [
+   {
+    "path": "vtcode/agent.json",
+    "additions": 50,
+    "deletions": 0
+   },
+   {
+    "path": "vtcode/icon.svg",
+    "additions": 4,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-04-29T14:19:00Z",
+  "number": 215,
+  "title": "Add VT Code agent entry",
+  "url": "https://github.com/agentclientprotocol/registry/pull/215"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjIxMTEwNzQ=",
+   "is_bot": false,
+   "login": "benbrandt",
+   "name": "Ben Brandt"
+  },
+  "createdAt": "2026-04-03T22:48:49Z",
+  "files": [
+   {
+    "path": "quarantine.json",
+    "additions": 1,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-04-04T07:34:10Z",
+  "number": 213,
+  "title": "Quarantine dimcode",
+  "url": "https://github.com/agentclientprotocol/registry/pull/213"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjIxMTEwNzQ=",
+   "is_bot": false,
+   "login": "benbrandt",
+   "name": "Ben Brandt"
+  },
+  "createdAt": "2026-04-03T21:30:30Z",
+  "files": [
+   {
+    "path": ".github/workflows/build-registry.yml",
+    "additions": 37,
+    "deletions": 7
+   },
+   {
+    "path": ".github/workflows/update-versions.yml",
+    "additions": 1,
+    "deletions": 1
+   },
+   {
+    "path": ".github/workflows/verify_agents.py",
+    "additions": 17,
+    "deletions": 0
+   },
+   {
+    "path": "auggie/agent.json",
+    "additions": 4,
+    "deletions": 8
+   },
+   {
+    "path": "claude-acp/agent.json",
+    "additions": 3,
+    "deletions": 7
+   },
+   {
+    "path": "cline/agent.json",
+    "additions": 4,
+    "deletions": 8
+   },
+   {
+    "path": "codebuddy-code/agent.json",
+    "additions": 4,
+    "deletions": 8
+   },
+   {
+    "path": "codex-acp/agent.json",
+    "additions": 9,
+    "deletions": 12
+   },
+   {
+    "path": "corust-agent/agent.json",
+    "additions": 5,
+    "deletions": 5
+   },
+   {
+    "path": "dimcode/agent.json",
+    "additions": 2,
+    "deletions": 6
+   },
+   {
+    "path": "factory-droid/agent.json",
+    "additions": 4,
+    "deletions": 10
+   },
+   {
+    "path": "gemini/agent.json",
+    "additions": 4,
+    "deletions": 8
+   },
+   {
+    "path": "github-copilot-cli/agent.json",
+    "additions": 4,
+    "deletions": 8
+   },
+   {
+    "path": "github-copilot/agent.json",
+    "additions": 4,
+    "deletions": 8
+   },
+   {
+    "path": "goose/agent.json",
+    "additions": 12,
+    "deletions": 24
+   },
+   {
+    "path": "kilo/agent.json",
+    "additions": 14,
+    "deletions": 28
+   },
+   {
+    "path": "kimi/agent.json",
+    "additions": 10,
+    "deletions": 20
+   },
+   {
+    "path": "mistral-vibe/agent.json",
+    "additions": 7,
+    "deletions": 7
+   },
+   {
+    "path": "nova/agent.json",
+    "additions": 4,
+    "deletions": 8
+   },
+   {
+    "path": "opencode/agent.json",
+    "additions": 12,
+    "deletions": 24
+   },
+   {
+    "path": "qoder/agent.json",
+    "additions": 4,
+    "deletions": 8
+   },
+   {
+    "path": "qwen-code/agent.json",
+    "additions": 4,
+    "deletions": 9
+   }
+  ],
+  "mergedAt": "2026-04-03T22:15:57Z",
+  "number": 212,
+  "title": "Manually update versions",
+  "url": "https://github.com/agentclientprotocol/registry/pull/212"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjIxMTEwNzQ=",
+   "is_bot": false,
+   "login": "benbrandt",
+   "name": "Ben Brandt"
+  },
+  "createdAt": "2026-04-03T21:03:52Z",
+  "files": [
+   {
+    "path": ".github/workflows/update-versions.yml",
+    "additions": 24,
+    "deletions": 9
+   }
+  ],
+  "mergedAt": "2026-04-03T21:25:48Z",
+  "number": 211,
+  "title": "Limit auth checks to only updated agents",
+  "url": "https://github.com/agentclientprotocol/registry/pull/211"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQyNjg5MA==",
+   "is_bot": false,
+   "login": "ignatov",
+   "name": "Sergey Ignatov"
+  },
+  "createdAt": "2026-04-02T10:27:01Z",
+  "files": [
+   {
+    "path": "quarantine.json",
+    "additions": 1,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-04-02T11:07:13Z",
+  "number": 207,
+  "title": "[codex] Quarantine cursor auth timeout",
+  "url": "https://github.com/agentclientprotocol/registry/pull/207"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjIxMTEwNzQ=",
+   "is_bot": false,
+   "login": "benbrandt",
+   "name": "Ben Brandt"
+  },
+  "createdAt": "2026-04-02T10:15:46Z",
+  "files": [
+   {
+    "path": "fast-agent/agent.json",
+    "additions": 4,
+    "deletions": 8
+   },
+   {
+    "path": "quarantine.json",
+    "additions": 0,
+    "deletions": 1
+   }
+  ],
+  "mergedAt": "2026-04-02T10:24:03Z",
+  "number": 205,
+  "title": "unquarantine fast-agent",
+  "url": "https://github.com/agentclientprotocol/registry/pull/205"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjY2MTUzMw==",
+   "is_bot": false,
+   "login": "anna239",
+   "name": "Anna Zhdan"
+  },
+  "createdAt": "2026-03-31T05:13:57Z",
+  "files": [
+   {
+    "path": "cursor/agent.json",
+    "additions": 7,
+    "deletions": 7
+   }
+  ],
+  "mergedAt": "2026-03-31T05:17:36Z",
+  "number": 199,
+  "title": "bump cursor to 2026.03.30-a5d3e17",
+  "url": "https://github.com/agentclientprotocol/registry/pull/199"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjY2MTUzMw==",
+   "is_bot": false,
+   "login": "anna239",
+   "name": "Anna Zhdan"
+  },
+  "createdAt": "2026-03-30T13:13:04Z",
+  "files": [
+   {
+    "path": ".github/workflows/build_registry.py",
+    "additions": 6,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-03-30T14:50:21Z",
+  "number": 197,
+  "title": "custom gemini version for jetbrains",
+  "url": "https://github.com/agentclientprotocol/registry/pull/197"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjY2MTUzMw==",
+   "is_bot": false,
+   "login": "anna239",
+   "name": "Anna Zhdan"
+  },
+  "createdAt": "2026-03-27T13:27:54Z",
+  "files": [
+   {
+    "path": ".github/workflows/build_registry.py",
+    "additions": 0,
+    "deletions": 6
+   }
+  ],
+  "mergedAt": "2026-03-27T13:39:17Z",
+  "number": 193,
+  "title": "Revert \"tmp: fix claude version for jb (#192)\"",
+  "url": "https://github.com/agentclientprotocol/registry/pull/193"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjY2MTUzMw==",
+   "is_bot": false,
+   "login": "anna239",
+   "name": "Anna Zhdan"
+  },
+  "createdAt": "2026-03-26T15:17:31Z",
+  "files": [
+   {
+    "path": ".github/workflows/build_registry.py",
+    "additions": 6,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-03-26T15:31:55Z",
+  "number": 192,
+  "title": "tmp: fix claude version for jb",
+  "url": "https://github.com/agentclientprotocol/registry/pull/192"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjIxMTEwNzQ=",
+   "is_bot": false,
+   "login": "benbrandt",
+   "name": "Ben Brandt"
+  },
+  "createdAt": "2026-03-26T11:46:23Z",
+  "files": [
+   {
+    "path": "claude-acp/agent.json",
+    "additions": 4,
+    "deletions": 6
+   },
+   {
+    "path": "quarantine.json",
+    "additions": 4,
+    "deletions": 2
+   }
+  ],
+  "mergedAt": "2026-03-26T11:59:07Z",
+  "number": 191,
+  "title": "Update claude-acp to the new repo/package",
+  "url": "https://github.com/agentclientprotocol/registry/pull/191"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjIxMTEwNzQ=",
+   "is_bot": false,
+   "login": "benbrandt",
+   "name": "Ben Brandt"
+  },
+  "createdAt": "2026-03-19T16:05:37Z",
+  "files": [
+   {
+    "path": ".github/workflows/protocol_matrix.py",
+    "additions": 2,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/tests/test_protocol_matrix.py",
+    "additions": 4,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/tests/test_update_versions.py",
+    "additions": 19,
+    "deletions": 0
+   },
+   {
+    "path": "CONTRIBUTING.md",
+    "additions": 10,
+    "deletions": 6
+   },
+   {
+    "path": "FORMAT.md",
+    "additions": 1,
+    "deletions": 0
+   },
+   {
+    "path": "README.md",
+    "additions": 0,
+    "deletions": 1
+   },
+   {
+    "path": "agent.schema.json",
+    "additions": 5,
+    "deletions": 0
+   },
+   {
+    "path": "auggie/agent.json",
+    "additions": 4,
+    "deletions": 7
+   },
+   {
+    "path": "autohand/agent.json",
+    "additions": 1,
+    "deletions": 0
+   },
+   {
+    "path": "cline/agent.json",
+    "additions": 3,
+    "deletions": 6
+   },
+   {
+    "path": "codebuddy-code/agent.json",
+    "additions": 2,
+    "deletions": 4
+   },
+   {
+    "path": "corust-agent/agent.json",
+    "additions": 2,
+    "deletions": 3
+   },
+   {
+    "path": "cursor/agent.json",
+    "additions": 8,
+    "deletions": 22
+   },
+   {
+    "path": "deepagents/agent.json",
+    "additions": 2,
+    "deletions": 3
+   },
+   {
+    "path": "factory-droid/agent.json",
+    "additions": 3,
+    "deletions": 8
+   },
+   {
+    "path": "fast-agent/agent.json",
+    "additions": 2,
+    "deletions": 3
+   },
+   {
+    "path": "gemini/agent.json",
+    "additions": 3,
+    "deletions": 6
+   },
+   {
+    "path": "github-copilot-cli/agent.json",
+    "additions": 3,
+    "deletions": 6
+   },
+   {
+    "path": "github-copilot/agent.json",
+    "additions": 3,
+    "deletions": 6
+   },
+   {
+    "path": "goose/agent.json",
+    "additions": 7,
+    "deletions": 18
+   },
+   {
+    "path": "junie/agent.json",
+    "additions": 7,
+    "deletions": 18
+   },
+   {
+    "path": "kilo/agent.json",
+    "additions": 7,
+    "deletions": 18
+   },
+   {
+    "path": "kimi/agent.json",
+    "additions": 6,
+    "deletions": 15
+   },
+   {
+    "path": "mistral-vibe/agent.json",
+    "additions": 2,
+    "deletions": 3
+   },
+   {
+    "path": "nova/agent.json",
+    "additions": 3,
+    "deletions": 6
+   },
+   {
+    "path": "opencode/agent.json",
+    "additions": 7,
+    "deletions": 18
+   },
+   {
+    "path": "qoder/agent.json",
+    "additions": 3,
+    "deletions": 6
+   },
+   {
+    "path": "qwen-code/agent.json",
+    "additions": 3,
+    "deletions": 7
+   },
+   {
+    "path": "stakpak/agent.json",
+    "additions": 7,
+    "deletions": 18
+   }
+  ],
+  "mergedAt": "2026-03-19T17:29:31Z",
+  "number": 187,
+  "title": "Add website field to schema",
+  "url": "https://github.com/agentclientprotocol/registry/pull/187"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjY2MTUzMw==",
+   "is_bot": false,
+   "login": "anna239",
+   "name": "Anna Zhdan"
+  },
+  "createdAt": "2026-03-18T16:26:40Z",
+  "files": [
+   {
+    "path": "goose/agent.json",
+    "additions": 1,
+    "deletions": 1
+   }
+  ],
+  "mergedAt": "2026-03-19T08:00:08Z",
+  "number": 186,
+  "title": "fix goose command",
+  "url": "https://github.com/agentclientprotocol/registry/pull/186"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjg4MzE3OTI=",
+   "is_bot": false,
+   "login": "wayfarer-rus",
+   "name": "Andrey Efimov"
+  },
+  "createdAt": "2026-03-18T09:29:51Z",
+  "files": [
+   {
+    "path": "junie/agent.json",
+    "additions": 6,
+    "deletions": 6
+   }
+  ],
+  "mergedAt": "2026-03-18T10:11:40Z",
+  "number": 184,
+  "title": "Update Junie agent to version 888.212.0 and update download links",
+  "url": "https://github.com/agentclientprotocol/registry/pull/184"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjIxMTEwNzQ=",
+   "is_bot": false,
+   "login": "benbrandt",
+   "name": "Ben Brandt"
+  },
+  "createdAt": "2026-03-16T09:26:42Z",
+  "files": [
+   {
+    "path": "gemini/agent.json",
+    "additions": 2,
+    "deletions": 6
+   }
+  ],
+  "mergedAt": "2026-03-16T09:30:46Z",
+  "number": 176,
+  "title": "Gemini: use --acp flag",
+  "url": "https://github.com/agentclientprotocol/registry/pull/176"
+ },
+ {
+  "author": {
+   "is_bot": true,
+   "login": "app/dependabot"
+  },
+  "createdAt": "2026-03-16T05:45:03Z",
+  "files": [
+   {
+    "path": ".github/workflows/build-registry.yml",
+    "additions": 1,
+    "deletions": 1
+   },
+   {
+    "path": ".github/workflows/daily-protocol-matrix.yml",
+    "additions": 1,
+    "deletions": 1
+   },
+   {
+    "path": ".github/workflows/update-versions.yml",
+    "additions": 1,
+    "deletions": 1
+   }
+  ],
+  "mergedAt": "2026-03-16T07:31:07Z",
+  "number": 174,
+  "title": "Bump actions/create-github-app-token from 2.2.1 to 3.0.0",
+  "url": "https://github.com/agentclientprotocol/registry/pull/174"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjY5Mzg=",
+   "is_bot": false,
+   "login": "femto",
+   "name": ""
+  },
+  "createdAt": "2026-03-15T04:43:09Z",
+  "files": [
+   {
+    "path": "minion-code/agent.json",
+    "additions": 2,
+    "deletions": 2
+   }
+  ],
+  "mergedAt": "2026-03-16T15:56:01Z",
+  "number": 169,
+  "title": "Bump minion-code to 0.1.44",
+  "url": "https://github.com/agentclientprotocol/registry/pull/169"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjY2MTUzMw==",
+   "is_bot": false,
+   "login": "anna239",
+   "name": "Anna Zhdan"
+  },
+  "createdAt": "2026-03-14T20:17:48Z",
+  "files": [
+   {
+    "path": "goose/agent.json",
+    "additions": 1,
+    "deletions": 1
+   }
+  ],
+  "mergedAt": "2026-03-14T20:22:53Z",
+  "number": 168,
+  "title": "fix goose command",
+  "url": "https://github.com/agentclientprotocol/registry/pull/168"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjY2MTUzMw==",
+   "is_bot": false,
+   "login": "anna239",
+   "name": "Anna Zhdan"
+  },
+  "createdAt": "2026-03-12T11:39:09Z",
+  "files": [
+   {
+    "path": "quarantine.json",
+    "additions": 4,
+    "deletions": 1
+   }
+  ],
+  "mergedAt": "2026-03-12T13:11:36Z",
+  "number": 163,
+  "title": "disable auto-update for junie",
+  "url": "https://github.com/agentclientprotocol/registry/pull/163"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjg4MzE3OTI=",
+   "is_bot": false,
+   "login": "wayfarer-rus",
+   "name": "Andrey Efimov"
+  },
+  "createdAt": "2026-03-12T09:55:51Z",
+  "files": [
+   {
+    "path": "junie/agent.json",
+    "additions": 6,
+    "deletions": 6
+   }
+  ],
+  "mergedAt": "2026-03-12T10:42:32Z",
+  "number": 161,
+  "title": "Junie version update",
+  "url": "https://github.com/agentclientprotocol/registry/pull/161"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjg4MzE3OTI=",
+   "is_bot": false,
+   "login": "wayfarer-rus",
+   "name": "Andrey Efimov"
+  },
+  "createdAt": "2026-03-10T18:16:30Z",
+  "files": [
+   {
+    "path": "junie/agent.json",
+    "additions": 36,
+    "deletions": 5
+   }
+  ],
+  "mergedAt": "2026-03-10T20:23:12Z",
+  "number": 155,
+  "title": "Update agent.json to replace npx distribution with platform-specific \u2026",
+  "url": "https://github.com/agentclientprotocol/registry/pull/155"
+ },
+ {
+  "author": {
+   "id": "U_kgDOBbT3yw",
+   "is_bot": false,
+   "login": "AlexandrSuhinin",
+   "name": "Aleksandr Suhinin"
+  },
+  "createdAt": "2026-03-10T16:30:32Z",
+  "files": [
+   {
+    "path": ".github/workflows/build_registry.py",
+    "additions": 15,
+    "deletions": 4
+   }
+  ],
+  "mergedAt": "2026-03-11T12:02:50Z",
+  "number": 153,
+  "title": "Enable Claude Code ACP in registry-for-jetbrains.json",
+  "url": "https://github.com/agentclientprotocol/registry/pull/153"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjczMTMzNw==",
+   "is_bot": false,
+   "login": "christian-bromann",
+   "name": "Christian Bromann"
+  },
+  "createdAt": "2026-03-09T18:17:26Z",
+  "files": [
+   {
+    "path": "deepagents/agent.json",
+    "additions": 17,
+    "deletions": 0
+   },
+   {
+    "path": "deepagents/icon.svg",
+    "additions": 6,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-03-12T09:06:58Z",
+  "number": 151,
+  "title": "Add DeepAgents agent",
+  "url": "https://github.com/agentclientprotocol/registry/pull/151"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjM1OTMxMjAx",
+   "is_bot": false,
+   "login": "iqdoctor",
+   "name": "Valeriy Pavlovich"
+  },
+  "createdAt": "2026-03-09T12:00:08Z",
+  "files": [
+   {
+    "path": "fast-agent/icon.svg",
+    "additions": 293,
+    "deletions": 1
+   }
+  ],
+  "mergedAt": "2026-03-09T13:12:55Z",
+  "number": 150,
+  "title": "fix: Flatten fast-agent icon for docs rendering",
+  "url": "https://github.com/agentclientprotocol/registry/pull/150"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQyNjg5MA==",
+   "is_bot": false,
+   "login": "ignatov",
+   "name": "Sergey Ignatov"
+  },
+  "createdAt": "2026-03-09T09:27:45Z",
+  "files": [
+   {
+    "path": ".github/workflows/daily-protocol-matrix.yml",
+    "additions": 5,
+    "deletions": 2
+   },
+   {
+    "path": ".github/workflows/update-versions.yml",
+    "additions": 3,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-03-09T09:31:53Z",
+  "number": 149,
+  "title": "ci: serialize workflows that push to main",
+  "url": "https://github.com/agentclientprotocol/registry/pull/149"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjc0NzczOTI0",
+   "is_bot": false,
+   "login": "elowenluo",
+   "name": "Elowen Luo"
+  },
+  "createdAt": "2026-03-09T04:57:15Z",
+  "files": [
+   {
+    "path": "corust-agent/agent.json",
+    "additions": 5,
+    "deletions": 3
+   }
+  ],
+  "mergedAt": "2026-03-09T06:05:01Z",
+  "number": 148,
+  "title": "Add darwin-x86_64 binary for corust-agent",
+  "url": "https://github.com/agentclientprotocol/registry/pull/148"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQyNjg5MA==",
+   "is_bot": false,
+   "login": "ignatov",
+   "name": "Sergey Ignatov"
+  },
+  "createdAt": "2026-03-08T20:45:47Z",
+  "files": [
+   {
+    "path": ".github/workflows/build_registry.py",
+    "additions": 2,
+    "deletions": 2
+   },
+   {
+    "path": ".github/workflows/daily-protocol-matrix.yml",
+    "additions": 2,
+    "deletions": 2
+   },
+   {
+    "path": ".github/workflows/docker/registry-entrypoint.sh",
+    "additions": 51,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/docker/registry-tools.Dockerfile",
+    "additions": 16,
+    "deletions": 3
+   },
+   {
+    "path": ".github/workflows/protocol_matrix.py",
+    "additions": 85,
+    "deletions": 19
+   },
+   {
+    "path": ".github/workflows/registry_utils.py",
+    "additions": 5,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/scripts/run-protocol-matrix.sh",
+    "additions": 51,
+    "deletions": 4
+   },
+   {
+    "path": ".github/workflows/scripts/run-registry-docker.sh",
+    "additions": 105,
+    "deletions": 6
+   },
+   {
+    "path": ".github/workflows/scripts/run-workflows-tests.sh",
+    "additions": 8,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/tests/test_protocol_matrix.py",
+    "additions": 51,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/tests/test_registry_utils.py",
+    "additions": 12,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/tests/test_verify_agents.py",
+    "additions": 76,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/update_versions.py",
+    "additions": 2,
+    "deletions": 4
+   },
+   {
+    "path": ".github/workflows/verify_agents.py",
+    "additions": 203,
+    "deletions": 66
+   },
+   {
+    "path": ".gitignore",
+    "additions": 8,
+    "deletions": 0
+   },
+   {
+    "path": "AGENTS.md",
+    "additions": 10,
+    "deletions": 2
+   }
+  ],
+  "mergedAt": "2026-03-08T21:02:43Z",
+  "number": 145,
+  "title": "ci: improve workflow validation parity",
+  "url": "https://github.com/agentclientprotocol/registry/pull/145"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQyNjg5MA==",
+   "is_bot": false,
+   "login": "ignatov",
+   "name": "Sergey Ignatov"
+  },
+  "createdAt": "2026-03-07T22:02:13Z",
+  "files": [
+   {
+    "path": ".github/workflows/.dockerignore",
+    "additions": 3,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/daily-protocol-matrix.yml",
+    "additions": 164,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/docker/registry-tools.Dockerfile",
+    "additions": 26,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/protocol_matrix.py",
+    "additions": 1127,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/scripts/run-protocol-matrix.sh",
+    "additions": 19,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/scripts/run-registry-docker.sh",
+    "additions": 48,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/tests/test_protocol_matrix.py",
+    "additions": 361,
+    "deletions": 0
+   },
+   {
+    "path": ".gitignore",
+    "additions": 2,
+    "deletions": 0
+   },
+   {
+    "path": "AGENTS.md",
+    "additions": 24,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-03-07T22:50:45Z",
+  "number": 144,
+  "title": "feat: add nightly protocol matrix workflow",
+  "url": "https://github.com/agentclientprotocol/registry/pull/144"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQyNjg5MA==",
+   "is_bot": false,
+   "login": "ignatov",
+   "name": "Sergey Ignatov"
+  },
+  "createdAt": "2026-03-06T13:51:55Z",
+  "files": [
+   {
+    "path": ".github/workflows/build_registry.py",
+    "additions": 4,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/tests/test_build_registry.py",
+    "additions": 12,
+    "deletions": 0
+   },
+   {
+    "path": "nova/icon.svg",
+    "additions": 0,
+    "deletions": 13
+   }
+  ],
+  "mergedAt": "2026-03-06T14:02:06Z",
+  "number": 143,
+  "title": "Reject SVG icons with HTML comments",
+  "url": "https://github.com/agentclientprotocol/registry/pull/143"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQyNjg5MA==",
+   "is_bot": false,
+   "login": "ignatov",
+   "name": "Sergey Ignatov"
+  },
+  "createdAt": "2026-03-06T11:13:29Z",
+  "files": [
+   {
+    "path": ".github/workflows/tests/test_update_versions.py",
+    "additions": 66,
+    "deletions": 1
+   },
+   {
+    "path": ".github/workflows/update_versions.py",
+    "additions": 1,
+    "deletions": 1
+   },
+   {
+    "path": "AGENTS.md",
+    "additions": 2,
+    "deletions": 2
+   }
+  ],
+  "mergedAt": "2026-03-06T11:22:29Z",
+  "number": 142,
+  "title": "Skip non-GitHub repository URLs in version checker",
+  "url": "https://github.com/agentclientprotocol/registry/pull/142"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQyNjg5MA==",
+   "is_bot": false,
+   "login": "ignatov",
+   "name": "Sergey Ignatov"
+  },
+  "createdAt": "2026-03-06T10:22:29Z",
+  "files": [
+   {
+    "path": ".github/workflows/tests/test_update_versions.py",
+    "additions": 80,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/update_versions.py",
+    "additions": 2,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-03-06T10:36:14Z",
+  "number": 139,
+  "title": "Handle 5xx server errors gracefully in version checker",
+  "url": "https://github.com/agentclientprotocol/registry/pull/139"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjY1MDQ5NTQy",
+   "is_bot": false,
+   "login": "ehong97",
+   "name": ""
+  },
+  "createdAt": "2026-03-06T07:47:18Z",
+  "files": [
+   {
+    "path": "cursor/agent.json",
+    "additions": 1,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-03-06T09:33:59Z",
+  "number": 138,
+  "title": "Add repository URL for cursor agent",
+  "url": "https://github.com/agentclientprotocol/registry/pull/138"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjY0MjE1",
+   "is_bot": false,
+   "login": "codefromthecrypt",
+   "name": "Adrian Cole"
+  },
+  "createdAt": "2026-03-06T06:58:23Z",
+  "files": [
+   {
+    "path": "cursor/agent.json",
+    "additions": 6,
+    "deletions": 6
+   }
+  ],
+  "mergedAt": "2026-03-12T15:13:46Z",
+  "number": 137,
+  "title": "Use canonical download URLs for cursor",
+  "url": "https://github.com/agentclientprotocol/registry/pull/137"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQyNjg5MA==",
+   "is_bot": false,
+   "login": "ignatov",
+   "name": "Sergey Ignatov"
+  },
+  "createdAt": "2026-03-05T21:36:00Z",
+  "files": [
+   {
+    "path": "cursor/icon.svg",
+    "additions": 3,
+    "deletions": 12
+   }
+  ],
+  "mergedAt": "2026-03-05T21:41:28Z",
+  "number": 135,
+  "title": "Clean up cursor icon SVG",
+  "url": "https://github.com/agentclientprotocol/registry/pull/135"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQyNjg5MA==",
+   "is_bot": false,
+   "login": "ignatov",
+   "name": "Sergey Ignatov"
+  },
+  "createdAt": "2026-03-05T17:07:23Z",
+  "files": [
+   {
+    "path": "README.md",
+    "additions": 4,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-03-05T17:09:32Z",
+  "number": 134,
+  "title": "Document automatic version updates in README",
+  "url": "https://github.com/agentclientprotocol/registry/pull/134"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQyNjg5MA==",
+   "is_bot": false,
+   "login": "ignatov",
+   "name": "Sergey Ignatov"
+  },
+  "createdAt": "2026-03-05T17:02:58Z",
+  "files": [
+   {
+    "path": "codebuddy-code/agent.json",
+    "additions": 2,
+    "deletions": 2
+   },
+   {
+    "path": "codebuddy-code/icon.svg",
+    "additions": 0,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-03-05T17:29:14Z",
+  "number": 133,
+  "title": "Revert \"Rename codebuddy-code to codebuddy\"",
+  "url": "https://github.com/agentclientprotocol/registry/pull/133"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQyNjg5MA==",
+   "is_bot": false,
+   "login": "ignatov",
+   "name": "Sergey Ignatov"
+  },
+  "createdAt": "2026-03-05T16:57:12Z",
+  "files": [
+   {
+    "path": "codebuddy/agent.json",
+    "additions": 2,
+    "deletions": 2
+   },
+   {
+    "path": "codebuddy/icon.svg",
+    "additions": 0,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-03-05T17:00:17Z",
+  "number": 132,
+  "title": "Rename codebuddy-code to codebuddy",
+  "url": "https://github.com/agentclientprotocol/registry/pull/132"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQyNjg5MA==",
+   "is_bot": false,
+   "login": "ignatov",
+   "name": "Sergey Ignatov"
+  },
+  "createdAt": "2026-03-05T12:32:20Z",
+  "files": [
+   {
+    "path": ".github/workflows/update_versions.py",
+    "additions": 11,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-03-05T12:39:06Z",
+  "number": 131,
+  "title": "Skip pre-release versions in auto-update workflow",
+  "url": "https://github.com/agentclientprotocol/registry/pull/131"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjY1MDQ5NTQy",
+   "is_bot": false,
+   "login": "ehong97",
+   "name": ""
+  },
+  "createdAt": "2026-03-05T10:36:31Z",
+  "files": [
+   {
+    "path": "cursor/agent.json",
+    "additions": 6,
+    "deletions": 6
+   }
+  ],
+  "mergedAt": "2026-03-05T11:07:32Z",
+  "number": 130,
+  "title": "Update cursor binary URLs to 2026.03.05-2bf2031",
+  "url": "https://github.com/agentclientprotocol/registry/pull/130"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjEwNTAyMTM=",
+   "is_bot": false,
+   "login": "formulahendry",
+   "name": "Jun Han"
+  },
+  "createdAt": "2026-03-05T07:01:12Z",
+  "files": [
+   {
+    "path": "github-copilot-cli/agent.json",
+    "additions": 1,
+    "deletions": 1
+   },
+   {
+    "path": "github-copilot/agent.json",
+    "additions": 1,
+    "deletions": 1
+   }
+  ],
+  "mergedAt": "2026-03-05T08:13:47Z",
+  "number": 128,
+  "title": "Update author name of GitHub Copilot to 'GitHub'",
+  "url": "https://github.com/agentclientprotocol/registry/pull/128"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQyNjg5MA==",
+   "is_bot": false,
+   "login": "ignatov",
+   "name": "Sergey Ignatov"
+  },
+  "createdAt": "2026-03-04T10:30:48Z",
+  "files": [
+   {
+    "path": "cursor/agent.json",
+    "additions": 8,
+    "deletions": 8
+   },
+   {
+    "path": "cursor/icon.svg",
+    "additions": 0,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-03-04T10:35:05Z",
+  "number": 126,
+  "title": "Rename cursor-acp to cursor",
+  "url": "https://github.com/agentclientprotocol/registry/pull/126"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjY1MDQ5NTQy",
+   "is_bot": false,
+   "login": "ehong97",
+   "name": ""
+  },
+  "createdAt": "2026-03-04T07:41:13Z",
+  "files": [
+   {
+    "path": "cursor-acp/agent.json",
+    "additions": 56,
+    "deletions": 0
+   },
+   {
+    "path": "cursor-acp/icon.svg",
+    "additions": 12,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-03-04T10:21:03Z",
+  "number": 125,
+  "title": "Add cursor agent",
+  "url": "https://github.com/agentclientprotocol/registry/pull/125"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjEwNTAyMTM=",
+   "is_bot": false,
+   "login": "formulahendry",
+   "name": "Jun Han"
+  },
+  "createdAt": "2026-03-03T05:25:37Z",
+  "files": [
+   {
+    "path": ".github/workflows/build_registry.py",
+    "additions": 24,
+    "deletions": 13
+   },
+   {
+    "path": "github-copilot-cli/agent.json",
+    "additions": 19,
+    "deletions": 0
+   },
+   {
+    "path": "github-copilot-cli/icon.svg",
+    "additions": 5,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-03-03T09:19:44Z",
+  "number": 124,
+  "title": "Add Copilot CLI in registry.json and make CLS in registry-for-jetbrains.json",
+  "url": "https://github.com/agentclientprotocol/registry/pull/124"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjY4NDE3OTA=",
+   "is_bot": false,
+   "login": "serjic",
+   "name": "Sergey Shkredov"
+  },
+  "createdAt": "2026-03-02T20:04:38Z",
+  "files": [
+   {
+    "path": "junie/agent.json",
+    "additions": 3,
+    "deletions": 3
+   }
+  ],
+  "mergedAt": "2026-03-03T07:44:48Z",
+  "number": 123,
+  "title": "Use jetbrains/junie npm package for junie.",
+  "url": "https://github.com/agentclientprotocol/registry/pull/123"
+ },
+ {
+  "author": {
+   "is_bot": true,
+   "login": "app/copilot-swe-agent"
+  },
+  "createdAt": "2026-03-02T15:58:00Z",
+  "files": [
+   {
+    "path": "quarantine.json",
+    "additions": 1,
+    "deletions": 3
+   }
+  ],
+  "mergedAt": "2026-03-02T16:06:43Z",
+  "number": 122,
+  "title": "Remove junie from quarantine",
+  "url": "https://github.com/agentclientprotocol/registry/pull/122"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjg4MzE3OTI=",
+   "is_bot": false,
+   "login": "wayfarer-rus",
+   "name": "Andrey Efimov"
+  },
+  "createdAt": "2026-03-02T15:26:21Z",
+  "files": [
+   {
+    "path": ".github/workflows/client.py",
+    "additions": 56,
+    "deletions": 2
+   },
+   {
+    "path": ".github/workflows/verify_agents.py",
+    "additions": 27,
+    "deletions": 2
+   }
+  ],
+  "mergedAt": "2026-03-02T15:57:39Z",
+  "number": 121,
+  "title": "Enhance diagnostics and error reporting in authentication workflow",
+  "url": "https://github.com/agentclientprotocol/registry/pull/121"
+ },
+ {
+  "author": {
+   "is_bot": true,
+   "login": "app/dependabot"
+  },
+  "createdAt": "2026-03-02T05:49:21Z",
+  "files": [
+   {
+    "path": ".github/workflows/build-registry.yml",
+    "additions": 2,
+    "deletions": 2
+   },
+   {
+    "path": ".github/workflows/update-versions.yml",
+    "additions": 1,
+    "deletions": 1
+   }
+  ],
+  "mergedAt": "2026-03-02T08:00:33Z",
+  "number": 118,
+  "title": "Bump astral-sh/setup-uv from 6 to 7",
+  "url": "https://github.com/agentclientprotocol/registry/pull/118"
+ },
+ {
+  "author": {
+   "is_bot": true,
+   "login": "app/dependabot"
+  },
+  "createdAt": "2026-03-02T05:49:16Z",
+  "files": [
+   {
+    "path": ".github/workflows/build-registry.yml",
+    "additions": 2,
+    "deletions": 2
+   }
+  ],
+  "mergedAt": "2026-03-02T11:29:56Z",
+  "number": 117,
+  "title": "Bump actions/download-artifact from 7 to 8",
+  "url": "https://github.com/agentclientprotocol/registry/pull/117"
+ },
+ {
+  "author": {
+   "is_bot": true,
+   "login": "app/dependabot"
+  },
+  "createdAt": "2026-03-02T05:49:13Z",
+  "files": [
+   {
+    "path": ".github/workflows/build-registry.yml",
+    "additions": 1,
+    "deletions": 1
+   }
+  ],
+  "mergedAt": "2026-03-02T08:00:50Z",
+  "number": 116,
+  "title": "Bump actions/upload-artifact from 6 to 7",
+  "url": "https://github.com/agentclientprotocol/registry/pull/116"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQ2ODY5NTY=",
+   "is_bot": false,
+   "login": "odellus",
+   "name": "Thomas Wood"
+  },
+  "createdAt": "2026-03-01T03:29:50Z",
+  "files": [
+   {
+    "path": "crow-cli/agent.json",
+    "additions": 15,
+    "deletions": 0
+   },
+   {
+    "path": "crow-cli/icon.svg",
+    "additions": 9,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-03-05T08:11:42Z",
+  "number": 114,
+  "title": "Add crow-cli to agent registry",
+  "url": "https://github.com/agentclientprotocol/registry/pull/114"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQyNjg5MA==",
+   "is_bot": false,
+   "login": "ignatov",
+   "name": "Sergey Ignatov"
+  },
+  "createdAt": "2026-02-28T15:33:38Z",
+  "files": [
+   {
+    "path": "AGENTS.md",
+    "additions": 18,
+    "deletions": 2
+   },
+   {
+    "path": "CLAUDE.md",
+    "additions": 1,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-02-28T15:40:11Z",
+  "number": 113,
+  "title": "Add testing/linting docs and CLAUDE.md redirect",
+  "url": "https://github.com/agentclientprotocol/registry/pull/113"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQyNjg5MA==",
+   "is_bot": false,
+   "login": "ignatov",
+   "name": "Sergey Ignatov"
+  },
+  "createdAt": "2026-02-28T15:28:55Z",
+  "files": [
+   {
+    "path": ".github/workflows/build-registry.yml",
+    "additions": 23,
+    "deletions": 1
+   }
+  ],
+  "mergedAt": "2026-02-28T15:37:44Z",
+  "number": 112,
+  "title": "Generate release notes from commit history",
+  "url": "https://github.com/agentclientprotocol/registry/pull/112"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQyNjg5MA==",
+   "is_bot": false,
+   "login": "ignatov",
+   "name": "Sergey Ignatov"
+  },
+  "createdAt": "2026-02-28T15:23:42Z",
+  "files": [
+   {
+    "path": "agent.schema.json",
+    "additions": 1,
+    "deletions": 1
+   }
+  ],
+  "mergedAt": "2026-02-28T15:26:33Z",
+  "number": 111,
+  "title": "Clarify icon field description in agent schema",
+  "url": "https://github.com/agentclientprotocol/registry/pull/111"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQyNjg5MA==",
+   "is_bot": false,
+   "login": "ignatov",
+   "name": "Sergey Ignatov"
+  },
+  "createdAt": "2026-02-28T15:02:36Z",
+  "files": [
+   {
+    "path": ".github/workflows/build_registry.py",
+    "additions": 131,
+    "deletions": 72
+   },
+   {
+    "path": ".github/workflows/tests/test_build_registry.py",
+    "additions": 221,
+    "deletions": 0
+   },
+   {
+    "path": "AGENTS.md",
+    "additions": 3,
+    "deletions": 0
+   },
+   {
+    "path": "CONTRIBUTING.md",
+    "additions": 2,
+    "deletions": 2
+   }
+  ],
+  "mergedAt": "2026-02-28T15:14:24Z",
+  "number": 110,
+  "title": "Use XML parser for SVG validation, add --dry-run, fix icon docs",
+  "url": "https://github.com/agentclientprotocol/registry/pull/110"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjIxMTEwNzQ=",
+   "is_bot": false,
+   "login": "benbrandt",
+   "name": "Ben Brandt"
+  },
+  "createdAt": "2026-02-28T10:48:29Z",
+  "files": [
+   {
+    "path": "claude-acp/agent.json",
+    "additions": 0,
+    "deletions": 26
+   }
+  ],
+  "mergedAt": "2026-02-28T10:50:50Z",
+  "number": 109,
+  "title": "Remove claude binary distribution for now",
+  "url": "https://github.com/agentclientprotocol/registry/pull/109"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQyNjg5MA==",
+   "is_bot": false,
+   "login": "ignatov",
+   "name": "Sergey Ignatov"
+  },
+  "createdAt": "2026-02-27T16:18:55Z",
+  "files": [
+   {
+    "path": ".github/workflows/build_registry.py",
+    "additions": 1,
+    "deletions": 1
+   },
+   {
+    "path": "junie/agent.json",
+    "additions": 1,
+    "deletions": 1
+   },
+   {
+    "path": "junie/icon.svg",
+    "additions": 0,
+    "deletions": 0
+   },
+   {
+    "path": "quarantine.json",
+    "additions": 1,
+    "deletions": 1
+   }
+  ],
+  "mergedAt": "2026-02-27T16:22:07Z",
+  "number": 108,
+  "title": "Rename junie-acp to junie",
+  "url": "https://github.com/agentclientprotocol/registry/pull/108"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQyNjg5MA==",
+   "is_bot": false,
+   "login": "ignatov",
+   "name": "Sergey Ignatov"
+  },
+  "createdAt": "2026-02-27T16:13:33Z",
+  "files": [
+   {
+    "path": "quarantine.json",
+    "additions": 1,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-02-27T16:15:46Z",
+  "number": 107,
+  "title": "Quarantine junie-acp: timeout waiting for initialize response",
+  "url": "https://github.com/agentclientprotocol/registry/pull/107"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQyNjg5MA==",
+   "is_bot": false,
+   "login": "ignatov",
+   "name": "Sergey Ignatov"
+  },
+  "createdAt": "2026-02-27T15:00:18Z",
+  "files": [
+   {
+    "path": ".github/workflows/verify_agents.py",
+    "additions": 2,
+    "deletions": 2
+   }
+  ],
+  "mergedAt": "2026-02-27T15:12:00Z",
+  "number": 106,
+  "title": "Increase auth timeout from 60s to 120s",
+  "url": "https://github.com/agentclientprotocol/registry/pull/106"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQyNjg5MA==",
+   "is_bot": false,
+   "login": "ignatov",
+   "name": "Sergey Ignatov"
+  },
+  "createdAt": "2026-02-27T11:47:14Z",
+  "files": [
+   {
+    "path": ".github/workflows/build_registry.py",
+    "additions": 24,
+    "deletions": 14
+   },
+   {
+    "path": "stakpak/agent.json",
+    "additions": 6,
+    "deletions": 6
+   }
+  ],
+  "mergedAt": "2026-02-27T13:56:48Z",
+  "number": 105,
+  "title": "Add retry logic to URL validation and update stakpak to 0.3.64",
+  "url": "https://github.com/agentclientprotocol/registry/pull/105"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjIxMTEwNzQ=",
+   "is_bot": false,
+   "login": "benbrandt",
+   "name": "Ben Brandt"
+  },
+  "createdAt": "2026-02-27T11:13:00Z",
+  "files": [
+   {
+    "path": "claude-acp/agent.json",
+    "additions": 8,
+    "deletions": 8
+   }
+  ],
+  "mergedAt": "2026-02-27T11:17:14Z",
+  "number": 104,
+  "title": "Manually update claude to 0.19.2",
+  "url": "https://github.com/agentclientprotocol/registry/pull/104"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjIxMTEwNzQ=",
+   "is_bot": false,
+   "login": "benbrandt",
+   "name": "Ben Brandt"
+  },
+  "createdAt": "2026-02-27T10:50:56Z",
+  "files": [
+   {
+    "path": "claude-acp/agent.json",
+    "additions": 29,
+    "deletions": 5
+   }
+  ],
+  "mergedAt": "2026-02-27T10:54:31Z",
+  "number": 103,
+  "title": "Support binary distribution method for Claude Agent",
+  "url": "https://github.com/agentclientprotocol/registry/pull/103"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQyNjg5MA==",
+   "is_bot": false,
+   "login": "ignatov",
+   "name": "Sergey Ignatov"
+  },
+  "createdAt": "2026-02-26T23:21:13Z",
+  "files": [
+   {
+    "path": ".github/workflows/registry_utils.py",
+    "additions": 0,
+    "deletions": 1
+   },
+   {
+    "path": ".github/workflows/update_versions.py",
+    "additions": 0,
+    "deletions": 1
+   },
+   {
+    "path": "AGENTS.md",
+    "additions": 1,
+    "deletions": 3
+   },
+   {
+    "path": "_not_yet_unsupported/cagent/agent.json",
+    "additions": 0,
+    "deletions": 57
+   },
+   {
+    "path": "_not_yet_unsupported/cagent/icon.svg",
+    "additions": 0,
+    "deletions": 3
+   },
+   {
+    "path": "_not_yet_unsupported/code-assistant/agent.json",
+    "additions": 0,
+    "deletions": 43
+   },
+   {
+    "path": "_not_yet_unsupported/code-assistant/icon.svg",
+    "additions": 0,
+    "deletions": 3
+   },
+   {
+    "path": "_not_yet_unsupported/goose/agent.json",
+    "additions": 0,
+    "deletions": 50
+   },
+   {
+    "path": "_not_yet_unsupported/goose/icon.svg",
+    "additions": 0,
+    "deletions": 3
+   }
+  ],
+  "mergedAt": "2026-02-26T23:28:25Z",
+  "number": 101,
+  "title": "Remove _not_yet_unsupported directory",
+  "url": "https://github.com/agentclientprotocol/registry/pull/101"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQyNjg5MA==",
+   "is_bot": false,
+   "login": "ignatov",
+   "name": "Sergey Ignatov"
+  },
+  "createdAt": "2026-02-26T22:26:20Z",
+  "files": [
+   {
+    "path": ".github/workflows/build-registry.yml",
+    "additions": 23,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/build_registry.py",
+    "additions": 53,
+    "deletions": 135
+   },
+   {
+    "path": ".github/workflows/client.py",
+    "additions": 21,
+    "deletions": 17
+   },
+   {
+    "path": ".github/workflows/pyproject.toml",
+    "additions": 14,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/registry_utils.py",
+    "additions": 70,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/tests/__init__.py",
+    "additions": 0,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/tests/test_registry_utils.py",
+    "additions": 97,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/update_versions.py",
+    "additions": 25,
+    "deletions": 53
+   },
+   {
+    "path": ".github/workflows/verify_agents.py",
+    "additions": 89,
+    "deletions": 59
+   },
+   {
+    "path": ".pre-commit-config.yaml",
+    "additions": 10,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-02-26T22:29:41Z",
+  "number": 99,
+  "title": "Extract shared utilities, add linting and tests",
+  "url": "https://github.com/agentclientprotocol/registry/pull/99"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQyNjg5MA==",
+   "is_bot": false,
+   "login": "ignatov",
+   "name": "Sergey Ignatov"
+  },
+  "createdAt": "2026-02-26T21:26:33Z",
+  "files": [
+   {
+    "path": ".github/workflows/build_registry.py",
+    "additions": 9,
+    "deletions": 8
+   },
+   {
+    "path": "AGENTS.md",
+    "additions": 1,
+    "deletions": 1
+   }
+  ],
+  "mergedAt": "2026-02-26T21:34:21Z",
+  "number": 98,
+  "title": "Require icon.svg for all agents",
+  "url": "https://github.com/agentclientprotocol/registry/pull/98"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQyNjg5MA==",
+   "is_bot": false,
+   "login": "ignatov",
+   "name": "Sergey Ignatov"
+  },
+  "createdAt": "2026-02-26T21:12:15Z",
+  "files": [
+   {
+    "path": "minion-code/icon.svg",
+    "additions": 19,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-02-26T21:19:03Z",
+  "number": 97,
+  "title": "Add icon for minion-code agent",
+  "url": "https://github.com/agentclientprotocol/registry/pull/97"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjY4NjIxOTI3",
+   "is_bot": false,
+   "login": "pedrogiroldo",
+   "name": "Pedro Giroldo"
+  },
+  "createdAt": "2026-02-24T22:08:25Z",
+  "files": [
+   {
+    "path": "kilo/agent.json",
+    "additions": 55,
+    "deletions": 0
+   },
+   {
+    "path": "kilo/icon.svg",
+    "additions": 3,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-02-27T16:09:18Z",
+  "number": 92,
+  "title": "Add Kilo Code agent and icon",
+  "url": "https://github.com/agentclientprotocol/registry/pull/92"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQyNjg5MA==",
+   "is_bot": false,
+   "login": "ignatov",
+   "name": "Sergey Ignatov"
+  },
+  "createdAt": "2026-02-24T12:39:48Z",
+  "files": [
+   {
+    "path": ".github/workflows/update-versions.yml",
+    "additions": 3,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-02-24T12:45:49Z",
+  "number": 91,
+  "title": "Install uv in CI for uvx agent verification",
+  "url": "https://github.com/agentclientprotocol/registry/pull/91"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjMyNjQyOTI=",
+   "is_bot": false,
+   "login": "tao12345666333",
+   "name": "Jintao Zhang"
+  },
+  "createdAt": "2026-02-21T05:30:03Z",
+  "files": [
+   {
+    "path": "amp-acp/agent.json",
+    "additions": 34,
+    "deletions": 0
+   },
+   {
+    "path": "amp-acp/icon.svg",
+    "additions": 6,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-02-28T15:29:43Z",
+  "number": 89,
+  "title": "Add Amp agent to ACP registry",
+  "url": "https://github.com/agentclientprotocol/registry/pull/89"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjMxOTQxMzU5",
+   "is_bot": false,
+   "login": "svkozak",
+   "name": "Sergii Kozak"
+  },
+  "createdAt": "2026-02-20T21:13:26Z",
+  "files": [
+   {
+    "path": "pi-acp/agent.json",
+    "additions": 14,
+    "deletions": 0
+   },
+   {
+    "path": "pi-acp/icon.svg",
+    "additions": 4,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-02-27T16:23:06Z",
+  "number": 87,
+  "title": "Add pi-acp adapter to registry",
+  "url": "https://github.com/agentclientprotocol/registry/pull/87"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQyNjg5MA==",
+   "is_bot": false,
+   "login": "ignatov",
+   "name": "Sergey Ignatov"
+  },
+  "createdAt": "2026-02-19T14:29:14Z",
+  "files": [
+   {
+    "path": ".github/workflows/update-versions.yml",
+    "additions": 1,
+    "deletions": 1
+   },
+   {
+    "path": ".github/workflows/update_versions.py",
+    "additions": 6,
+    "deletions": 2
+   },
+   {
+    "path": "mistral-vibe/agent.json",
+    "additions": 6,
+    "deletions": 6
+   }
+  ],
+  "mergedAt": "2026-02-19T14:44:38Z",
+  "number": 86,
+  "title": "Fix mistral-vibe broken URLs and prevent recurrence",
+  "url": "https://github.com/agentclientprotocol/registry/pull/86"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQyNjg5MA==",
+   "is_bot": false,
+   "login": "ignatov",
+   "name": "Sergey Ignatov"
+  },
+  "createdAt": "2026-02-19T14:12:58Z",
+  "files": [
+   {
+    "path": ".github/workflows/build_registry.py",
+    "additions": 14,
+    "deletions": 2
+   }
+  ],
+  "mergedAt": "2026-02-19T16:59:27Z",
+  "number": 85,
+  "title": "Fix icon validation currentColor check",
+  "url": "https://github.com/agentclientprotocol/registry/pull/85"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQyNjg5MA==",
+   "is_bot": false,
+   "login": "ignatov",
+   "name": "Sergey Ignatov"
+  },
+  "createdAt": "2026-02-19T14:07:25Z",
+  "files": [
+   {
+    "path": "corust-agent/icon.svg",
+    "additions": 7,
+    "deletions": 54
+   }
+  ],
+  "mergedAt": "2026-02-19T14:51:15Z",
+  "number": 84,
+  "title": "Fix corust-agent icon to use currentColor",
+  "url": "https://github.com/agentclientprotocol/registry/pull/84"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQyNjg5MA==",
+   "is_bot": false,
+   "login": "ignatov",
+   "name": "Sergey Ignatov"
+  },
+  "createdAt": "2026-02-18T21:03:20Z",
+  "files": [
+   {
+    "path": ".github/workflows/update_versions.py",
+    "additions": 87,
+    "deletions": 142
+   }
+  ],
+  "mergedAt": "2026-02-18T21:07:30Z",
+  "number": 82,
+  "title": "Fix version updates for agents with multiple distribution types",
+  "url": "https://github.com/agentclientprotocol/registry/pull/82"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjIxMTEwNzQ=",
+   "is_bot": false,
+   "login": "benbrandt",
+   "name": "Ben Brandt"
+  },
+  "createdAt": "2026-02-17T12:25:02Z",
+  "files": [
+   {
+    "path": "codex-acp/agent.json",
+    "additions": 4,
+    "deletions": 4
+   }
+  ],
+  "mergedAt": "2026-02-17T19:40:54Z",
+  "number": 78,
+  "title": "Add NPM distribution for codex",
+  "url": "https://github.com/agentclientprotocol/registry/pull/78"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjIxMTEwNzQ=",
+   "is_bot": false,
+   "login": "benbrandt",
+   "name": "Ben Brandt"
+  },
+  "createdAt": "2026-02-17T11:40:39Z",
+  "files": [
+   {
+    "path": ".github/workflows/build_registry.py",
+    "additions": 2,
+    "deletions": 2
+   },
+   {
+    "path": ".github/workflows/verify_agents.py",
+    "additions": 1,
+    "deletions": 1
+   },
+   {
+    "path": "claude-acp/agent.json",
+    "additions": 14,
+    "deletions": 0
+   },
+   {
+    "path": "claude-acp/icon.svg",
+    "additions": 0,
+    "deletions": 0
+   },
+   {
+    "path": "claude-code-acp/agent.json",
+    "additions": 0,
+    "deletions": 16
+   }
+  ],
+  "mergedAt": "2026-02-17T19:41:26Z",
+  "number": 77,
+  "title": "Claude Code -> Claude Agent",
+  "url": "https://github.com/agentclientprotocol/registry/pull/77"
+ },
+ {
+  "author": {
+   "is_bot": true,
+   "login": "app/dependabot"
+  },
+  "createdAt": "2026-02-16T05:50:55Z",
+  "files": [
+   {
+    "path": ".github/workflows/build-registry.yml",
+    "additions": 3,
+    "deletions": 3
+   },
+   {
+    "path": ".github/workflows/update-versions.yml",
+    "additions": 2,
+    "deletions": 2
+   }
+  ],
+  "mergedAt": "2026-02-16T09:20:21Z",
+  "number": 76,
+  "title": "Bump actions/checkout from 4 to 6",
+  "url": "https://github.com/agentclientprotocol/registry/pull/76"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQyNjg5MA==",
+   "is_bot": false,
+   "login": "ignatov",
+   "name": "Sergey Ignatov"
+  },
+  "createdAt": "2026-02-15T21:29:33Z",
+  "files": [
+   {
+    "path": "opencode/agent.json",
+    "additions": 6,
+    "deletions": 6
+   },
+   {
+    "path": "quarantine.json",
+    "additions": 0,
+    "deletions": 1
+   }
+  ],
+  "mergedAt": "2026-02-17T08:30:26Z",
+  "number": 75,
+  "title": "Update opencode to 1.2.5 and remove from quarantine",
+  "url": "https://github.com/agentclientprotocol/registry/pull/75"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQyNjg5MA==",
+   "is_bot": false,
+   "login": "ignatov",
+   "name": "Sergey Ignatov"
+  },
+  "createdAt": "2026-02-15T18:09:17Z",
+  "files": [
+   {
+    "path": "cline/agent.json",
+    "additions": 16,
+    "deletions": 0
+   },
+   {
+    "path": "cline/icon.svg",
+    "additions": 6,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-02-15T18:13:59Z",
+  "number": 74,
+  "title": "Add Cline CLI 2.0",
+  "url": "https://github.com/agentclientprotocol/registry/pull/74"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQyNjg5MA==",
+   "is_bot": false,
+   "login": "ignatov",
+   "name": "Sergey Ignatov"
+  },
+  "createdAt": "2026-02-14T22:03:50Z",
+  "files": [
+   {
+    "path": ".github/workflows/update_versions.py",
+    "additions": 3,
+    "deletions": 3
+   }
+  ],
+  "mergedAt": "2026-02-14T22:09:15Z",
+  "number": 73,
+  "title": "Fix quarantine messages breaking --json output in CI",
+  "url": "https://github.com/agentclientprotocol/registry/pull/73"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQyNjg5MA==",
+   "is_bot": false,
+   "login": "ignatov",
+   "name": "Sergey Ignatov"
+  },
+  "createdAt": "2026-02-14T19:25:21Z",
+  "files": [
+   {
+    "path": ".github/workflows/client.py",
+    "additions": 8,
+    "deletions": 1
+   },
+   {
+    "path": ".github/workflows/update_versions.py",
+    "additions": 31,
+    "deletions": 2
+   },
+   {
+    "path": ".github/workflows/verify_agents.py",
+    "additions": 35,
+    "deletions": 4
+   },
+   {
+    "path": "quarantine.json",
+    "additions": 3,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-02-14T19:28:28Z",
+  "number": 71,
+  "title": "Add quarantine list for agents with known issues",
+  "url": "https://github.com/agentclientprotocol/registry/pull/71"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQyNjg5MA==",
+   "is_bot": false,
+   "login": "ignatov",
+   "name": "Sergey Ignatov"
+  },
+  "createdAt": "2026-02-12T15:08:24Z",
+  "files": [
+   {
+    "path": "README.md",
+    "additions": 2,
+    "deletions": 15
+   }
+  ],
+  "mergedAt": "2026-02-12T15:10:48Z",
+  "number": 67,
+  "title": "Update README: remove agents table, link to registry website",
+  "url": "https://github.com/agentclientprotocol/registry/pull/67"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjIxMTEwNzQ=",
+   "is_bot": false,
+   "login": "benbrandt",
+   "name": "Ben Brandt"
+  },
+  "createdAt": "2026-02-12T09:51:20Z",
+  "files": [
+   {
+    "path": "stakpak/agent.json",
+    "additions": 0,
+    "deletions": 0
+   },
+   {
+    "path": "stakpak/icon.svg",
+    "additions": 0,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-02-12T09:53:21Z",
+  "number": 66,
+  "title": "Put stakpak back in registry",
+  "url": "https://github.com/agentclientprotocol/registry/pull/66"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjU1NjU0MTA0",
+   "is_bot": false,
+   "login": "RubenFricke",
+   "name": "Ruben Fricke"
+  },
+  "createdAt": "2026-02-12T09:46:50Z",
+  "files": [
+   {
+    "path": "README.md",
+    "additions": 2,
+    "deletions": 2
+   },
+   {
+    "path": "opencode/agent.json",
+    "additions": 6,
+    "deletions": 6
+   }
+  ],
+  "mergedAt": "2026-02-12T09:50:44Z",
+  "number": 65,
+  "title": "Update opencode URLs to canonical anomalyco/opencode repo",
+  "url": "https://github.com/agentclientprotocol/registry/pull/65"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjIxMTEwNzQ=",
+   "is_bot": false,
+   "login": "benbrandt",
+   "name": "Ben Brandt"
+  },
+  "createdAt": "2026-02-11T17:29:52Z",
+  "files": [
+   {
+    "path": ".github/workflows/build_registry.py",
+    "additions": 4,
+    "deletions": 5
+   },
+   {
+    "path": "_not_yet_unsupported/stakpak/agent.json",
+    "additions": 0,
+    "deletions": 0
+   },
+   {
+    "path": "_not_yet_unsupported/stakpak/icon.svg",
+    "additions": 0,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-02-11T17:40:21Z",
+  "number": 63,
+  "title": "Add back extensions key for now",
+  "url": "https://github.com/agentclientprotocol/registry/pull/63"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjIxMTEwNzQ=",
+   "is_bot": false,
+   "login": "benbrandt",
+   "name": "Ben Brandt"
+  },
+  "createdAt": "2026-02-11T11:48:10Z",
+  "files": [
+   {
+    "path": ".github/workflows/build-registry.yml",
+    "additions": 1,
+    "deletions": 1
+   },
+   {
+    "path": ".github/workflows/update-versions.yml",
+    "additions": 3,
+    "deletions": 3
+   }
+  ],
+  "mergedAt": "2026-02-11T11:51:43Z",
+  "number": 61,
+  "title": "Use newer node and python in CI",
+  "url": "https://github.com/agentclientprotocol/registry/pull/61"
+ },
+ {
+  "author": {
+   "is_bot": true,
+   "login": "app/dependabot"
+  },
+  "createdAt": "2026-02-11T11:44:11Z",
+  "files": [
+   {
+    "path": ".github/workflows/build-registry.yml",
+    "additions": 1,
+    "deletions": 1
+   }
+  ],
+  "mergedAt": "2026-02-11T11:46:18Z",
+  "number": 60,
+  "title": "Bump actions/upload-artifact from 4 to 6",
+  "url": "https://github.com/agentclientprotocol/registry/pull/60"
+ },
+ {
+  "author": {
+   "is_bot": true,
+   "login": "app/dependabot"
+  },
+  "createdAt": "2026-02-11T11:44:07Z",
+  "files": [
+   {
+    "path": ".github/workflows/update-versions.yml",
+    "additions": 2,
+    "deletions": 2
+   }
+  ],
+  "mergedAt": "2026-02-11T11:46:06Z",
+  "number": 59,
+  "title": "Bump actions/github-script from 7 to 8",
+  "url": "https://github.com/agentclientprotocol/registry/pull/59"
+ },
+ {
+  "author": {
+   "is_bot": true,
+   "login": "app/dependabot"
+  },
+  "createdAt": "2026-02-11T11:44:04Z",
+  "files": [
+   {
+    "path": ".github/workflows/update-versions.yml",
+    "additions": 2,
+    "deletions": 2
+   }
+  ],
+  "mergedAt": "2026-02-11T11:46:00Z",
+  "number": 58,
+  "title": "Bump actions/setup-python from 5 to 6",
+  "url": "https://github.com/agentclientprotocol/registry/pull/58"
+ },
+ {
+  "author": {
+   "is_bot": true,
+   "login": "app/dependabot"
+  },
+  "createdAt": "2026-02-11T11:44:00Z",
+  "files": [
+   {
+    "path": ".github/workflows/build-registry.yml",
+    "additions": 2,
+    "deletions": 2
+   }
+  ],
+  "mergedAt": "2026-02-11T11:46:29Z",
+  "number": 57,
+  "title": "Bump actions/download-artifact from 4 to 7",
+  "url": "https://github.com/agentclientprotocol/registry/pull/57"
+ },
+ {
+  "author": {
+   "is_bot": true,
+   "login": "app/dependabot"
+  },
+  "createdAt": "2026-02-11T11:43:55Z",
+  "files": [
+   {
+    "path": ".github/workflows/build-registry.yml",
+    "additions": 1,
+    "deletions": 1
+   },
+   {
+    "path": ".github/workflows/update-versions.yml",
+    "additions": 1,
+    "deletions": 1
+   }
+  ],
+  "mergedAt": "2026-02-11T11:46:48Z",
+  "number": 56,
+  "title": "Bump actions/setup-node from 4 to 6",
+  "url": "https://github.com/agentclientprotocol/registry/pull/56"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjIxMTEwNzQ=",
+   "is_bot": false,
+   "login": "benbrandt",
+   "name": "Ben Brandt"
+  },
+  "createdAt": "2026-02-11T11:41:20Z",
+  "files": [
+   {
+    "path": ".github/dependabot.yml",
+    "additions": 7,
+    "deletions": 0
+   },
+   {
+    "path": ".github/workflows/build-registry.yml",
+    "additions": 25,
+    "deletions": 11
+   }
+  ],
+  "mergedAt": "2026-02-11T11:43:20Z",
+  "number": 55,
+  "title": "Updates for github actions",
+  "url": "https://github.com/agentclientprotocol/registry/pull/55"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjIxMTEwNzQ=",
+   "is_bot": false,
+   "login": "benbrandt",
+   "name": "Ben Brandt"
+  },
+  "createdAt": "2026-02-11T11:31:43Z",
+  "files": [
+   {
+    "path": "_not_yet_unsupported/stakpak/agent.json",
+    "additions": 0,
+    "deletions": 51
+   },
+   {
+    "path": "_not_yet_unsupported/stakpak/icon.svg",
+    "additions": 0,
+    "deletions": 3
+   }
+  ],
+  "mergedAt": "2026-02-11T11:34:27Z",
+  "number": 54,
+  "title": "Remove unused stakpak files",
+  "url": "https://github.com/agentclientprotocol/registry/pull/54"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjIxMTEwNzQ=",
+   "is_bot": false,
+   "login": "benbrandt",
+   "name": "Ben Brandt"
+  },
+  "createdAt": "2026-02-11T09:27:09Z",
+  "files": [
+   {
+    "path": ".github/workflows/update-versions.yml",
+    "additions": 39,
+    "deletions": 15
+   }
+  ],
+  "mergedAt": "2026-02-11T11:23:55Z",
+  "number": 53,
+  "title": "Use release bot for updates",
+  "url": "https://github.com/agentclientprotocol/registry/pull/53"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjI4OTg2OTA2",
+   "is_bot": false,
+   "login": "lukealvoeiro",
+   "name": "Luke Alvoeiro"
+  },
+  "createdAt": "2026-02-10T18:56:56Z",
+  "files": [
+   {
+    "path": "factory-droid/agent.json",
+    "additions": 7,
+    "deletions": 46
+   }
+  ],
+  "mergedAt": "2026-02-10T20:13:33Z",
+  "number": 51,
+  "title": "factory-droid: change to use npx distribution format",
+  "url": "https://github.com/agentclientprotocol/registry/pull/51"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQyNjg5MA==",
+   "is_bot": false,
+   "login": "ignatov",
+   "name": "Sergey Ignatov"
+  },
+  "createdAt": "2026-02-10T13:18:18Z",
+  "files": [
+   {
+    "path": ".github/workflows/build_registry.py",
+    "additions": 10,
+    "deletions": 0
+   },
+   {
+    "path": "AGENTS.md",
+    "additions": 2,
+    "deletions": 1
+   },
+   {
+    "path": "CONTRIBUTING.md",
+    "additions": 7,
+    "deletions": 1
+   },
+   {
+    "path": "FORMAT.md",
+    "additions": 2,
+    "deletions": 0
+   },
+   {
+    "path": "agent.schema.json",
+    "additions": 1,
+    "deletions": 1
+   }
+  ],
+  "mergedAt": "2026-02-10T13:26:26Z",
+  "number": 49,
+  "title": "Validate and document supported archive formats for binary distribution",
+  "url": "https://github.com/agentclientprotocol/registry/pull/49"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQyNjg5MA==",
+   "is_bot": false,
+   "login": "ignatov",
+   "name": "Sergey Ignatov"
+  },
+  "createdAt": "2026-02-10T10:07:01Z",
+  "files": [
+   {
+    "path": ".github/workflows/update_versions.py",
+    "additions": 1,
+    "deletions": 0
+   },
+   {
+    "path": "AGENTS.md",
+    "additions": 2,
+    "deletions": 2
+   }
+  ],
+  "mergedAt": "2026-02-10T10:09:02Z",
+  "number": 48,
+  "title": "Fix binary version URL updates for tags without v prefix",
+  "url": "https://github.com/agentclientprotocol/registry/pull/48"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjY2MTUzMw==",
+   "is_bot": false,
+   "login": "anna239",
+   "name": "Anna Zhdan"
+  },
+  "createdAt": "2026-02-09T17:31:30Z",
+  "files": [
+   {
+    "path": ".github/workflows/build_registry.py",
+    "additions": 1,
+    "deletions": 1
+   }
+  ],
+  "mergedAt": "2026-02-09T17:34:36Z",
+  "number": 46,
+  "title": "exclude junie from jb registry",
+  "url": "https://github.com/agentclientprotocol/registry/pull/46"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjY2MTUzMw==",
+   "is_bot": false,
+   "login": "anna239",
+   "name": "Anna Zhdan"
+  },
+  "createdAt": "2026-02-09T17:11:54Z",
+  "files": [
+   {
+    "path": "junie-acp/agent.json",
+    "additions": 0,
+    "deletions": 0
+   },
+   {
+    "path": "junie-acp/icon.svg",
+    "additions": 0,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-02-09T17:15:46Z",
+  "number": 44,
+  "title": "add Junie",
+  "url": "https://github.com/agentclientprotocol/registry/pull/44"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQyNjg5MA==",
+   "is_bot": false,
+   "login": "ignatov",
+   "name": "Sergey Ignatov"
+  },
+  "createdAt": "2026-02-09T13:44:18Z",
+  "files": [
+   {
+    "path": ".github/workflows/build_registry.py",
+    "additions": 4,
+    "deletions": 4
+   },
+   {
+    "path": "CONTRIBUTING.md",
+    "additions": 5,
+    "deletions": 5
+   }
+  ],
+  "mergedAt": "2026-02-09T13:47:18Z",
+  "number": 42,
+  "title": "Allow binary agents with partial OS coverage",
+  "url": "https://github.com/agentclientprotocol/registry/pull/42"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjMzOTIyOQ==",
+   "is_bot": false,
+   "login": "zerob13",
+   "name": "duskzhen"
+  },
+  "createdAt": "2026-02-09T10:40:46Z",
+  "files": [
+   {
+    "path": "dimcode/agent.json",
+    "additions": 18,
+    "deletions": 0
+   },
+   {
+    "path": "dimcode/icon.svg",
+    "additions": 3,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-03-05T10:00:20Z",
+  "number": 40,
+  "title": "Add dimcode agent 0.0.13",
+  "url": "https://github.com/agentclientprotocol/registry/pull/40"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjU1MTczMjcw",
+   "is_bot": false,
+   "login": "1101728133",
+   "name": "\u5f20\u6636"
+  },
+  "createdAt": "2026-02-09T09:21:22Z",
+  "files": [
+   {
+    "path": "codebuddy-code/agent.json",
+    "additions": 15,
+    "deletions": 0
+   },
+   {
+    "path": "codebuddy-code/icon.svg",
+    "additions": 5,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-02-10T20:22:35Z",
+  "number": 39,
+  "title": "feat: add CodeBuddy ACP configuration",
+  "url": "https://github.com/agentclientprotocol/registry/pull/39"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjIxMTEwNzQ=",
+   "is_bot": false,
+   "login": "benbrandt",
+   "name": "Ben Brandt"
+  },
+  "createdAt": "2026-02-09T09:15:38Z",
+  "files": [
+   {
+    "path": "kimi/agent.json",
+    "additions": 9,
+    "deletions": 19
+   }
+  ],
+  "mergedAt": "2026-02-09T09:17:27Z",
+  "number": 38,
+  "title": "Fix kimi version",
+  "url": "https://github.com/agentclientprotocol/registry/pull/38"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjE5MzYyNzg=",
+   "is_bot": false,
+   "login": "evalstate",
+   "name": "shaun smith"
+  },
+  "createdAt": "2026-02-08T21:06:59Z",
+  "files": [
+   {
+    "path": "fast-agent/agent.json",
+    "additions": 19,
+    "deletions": 0
+   },
+   {
+    "path": "fast-agent/icon.svg",
+    "additions": 1,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-03-09T06:05:37Z",
+  "number": 36,
+  "title": "add fast-agent to registry",
+  "url": "https://github.com/agentclientprotocol/registry/pull/36"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjIxMTEwNzQ=",
+   "is_bot": false,
+   "login": "benbrandt",
+   "name": "Ben Brandt"
+  },
+  "createdAt": "2026-02-06T13:21:14Z",
+  "files": [
+   {
+    "path": ".github/workflows/build_registry.py",
+    "additions": 27,
+    "deletions": 53
+   },
+   {
+    "path": "AGENTS.md",
+    "additions": 11,
+    "deletions": 6
+   },
+   {
+    "path": "CONTRIBUTING.md",
+    "additions": 23,
+    "deletions": 19
+   },
+   {
+    "path": "FORMAT.md",
+    "additions": 4,
+    "deletions": 5
+   },
+   {
+    "path": "README.md",
+    "additions": 6,
+    "deletions": 6
+   },
+   {
+    "path": "registry.schema.json",
+    "additions": 2,
+    "deletions": 9
+   }
+  ],
+  "mergedAt": "2026-02-11T05:26:44Z",
+  "number": 34,
+  "title": "Remove extensions from schema for now",
+  "url": "https://github.com/agentclientprotocol/registry/pull/34"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjE5NjI4ODM=",
+   "is_bot": false,
+   "login": "ryancormack",
+   "name": "Ryan Cormack"
+  },
+  "createdAt": "2026-02-06T12:50:29Z",
+  "files": [
+   {
+    "path": "kiro/agent.json",
+    "additions": 53,
+    "deletions": 0
+   },
+   {
+    "path": "kiro/icon.svg",
+    "additions": 3,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-11-02T12:43:19Z",
+  "number": 33,
+  "title": "feat: Add Kiro CLI ACP",
+  "url": "https://github.com/agentclientprotocol/registry/pull/33"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjc0NzczOTI0",
+   "is_bot": false,
+   "login": "elowenluo",
+   "name": "Elowen Luo"
+  },
+  "createdAt": "2026-02-06T04:12:42Z",
+  "files": [
+   {
+    "path": "corust-agent/agent.json",
+    "additions": 25,
+    "deletions": 0
+   },
+   {
+    "path": "corust-agent/icon.svg",
+    "additions": 57,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-02-10T20:19:36Z",
+  "number": 32,
+  "title": "Add Corust agent to the registry",
+  "url": "https://github.com/agentclientprotocol/registry/pull/32"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjg4MzE3OTI=",
+   "is_bot": false,
+   "login": "wayfarer-rus",
+   "name": "Andrey Efimov"
+  },
+  "createdAt": "2026-02-05T10:26:00Z",
+  "files": [
+   {
+    "path": "junie-acp/agent.json",
+    "additions": 19,
+    "deletions": 0
+   },
+   {
+    "path": "junie-acp/icon.svg",
+    "additions": 5,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-02-05T17:13:00Z",
+  "number": 31,
+  "title": "Add June CLI agent configuration and icon",
+  "url": "https://github.com/agentclientprotocol/registry/pull/31"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjY5Mzg=",
+   "is_bot": false,
+   "login": "femto",
+   "name": ""
+  },
+  "createdAt": "2026-02-05T03:54:48Z",
+  "files": [
+   {
+    "path": "minion-code/agent.json",
+    "additions": 17,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-02-24T09:34:04Z",
+  "number": 30,
+  "title": "Add Minion Code agent to registry",
+  "url": "https://github.com/agentclientprotocol/registry/pull/30"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQ5MzY3NzIz",
+   "is_bot": false,
+   "login": "YoungY620",
+   "name": "Young E"
+  },
+  "createdAt": "2026-02-03T08:56:17Z",
+  "files": [
+   {
+    "path": ".github/workflows/update_versions.py",
+    "additions": 12,
+    "deletions": 0
+   },
+   {
+    "path": "kimi/agent.json",
+    "additions": 9,
+    "deletions": 9
+   },
+   {
+    "path": "kimi/icon.svg",
+    "additions": 0,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-02-06T13:35:44Z",
+  "number": 28,
+  "title": "Add kimi agent v1.6.0",
+  "url": "https://github.com/agentclientprotocol/registry/pull/28"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjE1OTcyNzgz",
+   "is_bot": false,
+   "login": "angiejones",
+   "name": "Angie Jones"
+  },
+  "createdAt": "2026-01-31T23:44:53Z",
+  "files": [
+   {
+    "path": "goose/agent.json",
+    "additions": 50,
+    "deletions": 0
+   },
+   {
+    "path": "goose/icon.svg",
+    "additions": 3,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-02-23T08:43:47Z",
+  "number": 23,
+  "title": "Add goose to the ACP registry",
+  "url": "https://github.com/agentclientprotocol/registry/pull/23"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjY3MTI5MzE0",
+   "is_bot": false,
+   "login": "danilo-leal",
+   "name": "Danilo Leal"
+  },
+  "createdAt": "2026-01-30T22:57:57Z",
+  "files": [
+   {
+    "path": "github-copilot/agent.json",
+    "additions": 2,
+    "deletions": 2
+   }
+  ],
+  "mergedAt": "2026-01-30T23:00:10Z",
+  "number": 21,
+  "title": "Fix Copilot npm package",
+  "url": "https://github.com/agentclientprotocol/registry/pull/21"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjY3MTI5MzE0",
+   "is_bot": false,
+   "login": "danilo-leal",
+   "name": "Danilo Leal"
+  },
+  "createdAt": "2026-01-30T22:36:47Z",
+  "files": [
+   {
+    "path": "github-copilot/agent.json",
+    "additions": 3,
+    "deletions": 7
+   }
+  ],
+  "mergedAt": "2026-01-30T22:38:34Z",
+  "number": 20,
+  "title": "Fix Copilot's repository link",
+  "url": "https://github.com/agentclientprotocol/registry/pull/20"
+ },
+ {
+  "author": {
+   "id": "U_kgDOBytMQg",
+   "is_bot": false,
+   "login": "BrunoV21",
+   "name": "bruno_v"
+  },
+  "createdAt": "2026-01-30T18:30:21Z",
+  "files": [
+   {
+    "path": "nova/agent.json",
+    "additions": 20,
+    "deletions": 0
+   },
+   {
+    "path": "nova/icon.svg",
+    "additions": 23,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-03-06T07:05:35Z",
+  "number": 19,
+  "title": "Add Nova by Compass AI to the registry",
+  "url": "https://github.com/agentclientprotocol/registry/pull/19"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjU3NTE2MDc=",
+   "is_bot": false,
+   "login": "mstfash",
+   "name": "Mostafa Ashraf"
+  },
+  "createdAt": "2026-01-29T14:58:42Z",
+  "files": [
+   {
+    "path": "stakpak/agent.json",
+    "additions": 51,
+    "deletions": 0
+   },
+   {
+    "path": "stakpak/icon.svg",
+    "additions": 3,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-02-10T20:25:56Z",
+  "number": 16,
+  "title": "Add Stakpak agent v0.3.16 to ACP registry",
+  "url": "https://github.com/agentclientprotocol/registry/pull/16"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjE0MjQ2Mzk3",
+   "is_bot": false,
+   "login": "Mingholy",
+   "name": "Mingholy"
+  },
+  "createdAt": "2026-01-29T12:52:27Z",
+  "files": [
+   {
+    "path": "qwen-code/agent.json",
+    "additions": 3,
+    "deletions": 2
+   },
+   {
+    "path": "qwen-code/icon.svg",
+    "additions": 1,
+    "deletions": 3
+   }
+  ],
+  "mergedAt": "2026-01-29T14:25:03Z",
+  "number": 15,
+  "title": "Update qwen-code configuration and replace icon SVG",
+  "url": "https://github.com/agentclientprotocol/registry/pull/15"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjExNjk3NTI=",
+   "is_bot": false,
+   "login": "igorcosta",
+   "name": "Igor Costa"
+  },
+  "createdAt": "2026-01-29T03:14:11Z",
+  "files": [
+   {
+    "path": "autohand/agent.json",
+    "additions": 14,
+    "deletions": 0
+   },
+   {
+    "path": "autohand/icon.svg",
+    "additions": 26,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-02-23T09:20:47Z",
+  "number": 14,
+  "title": "Adding Autohand Code CLI support",
+  "url": "https://github.com/agentclientprotocol/registry/pull/14"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjIxMTEwNzQ=",
+   "is_bot": false,
+   "login": "benbrandt",
+   "name": "Ben Brandt"
+  },
+  "createdAt": "2026-01-28T08:59:10Z",
+  "files": [
+   {
+    "path": "claude-code-acp/agent.json",
+    "additions": 4,
+    "deletions": 6
+   },
+   {
+    "path": "claude-code-acp/icon.svg",
+    "additions": 0,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-01-28T09:00:12Z",
+  "number": 11,
+  "title": "Add claude-code-acp",
+  "url": "https://github.com/agentclientprotocol/registry/pull/11"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjYzOTk4OTk=",
+   "is_bot": false,
+   "login": "hacke2",
+   "name": "hacke2"
+  },
+  "createdAt": "2026-01-28T07:38:12Z",
+  "files": [
+   {
+    "path": "qoder/agent.json",
+    "additions": 19,
+    "deletions": 0
+   },
+   {
+    "path": "qoder/icon.svg",
+    "additions": 3,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-02-06T13:27:17Z",
+  "number": 10,
+  "title": "Add Qoder agent to the registry",
+  "url": "https://github.com/agentclientprotocol/registry/pull/10"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjI4OTg2OTA2",
+   "is_bot": false,
+   "login": "lukealvoeiro",
+   "name": "Luke Alvoeiro"
+  },
+  "createdAt": "2026-01-28T00:39:59Z",
+  "files": [
+   {
+    "path": "factory-droid/agent.json",
+    "additions": 31,
+    "deletions": 11
+   }
+  ],
+  "mergedAt": "2026-01-28T09:01:26Z",
+  "number": 9,
+  "title": "upgrade droid to 0.56.3 and use env vars",
+  "url": "https://github.com/agentclientprotocol/registry/pull/9"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQyNjg5MA==",
+   "is_bot": false,
+   "login": "ignatov",
+   "name": "Sergey Ignatov"
+  },
+  "createdAt": "2026-01-24T20:41:49Z",
+  "files": [
+   {
+    "path": ".github/workflows/upload-s3.yml",
+    "additions": 90,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-01-24T20:47:05Z",
+  "number": 8,
+  "title": "Add S3 upload workflow for CDN distribution",
+  "url": "https://github.com/agentclientprotocol/registry/pull/8"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQyNjg5MA==",
+   "is_bot": false,
+   "login": "ignatov",
+   "name": "Sergey Ignatov"
+  },
+  "createdAt": "2026-01-20T12:26:52Z",
+  "files": [
+   {
+    "path": "factory-droid/agent.json",
+    "additions": 37,
+    "deletions": 0
+   },
+   {
+    "path": "factory-droid/icon.svg",
+    "additions": 1,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-01-20T12:28:00Z",
+  "number": 5,
+  "title": "Add Factory Droid agent",
+  "url": "https://github.com/agentclientprotocol/registry/pull/5"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjEwNTAyMTM=",
+   "is_bot": false,
+   "login": "formulahendry",
+   "name": "Jun Han"
+  },
+  "createdAt": "2026-01-16T02:12:09Z",
+  "files": [
+   {
+    "path": "README.md",
+    "additions": 6,
+    "deletions": 5
+   },
+   {
+    "path": "github-copilot/agent.json",
+    "additions": 15,
+    "deletions": 0
+   },
+   {
+    "path": "github-copilot/icon.svg",
+    "additions": 5,
+    "deletions": 0
+   }
+  ],
+  "mergedAt": "2026-01-16T10:36:09Z",
+  "number": 4,
+  "title": "Add GitHub Copilot agent to the registry",
+  "url": "https://github.com/agentclientprotocol/registry/pull/4"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjE1NTIzOA==",
+   "is_bot": false,
+   "login": "nikomatsakis",
+   "name": "Niko Matsakis"
+  },
+  "createdAt": "2026-01-07T20:29:57Z",
+  "files": [
+   {
+    "path": ".github/workflows/build_registry.py",
+    "additions": 213,
+    "deletions": 103
+   },
+   {
+    "path": "CLAUDE.md",
+    "additions": 10,
+    "deletions": 7
+   },
+   {
+    "path": "CONTRIBUTING.md",
+    "additions": 11,
+    "deletions": 9
+   },
+   {
+    "path": "README.md",
+    "additions": 39,
+    "deletions": 32
+   }
+  ],
+  "mergedAt": "2026-01-08T14:45:49Z",
+  "number": 2,
+  "title": "Add support for extensions in the registry",
+  "url": "https://github.com/agentclientprotocol/registry/pull/2"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjQyNjg5MA==",
+   "is_bot": false,
+   "login": "ignatov",
+   "name": "Sergey Ignatov"
+  },
+  "createdAt": "2025-12-25T19:17:10Z",
+  "files": [
+   {
+    "path": "auggie/agent.json",
+    "additions": 0,
+    "deletions": 42
+   }
+  ],
+  "mergedAt": "2025-12-25T19:19:21Z",
+  "number": 1,
+  "title": "keep only npx distribution for auggie",
+  "url": "https://github.com/agentclientprotocol/registry/pull/1"
+ }
+]

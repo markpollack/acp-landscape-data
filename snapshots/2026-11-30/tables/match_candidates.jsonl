@@ -1,0 +1,3 @@
+{"snapshot_date": "2026-11-30", "source": "acp-agents-page", "entry_ref": "github.com/bubbuild/bub", "name": "Bub", "same_as_source": "acp-registry-queue", "same_as_ref": "bub", "same_as_name": "bub", "signals": ["name:bub"]}
+{"snapshot_date": "2026-11-30", "source": "acp-agents-page", "entry_ref": "github.com/wrongstack/wrongstack", "name": "WrongStack", "same_as_source": "acp-registry-queue", "same_as_ref": "wrongstack", "same_as_name": "wrongstack", "signals": ["name:wrongstack"]}
+{"snapshot_date": "2026-11-30", "source": "acp-clients-page", "entry_ref": "github.com/wrongstack/wrongstack", "name": "WrongStack", "same_as_source": "acp-registry-queue", "same_as_ref": "wrongstack", "same_as_name": "wrongstack", "signals": ["name:wrongstack"]}

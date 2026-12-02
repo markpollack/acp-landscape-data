@@ -1,0 +1,18 @@
+entry_ref,kind,note
+phil65.github.io/agentpool/advanced/acp-integration,agent_platform,"orchestration hub for several agents, by its README"
+github.com/phodal/auto-dev,coding_agent,AI coding assistant
+docs.blackbox.ai/features/blackbox-cli/introduction,coding_agent,Blackbox AI's coding CLI
+github.com/bubbuild/bub,unclear,not established from the page
+github.com/cuga-project/cuga-agent,general_agent,IBM's configurable generalist agent
+github.com/enderfga/claw-orchestrator,agent_platform,orchestrates OpenClaw agents
+github.com/stippi/code-assistant,coding_agent,coding assistant
+github.com/construct-worlds/construct,unclear,not established from the page
+github.com/docker/cagent,framework,Docker's runtime for building agents from YAML
+imagera.ai/code,coding_agent,coding CLI (imagera-code acp)
+git.systemreboot.net/kaagum/about,unclear,not established from the page
+docs.openclaw.ai/cli/acp,general_agent,OpenClaw personal assistant
+evermind-ai.github.io/Raven/agent-protocols,general_agent,"multi-agent super agent for all domains, by its README"
+github.com/euri10/acp-llm-adapter,framework,"adapter serving LLM APIs (DeepSeek, GLM, Groq) as an ACP agent"
+github.com/steve02081504/fount,general_agent,AI character and assistant platform
+github.com/compusophy/localharness,unclear,not established from the page
+github.com/wrongstack/wrongstack,coding_agent,terminal coding agent; also on the clients page

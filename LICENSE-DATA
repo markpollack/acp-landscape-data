@@ -1,0 +1,16 @@
+Data, charts and talk: Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+Copyright 2026 Mark Pollack
+
+This licence covers the classification files (classification/), the derived tables, databases and
+charts (snapshots/<date>/tables/, snapshots/<date>/acp_landscape.duckdb, snapshots/<date>/charts/),
+catalogs.csv, schema.md and the talk (talk/). You may share and adapt them for any purpose, provided
+you give appropriate credit, link to the licence and indicate if changes were made.
+
+Credit as: "ACP landscape data, Mark Pollack, https://github.com/markpollack/acp-landscape-data".
+
+The raw files in snapshots/<date>/raw/ are copies of public material collected from their sources
+(the ACP registry, the ACP documentation and GitHub). They remain under their sources' own terms.
+
+The code (src/, tests/, bin/) is licensed separately under the Apache License 2.0; see LICENSE.
